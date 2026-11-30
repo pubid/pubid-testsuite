@@ -13,11 +13,12 @@ oracle:
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
 repository:
-  commit: a277eb4f6ce9a2014e888f25e960a86a36a6a5b1
+  commit: 9e9d2a2cc0ba4e89ef3ab59ab85fc5f395706ca7
   clean: false
   dirty_paths:
-  - tests/iec/corrigendum.yaml
-  - tests/iec/vap_identifier.yaml
+  - tests/bsi/consolidated_identifier.yaml
+  - tests/bsi/expert_commentary.yaml
+  - tests/bsi/national_annex.yaml
   - tests/provenance.yaml
 ruby:
   version: 4.0.7
@@ -212,8 +213,8 @@ payloads:
   sha256: bc729fd5d7c837bc739f21300981d4dc83319f3cd1b5572cf7c4a55429be6a7f
   bytes: 1318
 - path: bsi/consolidated_identifier.yaml
-  sha256: 3f1063d6f88b11f47a3f521446af11a19801fb2c8fd8dc22e779a8ff52ed5436
-  bytes: 67406
+  sha256: e1d4295341f4ce19d6f854009d246febdfd13e16b4c778811bea5959ce864710
+  bytes: 91539
 - path: bsi/detailed_specification.yaml
   sha256: 713e91c5c311d363d2c27d62d558936313e0764413e8d877e445652a6420e93e
   bytes: 4112
@@ -224,8 +225,8 @@ payloads:
   sha256: a2e97dd7f13671474f5d975e2c7ef4ff73ae9ff15a5567a526478c9996e93714
   bytes: 8087
 - path: bsi/expert_commentary.yaml
-  sha256: 849fbc1b491fc2bd02e55afdae84e014249e633d423fef81612b59bd597f4fa7
-  bytes: 10348
+  sha256: d6b33425fc042776993e71eec33e6a46a74d9599bdff3e4f5d15c414b8a22717
+  bytes: 10577
 - path: bsi/explanatory_supplement.yaml
   sha256: 265639c0266d4c0565003dbf722919a75dc87a72f0c3a0c48855f83f70993b73
   bytes: 263
@@ -239,8 +240,8 @@ payloads:
   sha256: 8bba6bcda16e10929f80e891b355abf62975915e9c76fd2be7a568b804851bae
   bytes: 3703
 - path: bsi/national_annex.yaml
-  sha256: 7df822c40032df1259bb196745e972e63324b41b40daf3a4fe528d01e8372bbb
-  bytes: 9582
+  sha256: 04ad0254c143fd0924caaf99ba3d28e940da3ad30013477a215010792a3f2a62
+  bytes: 11082
 - path: bsi/publicly_available_specification.yaml
   sha256: 765872e2a2168fd958db02e950c5c8a0ccab5b964af79f3b232623c3553c7c49
   bytes: 40310
