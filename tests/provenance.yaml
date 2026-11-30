@@ -13,11 +13,10 @@ oracle:
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
 repository:
-  commit: 8c1f9a7800cf769d39488c4a02009fcc9cb854cd
+  commit: 334120810e0ebfb7da137bf1817c891f34f98ff6
   clean: false
   dirty_paths:
-  - tests/csa/canadian_adopted.yaml
-  - tests/csa/csa_adopted.yaml
+  - tests/evs/national_adoption.yaml
   - tests/provenance.yaml
 ruby:
   version: 4.0.7
@@ -563,8 +562,8 @@ payloads:
   sha256: 9c8aae8e0b1065faf7e6f02b33a8881998f143536db642a1d7251221319d724b
   bytes: 507
 - path: evs/national_adoption.yaml
-  sha256: bc05b88adcdf040800c6818ab9af7e916b90e8db0faaab62c2581b7d23404a8d
-  bytes: 9398
+  sha256: a3ea2a3ba1a7cfd3854ac6b9b154792c75c82efb2d7969fa9423a84b0ec04310
+  bytes: 9731
 - path: gb/_negative.yaml
   sha256: 183e20b3fbf98cdcf8fabe91887ebd7dba300e0a982cc14d79ccb24b36c95d29
   bytes: 461

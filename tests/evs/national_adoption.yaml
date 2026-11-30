@@ -192,6 +192,12 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '50581'
+          year: '2012'
       identifiers:
       - _type: pubid:cencenelec:european-norm
         number: '50581'
@@ -251,6 +257,13 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '71'
+          part: '1'
+          year: '2011'
       identifiers:
       - _type: pubid:cencenelec:european-norm
         number: '71'
