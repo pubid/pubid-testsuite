@@ -14,7 +14,7 @@ oracle:
   - ".round-freeze"
   parsanol_version: "~> 1.5.0"
   grammar:
-    commit: d2fbbc8eecf7030b27d04a1372e395f6be9eda07
+    commit: ecd5a33e60c5604db417debd3389df6b2e21a330
     artifact_sha256:
       adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
       aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
@@ -73,7 +73,7 @@ oracle:
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 156b4d08d8d24257a6307bc142d8f4f4d81d0182
+  commit: c505f4c0f71552dfc34a8d623394f740495e51d1
   clean: false
   dirty_paths:
   - tests/provenance.yaml
