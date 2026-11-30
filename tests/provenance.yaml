@@ -13,18 +13,27 @@ oracle:
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
 repository:
-  commit: b61495926e96d8f6e9d1a1fb89ad02d391ee792d
+  commit: 55527897ccb83bd9c0672ba3345a0c4088caff4a
   clean: false
   dirty_paths:
-  - tests/cen_pfs/adopted_european_norm.yaml
-  - tests/cen_pfs/consolidated_identifier.yaml
+  - README.md
+  - tests/bsi_pfs/_debt.yaml
+  - tests/bsi_pfs/adopted_european_norm.yaml
+  - tests/bsi_pfs/adopted_international_standard.yaml
+  - tests/bsi_pfs/british_standard.yaml
+  - tests/bsi_pfs/consolidated_identifier.yaml
+  - tests/bsi_pfs/draft_document.yaml
+  - tests/bsi_pfs/publicly_available_specification.yaml
+  - tests/bsi_pfs/published_document.yaml
+  - tests/bsi_pfs/technical_specification.yaml
   - tests/provenance.yaml
+  - tests/bsi_pfs/standalone_amendment.yaml
 ruby:
   version: 4.0.7
 counts:
   flavors: 52
-  payloads: 427
-  cases: 125963
+  payloads: 428
+  cases: 125967
   aliases: 11820
   negatives: 573
 payloads:
@@ -272,8 +281,8 @@ payloads:
   sha256: 1be2685e4b5daa0b913e1b0a2df51c02c59b053b5db531ab95e257305b668706
   bytes: 2121
 - path: bsi_pfs/_debt.yaml
-  sha256: ad89af6d14c14622e9e53d1f2a222896218671960a4417d9bf5237c275081911
-  bytes: 428403
+  sha256: 3fda1cfa4b43c67cc4342b6d98e423211d1aee9895cbd020ee49b6546ef5e3e9
+  bytes: 427902
 - path: bsi_pfs/_negative.yaml
   sha256: d33ed51aea9d0116f9e84b7a4486229b9cc6f4c694c1b3045c08d6ec6e125160
   bytes: 8803
@@ -281,28 +290,31 @@ payloads:
   sha256: eedfe8cdb8eab82e62039f2115b6bc706a82f50f7fed2898f4de904bac861484
   bytes: 6379
 - path: bsi_pfs/adopted_european_norm.yaml
-  sha256: 1c4b22bfff3f15f8112a0ff96a7c90868a84637bcdbe645174de362658031556
+  sha256: 7d6fd6e7029e353408a89e6a0a40949a01a77450bde9ee6dd6969ef85fc9e5db
   bytes: 93212
 - path: bsi_pfs/adopted_international_standard.yaml
-  sha256: b9a45438f3ea3f95a501c35879b3d58765d05b7cb278d3770efdb4e72f483b96
+  sha256: d2dadd4e74dd7a5dd48a72122fcfccb9b750120112ab81c3980071f0d878cdb2
   bytes: 26571
 - path: bsi_pfs/british_standard.yaml
-  sha256: 5c9affd058790fdf997cae9d9503203197ca9df26dd10ef6fa8a9d9e3a87e782
+  sha256: f20a506f558dd2eb1c3297cd98310d20a9983ddcf801034fcfaa2b5f5ff304f1
   bytes: 66832
 - path: bsi_pfs/consolidated_identifier.yaml
-  sha256: baf39c3be5b1f812781a7f4a6b10d2dd212189d857a1e39677e00b54406dddeb
-  bytes: 38842
+  sha256: f148ba93971d696594903ce00c7772c7f3d13d5dd2b74802d586fff43ffc0d07
+  bytes: 53104
 - path: bsi_pfs/draft_document.yaml
-  sha256: 8f4a3a972a2b65fdf7140101a28177ba78afa24ebe5d7a10a623f20b35dd0cdd
+  sha256: 2629b522f70ef8aa74e19868620818c1a46d5cf028cb9a717ebab4c94d89d63f
   bytes: 8139
 - path: bsi_pfs/publicly_available_specification.yaml
-  sha256: 7bc6fb82b4e83ff76ac29044e12fcf01d181574ff86a9b05b6688a76cb93e4e1
+  sha256: 59834f4e00a4fdd6acb716f4cd97a0e33a383f33ea75df57056ee187f3f6382a
   bytes: 40534
 - path: bsi_pfs/published_document.yaml
-  sha256: 6889497c9032e9c7aeb44e1ccd203e4241d6bce88263abef579674da45727124
+  sha256: 6b029110f8a4a0e2dc9f012b817c985a39a49468a2c68261ab49a850a55d7ed1
   bytes: 47715
+- path: bsi_pfs/standalone_amendment.yaml
+  sha256: 75b2e20af0ee1023b7f071c3ea40856314b6f89ed4e6be9b57aacc3eb9d8cd05
+  bytes: 774
 - path: bsi_pfs/technical_specification.yaml
-  sha256: a414def7b9812f919f11a8b40a56de6062f93f72f46b307ea6aa4163b30696ff
+  sha256: 408363c67c8d928d93857abfcd5071e9514a6f6348fef91bab2e9cf04280f0ac
   bytes: 1984
 - path: calconnect/_negative.yaml
   sha256: 7e1d16af4035763d528e84689613b9345a2f73f6a7202a49b400a62dd29c62e7
