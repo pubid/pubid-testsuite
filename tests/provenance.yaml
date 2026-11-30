@@ -13,11 +13,11 @@ oracle:
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
 repository:
-  commit: 7193e02ba628a14b168390d91653b959122951f0
+  commit: b61495926e96d8f6e9d1a1fb89ad02d391ee792d
   clean: false
   dirty_paths:
-  - tests/cen_cenelec/adopted_european_norm.yaml
-  - tests/cen_cenelec/consolidated_identifier.yaml
+  - tests/cen_pfs/adopted_european_norm.yaml
+  - tests/cen_pfs/consolidated_identifier.yaml
   - tests/provenance.yaml
 ruby:
   version: 4.0.7
@@ -383,8 +383,8 @@ payloads:
   sha256: 6b09d53ba84c17a906c9053f0dd48b3823127be1d7172d37d94c08f919a6a755
   bytes: 625
 - path: cen_pfs/adopted_european_norm.yaml
-  sha256: a67c705e51cd4f103a70073966cb817d95f26ea4e41c35b1845621d00d76e8f6
-  bytes: 5806
+  sha256: 50f1b56388842c3a20cb8257bdb23f0e5aaba99fcd8668b04c82a6ad7cd5f2ed
+  bytes: 5960
 - path: cen_pfs/amendment.yaml
   sha256: 958ab46a08e56bdda31ec6258b441307f52fc0eee059e8e7e69b6bcc4a9bf507
   bytes: 4903
@@ -395,8 +395,8 @@ payloads:
   sha256: 5b746679af2242147706f6a3ba52a338244d299d3841daf891d759727df5371d
   bytes: 258
 - path: cen_pfs/consolidated_identifier.yaml
-  sha256: 61e756917ad771df2977222dfe32e99a0658c459b62ee438c1b49bf7c5df7e44
-  bytes: 7573
+  sha256: eae4c01e45af34b06754e5f1fe9d5d847abc209ed72bccff71318245683d56c3
+  bytes: 10524
 - path: cen_pfs/corrigendum.yaml
   sha256: 9f90839a6765593927138a34f7a9d13c6898ddc864ff9ecead3ba461e60fac15
   bytes: 4673
