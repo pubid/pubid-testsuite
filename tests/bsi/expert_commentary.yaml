@@ -152,6 +152,14 @@
     _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:bsi:adopted-european-norm
+          base:
+            _type: pubid:cencenelec:european-norm
+            number: '55011'
+            year: '2016'
       identifiers:
       - _type: pubid:bsi:adopted-european-norm
         base:
