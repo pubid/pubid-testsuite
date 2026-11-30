@@ -1,0 +1,120 @@
+name: flywheel
+
+# The attestation flywheel nightly (pubid/pubid-testsuite#131, umbrella
+# pubid/pubid#809): harvest the relaton-data-* datasets -> normalize
+# (docid strings only) -> dedupe against the corpus + the queue -> the
+# pubid-grammar telemetry triage -> candidate rows -> the review PR.
+#
+# The PR is NEVER auto-merged: candidates become corpus rows only
+# through the round mechanics after human review. The corpus gates never
+# loosen - this workflow touches candidates/ + coverage-matrix.json
+# only, never tests/.
+
+on:
+  schedule:
+    # nightly, off the hour
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "comma-separated sources (default: the relaton-data-* set)"
+        required: false
+        default: ""
+      max_candidates:
+        description: "candidate rows proposed per round"
+        required: false
+        default: "500"
+      seconds:
+        description: "wall-clock budget for the round"
+        required: false
+        default: "1500"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: flywheel-round
+  cancel-in-progress: false
+
+jobs:
+  round:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          autocrlf: false
+          # full history: the flywheel branch rebases onto main
+          fetch-depth: 0
+      - uses: actions/checkout@v7
+        with:
+          repository: pubid/pubid-grammar
+          ref: main
+          path: pubid-grammar
+          autocrlf: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+      # the classification engine, at the pin telemetry-triage.rb uses
+      # (PubidTests::Flywheel::Triage::DEFAULT_PARSANOL_VERSION)
+      - name: Install the pinned classification engine
+        run: gem install parsanol -v 1.5.1.0 --no-document
+      - name: Round (harvest -> triage -> candidate rows)
+        run: |
+          SOURCES="${{ inputs.sources }}"
+          ruby tools/harvest/run.rb \
+            ${SOURCES:+--sources "$SOURCES"} \
+            --max-candidates "${{ inputs.max_candidates || '500' }}" \
+            --seconds "${{ inputs.seconds || '1500' }}" \
+            --grammar-dir "${{ github.workspace }}/pubid-grammar"
+      - name: Land the round on the flywheel branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ROUND_BODY: /tmp/pubid-flywheel/pr-body.md
+        run: |
+          set -euo pipefail
+          BRANCH=flywheel/candidates
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # The branch accumulates rounds until the review PR merges; it
+          # rebases onto main each night. On a rebase conflict (the
+          # queue is add-only YAML, so this is rare) the branch is
+          # rebuilt from main - unmerged rows would be re-proposed by
+          # the next round rather than lost silently.
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+            git fetch origin "$BRANCH"
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git rebase origin/main || {
+              git rebase --abort
+              git reset --hard origin/main
+            }
+          else
+            git checkout -B "$BRANCH" origin/main
+          fi
+
+          # Explicit paths only - never a stage-all.
+          git add candidates coverage-matrix.json
+          if git diff --cached --quiet; then
+            echo "round produced no changes - nothing to land"
+            exit 0
+          fi
+          echo "staged:"
+          git diff --cached --name-only
+          git commit -m "Flywheel round: harvest -> triage -> candidate rows (issue #131)"
+          git push origin "$BRANCH"
+
+          # the review PR: created once, updated each round
+          gh label create flywheel --color 0e8a16 \
+            --description "attestation flywheel candidates" --force || true
+          NUMBER=$(gh pr list --head "$BRANCH" --state open --json number \
+            --jq '.[0].number')
+          if [ -z "$NUMBER" ]; then
+            gh pr create --base main --head "$BRANCH" \
+              --title "Flywheel: candidate corpus rows (attested + provenance)" \
+              --body-file "$ROUND_BODY" --label flywheel
+          else
+            gh pr edit "$NUMBER" --body-file "$ROUND_BODY"
+          fi
