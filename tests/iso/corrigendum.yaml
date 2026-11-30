@@ -949,6 +949,15 @@
       year: '1995'
       copublishers:
       - CEI
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '10164'
+          part: '5'
+          year: '1993'
+          copublishers:
+          - CEI
       base:
         _type: pubid:iso:international-standard
         number: '10164'
@@ -1020,6 +1029,15 @@
       year: '2016'
       copublishers:
       - IEC
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '13818'
+          part: '1'
+          year: '2015'
+          copublishers:
+          - IEC
       base:
         _type: pubid:iso:international-standard
         number: '13818'
@@ -1226,6 +1244,15 @@
       year: '2010'
       copublishers:
       - IEC
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '15938'
+          part: '7'
+          year: '2003'
+          copublishers:
+          - IEC
       base:
         _type: pubid:iso:international-standard
         number: '15938'
@@ -1316,6 +1343,15 @@
       year: '2015'
       copublishers:
       - IEC
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '19794'
+          part: '7'
+          year: '2014'
+          copublishers:
+          - IEC
       base:
         _type: pubid:iso:international-standard
         number: '19794'
