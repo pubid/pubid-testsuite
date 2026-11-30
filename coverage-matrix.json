@@ -1,0 +1,696 @@
+{
+  "format": "pubid-testsuite/coverage-matrix/1",
+  "generated_at": "2026-11-30T05:41:07Z",
+  "generator": "tools/harvest (the attestation flywheel, pubid/pubid-testsuite#131)",
+  "corpus": {
+    "flavors": 52,
+    "cases": 128859
+  },
+  "queue": {
+    "rows": 600,
+    "by_classification": {
+      "grammar_gap": 600
+    }
+  },
+  "sources": [
+    {
+      "source": "relaton-data-iec",
+      "status": "ok",
+      "scan_mode": "full",
+      "pool_unique": 65947,
+      "covered": 7786,
+      "classified": {
+        "parses_clean": 54949,
+        "grammar_gap": 1363,
+        "new_flavor": 1849
+      },
+      "proposed": 600,
+      "overflow": 57561
+    }
+  ],
+  "flavors": [
+    {
+      "flavor": "adobe",
+      "cases": 3,
+      "canonical": 3,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "amca",
+      "cases": 47,
+      "canonical": 39,
+      "debt": 4,
+      "negatives": 4,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "ansi",
+      "cases": 196,
+      "canonical": 196,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 6,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": [
+        {
+          "source": "relaton-data-iec",
+          "pool": 6,
+          "proposed": 0
+        }
+      ]
+    },
+    {
+      "flavor": "api",
+      "cases": 193,
+      "canonical": 193,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "arxiv",
+      "cases": 44,
+      "canonical": 14,
+      "debt": 15,
+      "negatives": 15,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "ashrae",
+      "cases": 2179,
+      "canonical": 2178,
+      "debt": 1,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "asme",
+      "cases": 727,
+      "canonical": 727,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 5,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": [
+        {
+          "source": "relaton-data-iec",
+          "pool": 5,
+          "proposed": 0
+        }
+      ]
+    },
+    {
+      "flavor": "astm",
+      "cases": 248,
+      "canonical": 248,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 1,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": [
+        {
+          "source": "relaton-data-iec",
+          "pool": 1,
+          "proposed": 0
+        }
+      ]
+    },
+    {
+      "flavor": "bipm",
+      "cases": 112,
+      "canonical": 107,
+      "debt": 0,
+      "negatives": 5,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "bsi",
+      "cases": 1662,
+      "canonical": 1500,
+      "debt": 84,
+      "negatives": 78,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "bsi_pfs",
+      "cases": 2378,
+      "canonical": 843,
+      "debt": 1457,
+      "negatives": 78,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "calconnect",
+      "cases": 197,
+      "canonical": 189,
+      "debt": 0,
+      "negatives": 8,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "calconnect_pfs",
+      "cases": 197,
+      "canonical": 189,
+      "debt": 0,
+      "negatives": 8,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "ccsds",
+      "cases": 490,
+      "canonical": 490,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "cen_cenelec",
+      "cases": 219,
+      "canonical": 189,
+      "debt": 16,
+      "negatives": 14,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "cen_pfs",
+      "cases": 229,
+      "canonical": 190,
+      "debt": 25,
+      "negatives": 14,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "cie",
+      "cases": 365,
+      "canonical": 365,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "csa",
+      "cases": 990,
+      "canonical": 830,
+      "debt": 80,
+      "negatives": 80,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "doi",
+      "cases": 7,
+      "canonical": 3,
+      "debt": 0,
+      "negatives": 4,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "doi_pfs",
+      "cases": 7,
+      "canonical": 3,
+      "debt": 0,
+      "negatives": 4,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "easc",
+      "cases": 167,
+      "canonical": 167,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "ecma",
+      "cases": 833,
+      "canonical": 833,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "etsi",
+      "cases": 24718,
+      "canonical": 24718,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "etsi_pfs",
+      "cases": 24718,
+      "canonical": 24718,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "eu",
+      "cases": 29,
+      "canonical": 15,
+      "debt": 7,
+      "negatives": 7,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "evs",
+      "cases": 35,
+      "canonical": 35,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "gb",
+      "cases": 15,
+      "canonical": 10,
+      "debt": 0,
+      "negatives": 5,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "gost",
+      "cases": 199,
+      "canonical": 199,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "iala",
+      "cases": 892,
+      "canonical": 880,
+      "debt": 6,
+      "negatives": 6,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "iana",
+      "cases": 35,
+      "canonical": 30,
+      "debt": 0,
+      "negatives": 5,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "idf",
+      "cases": 65,
+      "canonical": 65,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "iec",
+      "cases": 12619,
+      "canonical": 12357,
+      "debt": 130,
+      "negatives": 132,
+      "harvest_pool": 49866,
+      "proposed": 600,
+      "queue": 600,
+      "thin": true,
+      "sources": [
+        {
+          "source": "relaton-data-iec",
+          "pool": 49866,
+          "proposed": 600
+        }
+      ]
+    },
+    {
+      "flavor": "ieee",
+      "cases": 9888,
+      "canonical": 9414,
+      "debt": 137,
+      "negatives": 337,
+      "harvest_pool": 317,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": [
+        {
+          "source": "relaton-data-iec",
+          "pool": 317,
+          "proposed": 0
+        }
+      ]
+    },
+    {
+      "flavor": "ietf",
+      "cases": 2526,
+      "canonical": 2526,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "iho",
+      "cases": 192,
+      "canonical": 184,
+      "debt": 4,
+      "negatives": 4,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "isbn",
+      "cases": 7,
+      "canonical": 3,
+      "debt": 0,
+      "negatives": 4,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "iso",
+      "cases": 7661,
+      "canonical": 7652,
+      "debt": 6,
+      "negatives": 3,
+      "harvest_pool": 6117,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": [
+        {
+          "source": "relaton-data-iec",
+          "pool": 6117,
+          "proposed": 0
+        }
+      ]
+    },
+    {
+      "flavor": "itu",
+      "cases": 2756,
+      "canonical": 2756,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "jcgm",
+      "cases": 31,
+      "canonical": 31,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "jis",
+      "cases": 10575,
+      "canonical": 10575,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "nist",
+      "cases": 19827,
+      "canonical": 19827,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "oasis",
+      "cases": 45,
+      "canonical": 45,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "ogc",
+      "cases": 94,
+      "canonical": 88,
+      "debt": 0,
+      "negatives": 6,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "oiml",
+      "cases": 95,
+      "canonical": 90,
+      "debt": 0,
+      "negatives": 5,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "omg",
+      "cases": 26,
+      "canonical": 21,
+      "debt": 0,
+      "negatives": 5,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "plateau",
+      "cases": 118,
+      "canonical": 118,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "sae",
+      "cases": 18,
+      "canonical": 15,
+      "debt": 0,
+      "negatives": 3,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "tgpp",
+      "cases": 32,
+      "canonical": 32,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "un",
+      "cases": 9,
+      "canonical": 4,
+      "debt": 0,
+      "negatives": 5,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "w3c",
+      "cases": 29,
+      "canonical": 29,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "wmo",
+      "cases": 64,
+      "canonical": 40,
+      "debt": 12,
+      "negatives": 12,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
+      "flavor": "xsf",
+      "cases": 51,
+      "canonical": 51,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    }
+  ],
+  "thin_flavors": [
+    "iec"
+  ]
+}

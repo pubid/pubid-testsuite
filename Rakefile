@@ -66,3 +66,12 @@ namespace :round do
     sh(*round_freeze_cmd(args[:flavor], %w[--check] + extra))
   end
 end
+
+namespace :flywheel do
+  desc "One attestation-flywheel round: harvest -> triage -> candidate " \
+       "rows (issue #131). Arguments go straight to tools/harvest/run.rb, " \
+       "e.g. rake flywheel:round[--sources relaton-data-iec]"
+  task :round, [:args] do |_t, args|
+    sh "ruby #{File.join(__dir__, 'tools', 'harvest', 'run.rb')} #{args[:args]}".strip
+  end
+end
