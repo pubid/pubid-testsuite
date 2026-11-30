@@ -3365,42 +3365,48 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.00712ae65c6e
   input: 21/30445138 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.2255b120a339
   input: 22/30451543 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.cd925751a5a4
   input: 24/30488529 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.7084275ff19c
   input: 24/30491426 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.7c529e804b04
   input: 24/30493220 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.b310dc97b19c
   input: BS A 242-A 245:1974+A1:2017
   expect:
@@ -3892,63 +3898,72 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.6a635d64ab6a
   input: DISC PD 1999-3:2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.cf347fa951b8
   input: DISC PD 1999-2:2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.ae1b0d9185f5
   input: DISC PD 1999-1:2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3048374fb59d
   input: DISC PD 1999-3:1999
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3f54663539e7
   input: DISC PD 3004:1998
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.5f7973daf0d1
   input: DISC PD 0008:1996
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.1819bf7d4e02
   input: DISC PD 0005:1995
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.909824c7fb26
   input: DISC PD 1999-1:1998
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3a04f60fa240
   input: BS EN ISO 13485 Expert Commentary
   expect:
@@ -4519,126 +4534,144 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.29642b637570
   input: NA to BS EN 1999-1-3:2007+A1:2011
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.211aad85a5fa
   input: NA+A1:2015 to BS EN 1993-1-4:2006+A1:2015
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.31cba1ddd741
   input: NA+A1:2012 to BS EN 1993-2:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.c317f4dc81a2
   input: NA+A1:2012 to BS EN 1993-5:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.775bcebf2cb7
   input: NA+A1:2014 to BS EN 1991-1-7:2006+A1:2014
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.4fad018edc0d
   input: NA+A1:2014 to BS EN 1996-3:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.a588a28f2695
   input: NA+A1:2014 to BS EN 1997-1:2004+A1:2013
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.f991b66445dd
   input: NA+A1:2016 to BS EN 1993-1-5:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3553c8f79b80
   input: NA+A2:2014 to BS EN 1992-1-1:2004+A1:2014
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.4a9bc67bad83
   input: NA to BS EN 1996-1-2:2005
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.9c87f614bfc1
   input: NA to BS EN 1996-2:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.b04192ce6c03
   input: NA to BS EN 1998-5:2004
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.5757bc68c384
   input: NA to BS EN 1998-6:2005
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.650073699ba5
   input: NA to BS EN 1999-1-2:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.bd57e1576c9a
   input: NA to BS EN 1999-1-2:2023
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3462b8ac05c6
   input: NA to BS EN 1999-1-4:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.ff1f930d4537
   input: NA to BS EN 1999-1-5:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.cd5a7276be45
   input: PD 6430/1:1970
   expect:
@@ -4742,34 +4775,6 @@
     expected one of ['':'', ''-'', ''‑'', ''‐'', ''Edition'', ''Ed.'', ''ED'', ''Ed'',
     ''/'', '' '', ''|'', ''('', ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'',
     ''PDAM'', ''DAM''] at line 1 char 11.'
-- id: bsi_pfs.debt.c468ec16216d
-  input: AMD 11015
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
-- id: bsi_pfs.debt.3f0938db6100
-  input: AMD 16019
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
-- id: bsi_pfs.debt.134d58c59902
-  input: AMD 6262
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
-- id: bsi_pfs.debt.3941179cc4cc
-  input: AMD 7602
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
 - id: bsi_pfs.debt.3fd5232737ec
   input: BS 1000[9]:Supplement No. 1:1972
   expect:
@@ -4878,21 +4883,24 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.974f4b345dcb
   input: Supplement No. 2 (1970) to BS 1831:1969
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.2911f1fdc57f
   input: Supplement No. 3 (1974) to BS 1831:1969
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.9ae6404c0320
   input: BS 2011-3A & B:Supplement No. 1:1980
   expect:
@@ -7163,34 +7171,6 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''-'', '':'', ''/'', ''+''] at line 1 char 6.'
-- id: bsi_pfs.debt.c468ec16216d
-  input: AMD 11015
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
-- id: bsi_pfs.debt.3f0938db6100
-  input: AMD 16019
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
-- id: bsi_pfs.debt.134d58c59902
-  input: AMD 6262
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
-- id: bsi_pfs.debt.3941179cc4cc
-  input: AMD 7602
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
 - id: bsi_pfs.debt.404e28ee5cff
   input: BS 2011-2.1Z/AMD:1977
   expect:
@@ -8577,77 +8557,88 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.29642b637570
   input: NA to BS EN 1999-1-3:2007+A1:2011
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.dfd50521ffd6
   input: NA+A1:15 to BS EN 1993-1-4:2006+A1:2015
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.31cba1ddd741
   input: NA+A1:2012 to BS EN 1993-2:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.c317f4dc81a2
   input: NA+A1:2012 to BS EN 1993-5:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.775bcebf2cb7
   input: NA+A1:2014 to BS EN 1991-1-7:2006+A1:2014
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.a0c6d71b2a1d
   input: NA+A1:2014 to BS EN 1993-1-1:2005+A1:14
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.4fad018edc0d
   input: NA+A1:2014 to BS EN 1996-3:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.a588a28f2695
   input: NA+A1:2014 to BS EN 1997-1:2004+A1:2013
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.f991b66445dd
   input: NA+A1:2016 to BS EN 1993-1-5:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.da2c78cff2bc
   input: NA+A2:14 to BS EN 1992-1-1:2004+A1:2014
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.79d83e364c11
   input: PD 7974-4:2003 PD 8010-1:2015+A1:2016
   expect:
@@ -8661,42 +8652,48 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.00712ae65c6e
   input: 21/30445138 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.2255b120a339
   input: 22/30451543 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.cd925751a5a4
   input: 24/30488529 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.7084275ff19c
   input: 24/30491426 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.7c529e804b04
   input: 24/30493220 DC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.7426ea6f6b25
   input: BS 9074 N002:1974
   expect:
@@ -8831,210 +8828,240 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.6a635d64ab6a
   input: DISC PD 1999-3:2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.cf347fa951b8
   input: DISC PD 1999-2:2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.ae1b0d9185f5
   input: DISC PD 1999-1:2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3048374fb59d
   input: DISC PD 1999-3:1999
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3f54663539e7
   input: DISC PD 3004:1998
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.5f7973daf0d1
   input: DISC PD 0008:1996
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.75b9174e38ac
   input: DISC PD 2000-2:1997
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.1819bf7d4e02
   input: DISC PD 0005:1995
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.909824c7fb26
   input: DISC PD 1999-1:1998
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.96c5e5f9cb06
   input: EP 210
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.2b704e9a4365
   input: EP 526
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.6bd325ed1266
   input: EP 201
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.ab9576af1565
   input: EP 203
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.8a0c0be849f9
   input: EP 207
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.fd544eb5f582
   input: EP 526:2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.f6820076e2a3
   input: EP 206
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.e100cd8fbf3d
   input: ep 2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.9fd337e80b2f
   input: EP 220
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.83226363d6f0
   input: EP 230
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.5286d4f36b3c
   input: EP 511
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.68c2fbe8464d
   input: EP 203:2000
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.eea8d458dbc3
   input: EP 201:1998
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.ca80812f0cc3
   input: EP 200
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.c68cc9f4b94f
   input: EP 202:1997
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.bcbb0cb8e404
   input: EP 200 Version 3.0
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.78232f2262b5
   input: EP 203:1997
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.bd376a03e435
   input: EP 202:1996
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.da53573ab4a6
   input: EP 202:1995
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.7b7cbb4c6071
   input: EP 201:1995
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3a04f60fa240
   input: BS EN ISO 13485 Expert Commentary
   expect:
@@ -9443,91 +9470,104 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.42a1002efd1b
   input: Handbook 3:1985
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.94a67d0a2a47
   input: HB 10146:1998
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.844e93a280b0
   input: Handbook 26:1996
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.4a4f04b7c256
   input: Handbook 22-2:1992
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.d7f933692bdb
   input: HB 10140:1997
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.2d53f4f2882c
   input: HB 10170:1999
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.aa878b59560d
   input: HB 10168:1999
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.4a4d80054ebc
   input: HB 10204:2002
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.2a92e4214c3c
   input: HB 10105:1996
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.7164f7f7f412
   input: HB 10051:1994
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.2941df1d7c52
   input: HB 10213:2001
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3dc0fdd03b7c
   input: HB 10005:1995
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.56f88a941e48
   input: BS 5000:Index:1981
   expect:
@@ -9754,154 +9794,176 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.9c87f614bfc1
   input: NA to BS EN 1996-2:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.b04192ce6c03
   input: NA to BS EN 1998-5:2004
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.5757bc68c384
   input: NA to BS EN 1998-6:2005
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.a1bb6ec45311
   input: NA to BS EN 1999-1-1:2007+A1:2009
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.650073699ba5
   input: NA to BS EN 1999-1-2:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.bd57e1576c9a
   input: NA to BS EN 1999-1-2:2023
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.29642b637570
   input: NA to BS EN 1999-1-3:2007+A1:2011
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.3462b8ac05c6
   input: NA to BS EN 1999-1-4:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.ff1f930d4537
   input: NA to BS EN 1999-1-5:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.dfd50521ffd6
   input: NA+A1:15 to BS EN 1993-1-4:2006+A1:2015
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.31cba1ddd741
   input: NA+A1:2012 to BS EN 1993-2:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.c317f4dc81a2
   input: NA+A1:2012 to BS EN 1993-5:2007
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.775bcebf2cb7
   input: NA+A1:2014 to BS EN 1991-1-7:2006+A1:2014
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.a0c6d71b2a1d
   input: NA+A1:2014 to BS EN 1993-1-1:2005+A1:14
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.4fad018edc0d
   input: NA+A1:2014 to BS EN 1996-3:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.a588a28f2695
   input: NA+A1:2014 to BS EN 1997-1:2004+A1:2013
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.f991b66445dd
   input: NA+A1:2016 to BS EN 1993-1-5:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.da2c78cff2bc
   input: NA+A2:14 to BS EN 1992-1-1:2004+A1:2014
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.e7d990572a12
   input: PP 7307:1986
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.ce921b9094ce
   input: PP 7722:2006
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.6430663b76c0
   input: PP 888:1982
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.cd5a7276be45
   input: PD 6430/1:1970
   expect:
@@ -10613,21 +10675,24 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.974f4b345dcb
   input: Supplement No. 2 (1970) to BS 1831:1969
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.2911f1fdc57f
   input: Supplement No. 3 (1974) to BS 1831:1969
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.9ae6404c0320
   input: BS 2011-3A & B:Supplement No. 1:1980
   expect:
@@ -10692,7 +10757,8 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.d1260c05238f
   input: BS 8501:2002 PDF
   expect:
@@ -10963,7 +11029,8 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS''] at line 1 char 1.'
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
 - id: bsi_pfs.debt.10735c28b197
   input: PD 6079-4:2006 (Book)
   expect:
