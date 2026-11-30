@@ -5,6 +5,13 @@
     number: '1'
     year: '2015'
     publisher: IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '62304'
+        year: '2006'
+        publisher: IEC
     base:
       _type: pubid:iso:international-standard
       number: '62304'
@@ -20,6 +27,14 @@
     number: '1'
     year: '2020'
     publisher: IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '62366'
+        part: '1'
+        year: '2015'
+        publisher: IEC
     base:
       _type: pubid:iso:international-standard
       number: '62366'
@@ -35,6 +50,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2015'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10231'
+        year: '2003'
     base:
       _type: pubid:iso:international-standard
       number: '10231'
@@ -48,6 +69,13 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '1998'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '105'
+        part: B01
+        year: '1994'
     base:
       _type: pubid:iso:international-standard
       number: '105'
@@ -62,6 +90,13 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '1998'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '105'
+        part: B02
+        year: '1994'
     base:
       _type: pubid:iso:international-standard
       number: '105'
@@ -76,6 +111,13 @@
     _type: pubid:iso:amendment
     number: '2'
     year: '2000'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '105'
+        part: B02
+        year: '1994'
     base:
       _type: pubid:iso:international-standard
       number: '105'
@@ -90,6 +132,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: pwi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10791'
+        part: '6'
+        year: '2014'
     base:
       _type: pubid:iso:international-standard
       number: '10791'
@@ -104,6 +153,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10993'
+        part: '18'
+        year: '2020'
     base:
       _type: pubid:iso:international-standard
       number: '10993'
@@ -124,6 +180,13 @@
     languages:
     - code: en
       original_code: E
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10993'
+        part: '4'
+        year: '2002'
     base:
       _type: pubid:iso:international-standard
       number: '10993'
@@ -141,6 +204,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2018'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11070'
+        year: '2014'
     base:
       _type: pubid:iso:international-standard
       number: '11070'
@@ -154,6 +223,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11137'
+        part: '2'
+        year: '2013'
     base:
       _type: pubid:iso:international-standard
       number: '11137'
@@ -171,6 +247,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11311'
+        year: '2011'
     base:
       _type: pubid:iso:international-standard
       number: '11311'
@@ -184,6 +266,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11855'
+        part: '1'
+        year: '2021'
     base:
       _type: pubid:iso:international-standard
       number: '11855'
@@ -198,6 +287,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11855'
+        part: '2'
+        year: '2021'
     base:
       _type: pubid:iso:international-standard
       number: '11855'
@@ -212,6 +308,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11855'
+        part: '5'
+        year: '2021'
     base:
       _type: pubid:iso:international-standard
       number: '11855'
@@ -229,6 +332,12 @@
     languages:
     - code: fr
       original_code: fr
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '1247'
+        year: '1974'
     base:
       _type: pubid:iso:international-standard
       number: '1247'
@@ -248,6 +357,12 @@
     languages:
     - code: fr
       original_code: fr
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '13017'
+        year: '2012'
     base:
       _type: pubid:iso:international-standard
       number: '13017'
@@ -267,6 +382,12 @@
     languages:
     - code: en
       original_code: en
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '13688'
+        year: '2013'
     base:
       _type: pubid:iso:international-standard
       number: '13688'
@@ -280,6 +401,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2021'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14021'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '14021'
@@ -293,6 +420,12 @@
     _type: pubid:iso:amendment
     number: '2'
     year: '2020'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14044'
+        year: '2006'
     base:
       _type: pubid:iso:international-standard
       number: '14044'
@@ -306,6 +439,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2021'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14930'
+        year: '2012'
     base:
       _type: pubid:iso:international-standard
       number: '14930'
@@ -322,6 +461,12 @@
     - code: fr
       original_code: fr
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '15002'
+        year: '2008'
     base:
       _type: pubid:iso:international-standard
       number: '15002'
@@ -342,6 +487,12 @@
     - code: fr
       original_code: F
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '15002'
+        year: '2008'
     base:
       _type: pubid:iso:international-standard
       number: '15002'
@@ -355,6 +506,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2021'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '15372'
+        year: '2000'
     base:
       _type: pubid:iso:international-standard
       number: '15372'
@@ -368,6 +525,13 @@
     _type: pubid:iso:amendment
     number: '2'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '15614'
+        part: '1'
+        year: '2017'
     base:
       _type: pubid:iso:international-standard
       number: '15614'
@@ -385,6 +549,13 @@
     _type: pubid:iso:amendment
     number: '2'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '15874'
+        part: '2'
+        year: '2013'
     base:
       _type: pubid:iso:international-standard
       number: '15874'
@@ -402,6 +573,13 @@
     _type: pubid:iso:amendment
     number: '2'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '15874'
+        part: '3'
+        year: '2013'
     base:
       _type: pubid:iso:international-standard
       number: '15874'
@@ -420,6 +598,13 @@
     - code: en
       original_code: E
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '15874'
+        part: '3'
+        year: '2013'
     base:
       _type: pubid:iso:international-standard
       number: '15874'
@@ -434,6 +619,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '15877'
+        part: '5'
+        year: '2009'
     base:
       _type: pubid:iso:international-standard
       number: '15877'
@@ -452,6 +644,13 @@
     number: '1'
     stage_iteration: '2'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -468,6 +667,13 @@
     stage_iteration: '2'
     year: '2022'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -483,6 +689,13 @@
     number: '2'
     stage_iteration: '2'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -499,6 +712,13 @@
     stage_iteration: '2'
     year: '2022'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -516,6 +736,13 @@
     languages:
     - code: fr
       original_code: F
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -534,6 +761,13 @@
     number: '1'
     stage_iteration: '3'
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -550,6 +784,13 @@
     stage_iteration: '3'
     year: '2022'
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -565,6 +806,13 @@
     number: '2'
     stage_iteration: '3'
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -581,6 +829,13 @@
     stage_iteration: '3'
     year: '2022'
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -596,6 +851,13 @@
     number: '1'
     stage_iteration: '3'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -615,6 +877,13 @@
     stage_iteration: '3'
     year: '2002'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -633,6 +902,13 @@
     number: '2'
     stage_iteration: '3'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -652,6 +928,13 @@
     stage_iteration: '3'
     year: '2002'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -670,6 +953,13 @@
     number: '1'
     stage_iteration: '3'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -689,6 +979,13 @@
     stage_iteration: '3'
     year: '2022'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -707,6 +1004,13 @@
     number: '2'
     stage_iteration: '3'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -726,6 +1030,13 @@
     stage_iteration: '3'
     year: '2022'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -744,6 +1055,13 @@
     number: '1'
     stage_iteration: '2'
     stage: np_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -760,6 +1078,13 @@
     stage_iteration: '2'
     year: '2022'
     stage: np_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -775,6 +1100,13 @@
     number: '2'
     stage_iteration: '2'
     stage: np_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -791,6 +1123,13 @@
     stage_iteration: '2'
     year: '2022'
     stage: np_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -806,6 +1145,13 @@
     number: '1'
     stage_iteration: '2'
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -822,6 +1168,13 @@
     stage_iteration: '2'
     year: '2022'
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -837,6 +1190,13 @@
     number: '2'
     stage_iteration: '2'
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -853,6 +1213,13 @@
     stage_iteration: '2'
     year: '2022'
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '17301'
+        part: '1'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '17301'
@@ -870,6 +1237,12 @@
     languages:
     - code: fr
       original_code: fr
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '178'
+        year: '2010'
     base:
       _type: pubid:iso:international-standard
       number: '178'
@@ -886,6 +1259,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: prf_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '18362'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '18362'
@@ -899,6 +1278,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19110'
+        year: '2005'
     base:
       _type: pubid:iso:international-standard
       number: '19110'
@@ -912,6 +1297,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19110'
+        year: '2005'
     base:
       _type: pubid:iso:international-standard
       number: '19110'
@@ -927,6 +1318,13 @@
   identifier:
     _type: pubid:iso:amendment
     number: '1'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19115'
+        part: '2'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '19115'
@@ -941,6 +1339,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: pwi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19115'
+        year: '2003'
     base:
       _type: pubid:iso:international-standard
       number: '19115'
@@ -954,6 +1358,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19119'
+        year: '2005'
     base:
       _type: pubid:iso:international-standard
       number: '19119'
@@ -970,6 +1380,13 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2021'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19135'
+        part: '1'
+        year: '2015'
     base:
       _type: pubid:iso:international-standard
       number: '19135'
@@ -984,6 +1401,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2018'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19157'
+        year: '2013'
     base:
       _type: pubid:iso:international-standard
       number: '19157'
@@ -997,6 +1420,13 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2006'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19776'
+        part: '2'
+        year: '2005'
     base:
       _type: pubid:iso:international-standard
       number: '19776'
@@ -1014,6 +1444,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19973'
+        part: '2'
     base:
       _type: pubid:iso:international-standard
       number: '19973'
@@ -1034,6 +1470,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '20038'
+        year: '2017'
     base:
       _type: pubid:iso:international-standard
       number: '20038'
@@ -1047,6 +1489,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '20138'
+        part: '2'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '20138'
@@ -1061,6 +1510,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2021'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '21709'
+        year: '2020'
     base:
       _type: pubid:iso:international-standard
       number: '21709'
@@ -1074,6 +1529,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: prf_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '21940'
+        part: '11'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '21940'
@@ -1088,6 +1550,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: prf_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '21940'
+        part: '14'
+        year: '2012'
     base:
       _type: pubid:iso:international-standard
       number: '21940'
@@ -1102,6 +1571,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '21978'
+        year: '2021'
     base:
       _type: pubid:iso:international-standard
       number: '21978'
@@ -1115,6 +1590,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2012'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23125'
+        year: '2010'
     base:
       _type: pubid:iso:international-standard
       number: '23125'
@@ -1128,6 +1609,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: pwi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23591'
+        year: '2021'
     base:
       _type: pubid:iso:international-standard
       number: '23591'
@@ -1141,6 +1628,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2022'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '25424'
+        year: '2018'
     base:
       _type: pubid:iso:international-standard
       number: '25424'
@@ -1154,6 +1647,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '25862'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '25862'
@@ -1170,6 +1669,12 @@
     - code: en
       original_code: en
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '27608'
+        year: '2010'
     base:
       _type: pubid:iso:international-standard
       number: '27608'
@@ -1183,6 +1688,13 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2017'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '28927'
+        part: '1'
+        year: '2009'
     base:
       _type: pubid:iso:international-standard
       number: '28927'
@@ -1197,6 +1709,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2014'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '29767'
+        year: '2008'
     base:
       _type: pubid:iso:international-standard
       number: '29767'
@@ -1210,6 +1728,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: prf_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '30401'
+        year: '2018'
     base:
       _type: pubid:iso:international-standard
       number: '30401'
@@ -1223,6 +1747,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '3164'
+        year: '2013'
     base:
       _type: pubid:iso:international-standard
       number: '3164'
@@ -1242,6 +1772,12 @@
     - code: fr
       original_code: fr
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '3183'
+        year: '2012'
     base:
       _type: pubid:iso:international-standard
       number: '3183'
@@ -1258,6 +1794,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '3245'
+        year: '2015'
     base:
       _type: pubid:iso:international-standard
       number: '3245'
@@ -1275,6 +1817,13 @@
     number: '1'
     year: '2007'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '4254'
+        part: '1'
+        year: '2005'
     base:
       _type: pubid:iso:international-standard
       number: '4254'
@@ -1289,6 +1838,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2018'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '4918'
+        year: '2016'
     base:
       _type: pubid:iso:international-standard
       number: '4918'
@@ -1305,6 +1860,13 @@
     - code: fr
       original_code: fr
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '5149'
+        part: '1'
+        year: '2014'
     base:
       _type: pubid:iso:international-standard
       number: '5149'
@@ -1326,6 +1888,13 @@
     - code: fr
       original_code: F
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '5149'
+        part: '1'
+        year: '2014'
     base:
       _type: pubid:iso:international-standard
       number: '5149'
@@ -1343,6 +1912,12 @@
     languages:
     - code: de
       original_code: de
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '5492'
+        year: '2008'
     base:
       _type: pubid:iso:international-standard
       number: '5492'
@@ -1362,6 +1937,12 @@
     languages:
     - code: es
       original_code: es
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '5492'
+        year: '2008'
     base:
       _type: pubid:iso:international-standard
       number: '5492'
@@ -1381,6 +1962,12 @@
     languages:
     - code: fr
       original_code: fr
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '5492'
+        year: '2008'
     base:
       _type: pubid:iso:international-standard
       number: '5492'
@@ -1400,6 +1987,12 @@
     languages:
     - code: ru
       original_code: ru
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '5492'
+        year: '2008'
     base:
       _type: pubid:iso:international-standard
       number: '5492'
@@ -1416,6 +2009,12 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2018'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '5496'
+        year: '2006'
     base:
       _type: pubid:iso:international-standard
       number: '5496'
@@ -1432,6 +2031,12 @@
     - code: en
       original_code: en
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '668'
+        year: '2013'
     base:
       _type: pubid:iso:international-standard
       number: '668'
@@ -1445,6 +2050,12 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '668'
+        year: '2020'
     base:
       _type: pubid:iso:international-standard
       number: '668'
@@ -1461,6 +2072,12 @@
     _type: pubid:iso:amendment
     number: '4'
     year: '2021'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '7010'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '7010'
@@ -1474,6 +2091,12 @@
     _type: pubid:iso:amendment
     number: '5'
     year: '2022'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '7010'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '7010'
@@ -1487,6 +2110,12 @@
     _type: pubid:iso:amendment
     number: '114'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '7010'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '7010'
@@ -1503,6 +2132,12 @@
     _type: pubid:iso:amendment
     number: '118'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '7010'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '7010'
@@ -1519,6 +2154,12 @@
     _type: pubid:iso:amendment
     number: '124'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '7010'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '7010'
@@ -1535,6 +2176,12 @@
     _type: pubid:iso:amendment
     number: '125'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '7010'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '7010'
@@ -1551,6 +2198,12 @@
     _type: pubid:iso:amendment
     number: '129'
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '7010'
+        year: '2019'
     base:
       _type: pubid:iso:international-standard
       number: '7010'
@@ -1571,6 +2224,13 @@
     - code: fr
       original_code: F
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '7207'
+        part: '2'
+        year: '2011'
     base:
       _type: pubid:iso:international-standard
       number: '7207'
@@ -1585,6 +2245,12 @@
     _type: pubid:iso:amendment
     number: '2'
     year: '2004'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '772'
+        year: '1996'
     base:
       _type: pubid:iso:international-standard
       number: '772'
@@ -1598,6 +2264,13 @@
     _type: pubid:iso:amendment
     number: '2'
     year: '2007'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8124'
+        part: '1'
+        year: '2000'
     base:
       _type: pubid:iso:international-standard
       number: '8124'
@@ -1612,6 +2285,13 @@
     _type: pubid:iso:amendment
     number: '2'
     year: '2018'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8124'
+        part: '3'
+        year: '2010'
     base:
       _type: pubid:iso:international-standard
       number: '8124'
@@ -1626,6 +2306,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: pwi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8124'
+        part: '3'
+        year: '2020'
     base:
       _type: pubid:iso:international-standard
       number: '8124'
@@ -1640,6 +2327,13 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '2020'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8124'
+        part: '7'
+        year: '2015'
     base:
       _type: pubid:iso:international-standard
       number: '8124'
@@ -1657,6 +2351,12 @@
     languages:
     - code: fr
       original_code: fr
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8624'
+        year: '2011'
     base:
       _type: pubid:iso:international-standard
       number: '8624'
@@ -1676,6 +2376,12 @@
     languages:
     - code: ru
       original_code: ru
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8637'
+        year: '2010'
     base:
       _type: pubid:iso:international-standard
       number: '8637'
@@ -1695,6 +2401,12 @@
     - code: en
       original_code: en
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8727'
+        year: '1997'
     base:
       _type: pubid:iso:international-standard
       number: '8727'
@@ -1708,6 +2420,13 @@
     _type: pubid:iso:amendment
     number: '1'
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '9022'
+        part: '4'
+        year: '2014'
     base:
       _type: pubid:iso:international-standard
       number: '9022'
@@ -1722,6 +2441,11 @@
     _type: pubid:iso:amendment
     number: '1'
     year: '1999'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '9075'
     base:
       _type: pubid:iso:international-standard
       number: '9075'
@@ -1737,6 +2461,12 @@
     _type: pubid:iso:amendment
     number: '2'
     year: '2020'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '9660'
+        year: '1988'
     base:
       _type: pubid:iso:international-standard
       number: '9660'
@@ -1752,6 +2482,15 @@
     year: '2021'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10118'
+        part: '1'
+        year: '2016'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '10118'
@@ -1771,6 +2510,14 @@
     copublishers:
     - IEC
     stage: fpdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10373'
+        part: '6'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '10373'
@@ -1791,6 +2538,15 @@
     year: '2021'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10373'
+        part: '6'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '10373'
@@ -1809,6 +2565,14 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10646'
+        year: '2012'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '10646'
@@ -1829,6 +2593,14 @@
     year: '2019'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10646'
+        year: '2017'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '10646'
@@ -1846,6 +2618,14 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10646'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '10646'
@@ -1863,6 +2643,14 @@
     year: '1997'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11572'
+        year: '1997'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '11572'
@@ -1880,6 +2668,15 @@
     year: '2019'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11770'
+        part: '4'
+        year: '2017'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '11770'
@@ -1898,6 +2695,15 @@
     year: '2021'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '11770'
+        part: '4'
+        year: '2017'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '11770'
@@ -1916,6 +2722,13 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '12207'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '12207'
@@ -1935,6 +2748,14 @@
     copublishers:
     - IEC
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '13818'
+        part: '1'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '13818'
@@ -1955,6 +2776,15 @@
     year: '2014'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '13818'
+        part: '1'
+        year: '2013'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '13818'
@@ -1973,6 +2803,15 @@
     year: '2015'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '13818'
+        part: '1'
+        year: '2015'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '13818'
@@ -1991,6 +2830,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '13818'
+        part: '1'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '13818'
@@ -2009,6 +2857,15 @@
     year: '2008'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14165'
+        part: '122'
+        year: '2005'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14165'
@@ -2027,6 +2884,15 @@
     year: '2021'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14443'
+        part: '3'
+        year: '2018'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14443'
@@ -2048,6 +2914,15 @@
     copublishers:
     - IEC
     stage: fpdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14496'
+        part: '10'
+        year: '2014'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14496'
@@ -2066,6 +2941,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14496'
+        part: '10'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14496'
@@ -2084,6 +2968,14 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14496'
+        part: '12'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14496'
@@ -2101,6 +2993,15 @@
     copublishers:
     - IEC
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14496'
+        part: '12'
+        year: '2004'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14496'
@@ -2126,6 +3027,15 @@
     copublishers:
     - IEC
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14496'
+        part: '15'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14496'
@@ -2144,6 +3054,15 @@
     copublishers:
     - IEC
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14496'
+        part: '30'
+        year: '2018'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14496'
@@ -2165,6 +3084,15 @@
     year: '2010'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14496'
+        part: '3'
+        year: '2009'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '14496'
@@ -2183,6 +3111,15 @@
     year: '2006'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '18000'
+        part: '6'
+        year: '2004'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '18000'
@@ -2201,6 +3138,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '18013'
+        part: '2'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '18013'
@@ -2219,6 +3165,15 @@
     year: '2022'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '18013'
+        part: '3'
+        year: '2017'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '18013'
@@ -2237,6 +3192,15 @@
     year: '2021'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19566'
+        part: '5'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '19566'
@@ -2255,6 +3219,15 @@
     copublishers:
     - IEC
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19566'
+        part: '5'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '19566'
@@ -2274,6 +3247,15 @@
     copublishers:
     - IEC
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19776'
+        part: '2'
+        year: '2005'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '19776'
@@ -2295,6 +3277,15 @@
     year: '2014'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19788'
+        part: '1'
+        year: '2011'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '19788'
@@ -2316,6 +3307,15 @@
     copublishers:
     - IEC
     stage: fpdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19788'
+        part: '2'
+        year: '2011'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '19788'
@@ -2334,6 +3334,14 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19944'
+        year: '2017'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '19944'
@@ -2351,6 +3359,14 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '19973'
+        part: '2'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '19973'
@@ -2371,6 +3387,15 @@
     year: '2020'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '20000'
+        part: '2'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '20000'
@@ -2389,6 +3414,15 @@
     copublishers:
     - IEC
     stage: awi_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '21122'
+        part: '2'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '21122'
@@ -2407,6 +3441,15 @@
     year: '2021'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '21794'
+        part: '2'
+        year: '2021'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '21794'
@@ -2425,6 +3468,15 @@
     copublishers:
     - IEC
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23000'
+        part: '19'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23000'
@@ -2449,6 +3501,15 @@
     copublishers:
     - IEC
     stage: fpdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23001'
+        part: '8'
+        year: '2013'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23001'
@@ -2470,6 +3531,15 @@
     copublishers:
     - IEC
     stage: fpdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23001'
+        part: '9'
+        year: '2014'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23001'
@@ -2488,6 +3558,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23002'
+        part: '7'
+        year: '2021'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23002'
@@ -2506,6 +3585,15 @@
     year: '2008'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23003'
+        part: '1'
+        year: '2007'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23003'
@@ -2524,6 +3612,15 @@
     copublishers:
     - IEC
     stage: prf_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23003'
+        part: '4'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23003'
@@ -2545,6 +3642,15 @@
     copublishers:
     - IEC
     stage: fpdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '1'
+        year: '2014'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2563,6 +3669,15 @@
     year: '2018'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '2'
+        year: '2017'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2581,6 +3696,15 @@
     year: '2021'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '2'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2599,6 +3723,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '2'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2617,6 +3750,15 @@
     year: '2016'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '3'
+        year: '2015'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2635,6 +3777,15 @@
     year: '2017'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '3'
+        year: '2015'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2653,6 +3804,14 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '8'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2670,6 +3829,15 @@
     year: '2015'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23009'
+        part: '1'
+        year: '2014'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23009'
@@ -2688,6 +3856,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23009'
+        part: '1'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23009'
@@ -2706,6 +3883,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23090'
+        part: '2'
+        year: '2021'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23090'
@@ -2724,6 +3910,15 @@
     copublishers:
     - IEC
     stage: prf_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23091'
+        part: '3'
+        year: '2018'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23091'
@@ -2742,6 +3937,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23092'
+        part: '4'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '23092'
@@ -2760,6 +3964,15 @@
     copublishers:
     - IEC
     stage: committee_draft_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '24760'
+        part: '1'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '24760'
@@ -2778,6 +3991,14 @@
     year: '2012'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '26300'
+        year: '2006'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '26300'
@@ -2798,6 +4019,14 @@
     copublishers:
     - IEC
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '27001'
+        year: '2013'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '27001'
@@ -2818,6 +4047,14 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '27006'
+        year: '2015'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '27006'
@@ -2835,6 +4072,15 @@
     year: '2018'
     copublishers:
     - IEC
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '30134'
+        part: '1'
+        year: '2016'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '30134'
@@ -2853,6 +4099,14 @@
     copublishers:
     - IEC
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '30193'
+        year: '2020'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '30193'
@@ -2873,6 +4127,15 @@
     copublishers:
     - IEC
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '39794'
+        part: '4'
+        year: '2019'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '39794'
@@ -2891,6 +4154,14 @@
     copublishers:
     - IEC
     stage: fpdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '9075'
+        part: '1'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '9075'
@@ -2911,6 +4182,14 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '9541'
+        part: '1'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:international-standard
       number: '9541'
@@ -2934,6 +4213,15 @@
     copublishers:
     - IEC
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '1'
+        copublishers:
+        - IEC
+        stage: dis
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2959,6 +4247,15 @@
     copublishers:
     - IEC
     stage: damd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '1'
+        copublishers:
+        - IEC
+        stage: dis
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2977,6 +4274,15 @@
     copublishers:
     - IEC
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23008'
+        part: '1'
+        copublishers:
+        - IEC
+        stage: dis
     base:
       _type: pubid:iso:international-standard
       number: '23008'
@@ -2995,6 +4301,15 @@
     copublishers:
     - IEC
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23090'
+        part: '18'
+        copublishers:
+        - IEC
+        stage: dis
     base:
       _type: pubid:iso:international-standard
       number: '23090'
@@ -3013,6 +4328,15 @@
     copublishers:
     - IEC
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23090'
+        part: '7'
+        copublishers:
+        - IEC
+        stage: dis
     base:
       _type: pubid:iso:international-standard
       number: '23090'
@@ -3031,6 +4355,15 @@
     copublishers:
     - IEC
     stage: wd_amd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23009'
+        part: '1'
+        copublishers:
+        - IEC
+        stage: fdis
     base:
       _type: pubid:iso:international-standard
       number: '23009'
@@ -3049,6 +4382,14 @@
     copublishers:
     - IEC
     stage: pdam
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:technical-report
+        number: '9573'
+        part: '11'
+        copublishers:
+        - IEC
     base:
       _type: pubid:iso:technical-report
       number: '9573'
@@ -3070,6 +4411,16 @@
     - IEC
     - IEEE
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8802'
+        part: '3'
+        year: '2021'
+        copublishers:
+        - IEC
+        - IEEE
     base:
       _type: pubid:iso:international-standard
       number: '8802'
@@ -3093,6 +4444,16 @@
     - IEC
     - IEEE
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8802'
+        part: '3'
+        year: '2021'
+        copublishers:
+        - IEC
+        - IEEE
     base:
       _type: pubid:iso:international-standard
       number: '8802'
@@ -3116,6 +4477,16 @@
     - IEC
     - IEEE
     stage: fdamd
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '8802'
+        part: '3'
+        year: '2021'
+        copublishers:
+        - IEC
+        - IEEE
     base:
       _type: pubid:iso:international-standard
       number: '8802'
