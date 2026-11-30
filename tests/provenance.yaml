@@ -13,11 +13,11 @@ oracle:
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
 repository:
-  commit: 2b34199a15779719deed08950091772040956af4
+  commit: a277eb4f6ce9a2014e888f25e960a86a36a6a5b1
   clean: false
   dirty_paths:
-  - tests/iso/amendment.yaml
-  - tests/iso/corrigendum.yaml
+  - tests/iec/corrigendum.yaml
+  - tests/iec/vap_identifier.yaml
   - tests/provenance.yaml
 ruby:
   version: 4.0.7
@@ -656,8 +656,8 @@ payloads:
   sha256: 16b5ab3aad6e9075d3296429608a6555dcd59bbda45ccbf70f3b3526761fb441
   bytes: 265746
 - path: iec/corrigendum.yaml
-  sha256: 9afe1dd218e45130c2215138fa6ceb028376505258043d00655cbca2fafc4478
-  bytes: 97221
+  sha256: 83ca980e85af31f23e6e4a68d798efb7d5faf48f4d3aedf4f1ae2e12ac08278b
+  bytes: 102755
 - path: iec/fragment_identifier.yaml
   sha256: d4ea0abf49917c117591640ae74676c32d15f369b0fe9c740b9b34c112a54348
   bytes: 6002
@@ -692,8 +692,8 @@ payloads:
   sha256: 1e916c362e727a74a8060f16a94c2c0132aabc2bc3404ea63465be286815b2c3
   bytes: 620545
 - path: iec/vap_identifier.yaml
-  sha256: 8be4e575012f213a8e5a92cfb7affb11ccf2fe095aab12a3a12fdf2b2c89f7c4
-  bytes: 912150
+  sha256: f0db011d5ac6a7dcb0fb32cf40638279340a8525507d97143011fc71e44c20ad
+  bytes: 1145996
 - path: iec/working_document.yaml
   sha256: 3d4a4cf3ddbd762b6522b5c42488a291c8142e896f92f89d313713e51dabe3d3
   bytes: 567346
