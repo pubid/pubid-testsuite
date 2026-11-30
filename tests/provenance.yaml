@@ -13,10 +13,10 @@ oracle:
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
 repository:
-  commit: 334120810e0ebfb7da137bf1817c891f34f98ff6
+  commit: 31bdec412c73da532a2fc89a9283da07bd0bce67
   clean: false
   dirty_paths:
-  - tests/evs/national_adoption.yaml
+  - tests/gost/harmonized.yaml
   - tests/provenance.yaml
 ruby:
   version: 4.0.7
@@ -574,8 +574,8 @@ payloads:
   sha256: 26bec7ab6cd6eae89a304fe774f2c489d7bdcff372b4050696f1a000f3caeb0e
   bytes: 1973
 - path: gost/harmonized.yaml
-  sha256: b00453247e0cf93305796cd9808b742693541c6cbd5bb6077ab1bd3711317ffd
-  bytes: 23595
+  sha256: cf1d81ce9b6dae9bcaa140849f9c07008d1ec0c721d33cc652284b038cfb0ad2
+  bytes: 23753
 - path: gost/identical_adoption.yaml
   sha256: 1e3b57761f0a591d5649c72194875cec71b8a0a5413b48fed27681ad1faa7011
   bytes: 5395
