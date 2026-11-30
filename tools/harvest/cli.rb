@@ -82,6 +82,10 @@ module PubidTests
         write_pr_body(summary, matrix)
 
         print_summary(summary, matrix_path)
+        # A genuinely failed source (clone error, bad ref) fails the run -
+        # a red flywheel is a signal, never a silent skip. A budget-cut
+        # round stays green: the state resumes it next night.
+        exit 1 if summaries.any? { |s| s["status"] == "failed" }
         summary
       end
 

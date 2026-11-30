@@ -258,7 +258,8 @@ RSpec.describe PubidTests::Flywheel::Coverage do
       source_summaries: [
         { "source" => "relaton-data-iec", "status" => "ok", "scan_mode" => "full",
           "pool_by_flavor" => { "iec" => 500, "iso" => 3 }, "covered" => 40,
-          "classified" => { "parses_clean" => 400 }, "proposed" => 10, "overflow" => 0 },
+          "classified" => { "parses_clean" => 400 }, "proposed" => 10, "overflow" => 0,
+          "extract_errors" => 0 },
       ],
       queue: { "rows" => 10, "by_flavor" => { "iec" => 10 }, "by_classification" => { "grammar_gap" => 10 } },
       generated_at: "2026-11-30T00:00:00Z"
@@ -272,6 +273,32 @@ RSpec.describe PubidTests::Flywheel::Coverage do
     iso = matrix["flavors"].find { |f| f["flavor"] == "iso" }
     expect(iso["thin"]).to be(false)
     expect(matrix["thin_flavors"]).to eq(["iec"])
+  end
+
+  it "keeps the artifact when only the timestamp moved (no commit churn)" do
+    repo = Dir.mktmpdir
+    begin
+      build = lambda do |t|
+        described_class.build(corpus_counts: { "iec" => { "cases" => 1, "canonical" => 1,
+                                                          "debt" => 0, "negatives" => 0 } },
+                              source_summaries: [], queue: { "rows" => 0 },
+                              generated_at: t)
+      end
+      path = described_class.write(repo_root: repo, matrix: build.call("2026-11-30T00:00:00Z"))
+      before = File.binread(path)
+      path2 = described_class.write(repo_root: repo, matrix: build.call("2026-11-30T05:00:00Z"))
+      expect(path2).to eq(path)
+      expect(File.binread(path)).to eq(before) # the old timestamp stands
+
+      changed = described_class.build(corpus_counts: { "iec" => { "cases" => 2, "canonical" => 2,
+                                                                  "debt" => 0, "negatives" => 0 } },
+                                      source_summaries: [], queue: { "rows" => 0 },
+                                      generated_at: "2026-11-30T06:00:00Z")
+      described_class.write(repo_root: repo, matrix: changed)
+      expect(JSON.parse(File.read(path))["corpus"]["cases"]).to eq(2)
+    ensure
+      FileUtils.rm_rf(repo)
+    end
   end
 end
 
