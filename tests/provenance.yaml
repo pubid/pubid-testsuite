@@ -13,21 +13,12 @@ oracle:
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
 repository:
-  commit: 55527897ccb83bd9c0672ba3345a0c4088caff4a
+  commit: 8c1f9a7800cf769d39488c4a02009fcc9cb854cd
   clean: false
   dirty_paths:
-  - README.md
-  - tests/bsi_pfs/_debt.yaml
-  - tests/bsi_pfs/adopted_european_norm.yaml
-  - tests/bsi_pfs/adopted_international_standard.yaml
-  - tests/bsi_pfs/british_standard.yaml
-  - tests/bsi_pfs/consolidated_identifier.yaml
-  - tests/bsi_pfs/draft_document.yaml
-  - tests/bsi_pfs/publicly_available_specification.yaml
-  - tests/bsi_pfs/published_document.yaml
-  - tests/bsi_pfs/technical_specification.yaml
+  - tests/csa/canadian_adopted.yaml
+  - tests/csa/csa_adopted.yaml
   - tests/provenance.yaml
-  - tests/bsi_pfs/standalone_amendment.yaml
 ruby:
   version: 4.0.7
 counts:
@@ -482,8 +473,8 @@ payloads:
   sha256: 3c303ed3269ebd496c95ffc807a25a6e471cdbfea7ed34b6b16842b5401b2e51
   bytes: 3596
 - path: csa/canadian_adopted.yaml
-  sha256: af69d4fcb548772de1d3f0c72fbbb2c9d4824a094a86d939e04986493e2bd5ef
-  bytes: 219589
+  sha256: 65e0488e4f62310d9ef4e98fefeb339570358b7e8d843b23252fa56c58efa87b
+  bytes: 221994
 - path: csa/cec.yaml
   sha256: 977c1926c5869e19ea79221d6926b10a6b2a8327cf4bcb68d931ecff53fc43f4
   bytes: 17623
@@ -491,8 +482,8 @@ payloads:
   sha256: 014da98baae62f328ff17b72a3ab4521c1335f06aafc62be0a061a0dcb89e19d
   bytes: 3972
 - path: csa/csa_adopted.yaml
-  sha256: '060878653450e8c40cb3030524854285a775075c6364b4cafc9fae02629426c7'
-  bytes: 30313
+  sha256: 1bf408b459ac98448b39e911b6b213f39f92dbd427aab0f98f8105ca99e3e4cb
+  bytes: 31303
 - path: csa/package.yaml
   sha256: 27c7e03774bcfbe1b0e776de3be52bf5bec1a38d06f95bf9c8d85c96280e2c73
   bytes: 4571

@@ -4364,6 +4364,14 @@
         number: '1'
         year: '2003'
         publisher: IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '61000'
+            part: '4'
+            subpart: 14-01
+            publisher: IEC
         base:
           _type: pubid:iso:international-standard
           number: '61000'
@@ -4390,6 +4398,14 @@
         number: '2'
         year: '2010'
         publisher: IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '61000'
+            part: '4'
+            subpart: 14-01
+            publisher: IEC
         base:
           _type: pubid:iso:international-standard
           number: '61000'
@@ -4456,6 +4472,14 @@
         number: '1'
         year: '2003'
         publisher: IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '61000'
+            part: '4'
+            subpart: 28-01
+            publisher: IEC
         base:
           _type: pubid:iso:international-standard
           number: '61000'
@@ -4482,6 +4506,14 @@
         number: '2'
         year: '2010'
         publisher: IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '61000'
+            part: '4'
+            subpart: 28-01
+            publisher: IEC
         base:
           _type: pubid:iso:international-standard
           number: '61000'
@@ -4698,6 +4730,15 @@
         number: '1'
         year: '2020'
         publisher: IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '62443'
+            part: '2'
+            subpart: '4'
+            year: '2017'
+            publisher: IEC
         base:
           _type: pubid:iso:international-standard
           number: '62443'
@@ -6159,6 +6200,15 @@
         year: '2021'
         copublishers:
         - IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '10118'
+            part: '1'
+            year: '2018'
+            copublishers:
+            - IEC
         base:
           _type: pubid:iso:international-standard
           number: '10118'
@@ -7403,6 +7453,14 @@
         year: '2013'
         copublishers:
         - IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '10728'
+            part: '95'
+            copublishers:
+            - IEC
         base:
           _type: pubid:iso:international-standard
           number: '10728'
@@ -7427,6 +7485,14 @@
         year: '1999'
         copublishers:
         - IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '10728'
+            part: '95'
+            copublishers:
+            - IEC
         base:
           _type: pubid:iso:international-standard
           number: '10728'
@@ -7451,6 +7517,14 @@
         year: '2000'
         copublishers:
         - IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '10728'
+            part: '95'
+            copublishers:
+            - IEC
         base:
           _type: pubid:iso:international-standard
           number: '10728'
@@ -7475,6 +7549,14 @@
         year: '2000'
         copublishers:
         - IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '10728'
+            part: '95'
+            copublishers:
+            - IEC
         base:
           _type: pubid:iso:international-standard
           number: '10728'
@@ -7628,6 +7710,15 @@
         year: '2013'
         copublishers:
         - IEC
+        relations:
+        - type: amends
+          targets:
+          - _type: pubid:iso:international-standard
+            number: '10918'
+            part: '3'
+            subpart: '00'
+            copublishers:
+            - IEC
         base:
           _type: pubid:iso:international-standard
           number: '10918'
