@@ -9,6 +9,15 @@ name: flywheel
 # through the round mechanics after human review. The corpus gates never
 # loosen - this workflow touches candidates/ + coverage-matrix.json
 # only, never tests/.
+#
+# Step order is load-bearing: the flywheel branch is checked out BEFORE
+# the round runs, on the clean main checkout. The round reads the
+# branch (dedupe against its queue, resume from its per-source state)
+# and writes onto it (candidates/_state/*.json and coverage-matrix.json
+# overwrite the branch's tracked files). A round that ran on main's
+# tree first could not check the branch out afterwards - git refuses
+# to overwrite modified/untracked paths - and it saw neither the
+# queue nor the state.
 
 on:
   schedule:
@@ -41,6 +50,8 @@ jobs:
   round:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    env:
+      FLYWHEEL_BRANCH: flywheel/candidates
     steps:
       - uses: actions/checkout@v7
         with:
@@ -53,6 +64,27 @@ jobs:
           ref: main
           path: pubid-grammar
           autocrlf: false
+      # BEFORE the round, on the still-clean tree: switch to the branch
+      # the round writes onto. The branch accumulates rounds until the
+      # review PR merges; it rebases onto main each night. On a rebase
+      # conflict (the queue is add-only YAML, so this is rare) the
+      # branch is rebuilt from main - unmerged rows would be re-proposed
+      # by the next round rather than lost silently.
+      - name: Switch to the flywheel branch (before the round writes)
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin "$FLYWHEEL_BRANCH" >/dev/null 2>&1; then
+            git fetch origin "$FLYWHEEL_BRANCH"
+            git checkout -B "$FLYWHEEL_BRANCH" "origin/$FLYWHEEL_BRANCH"
+            git rebase origin/main || {
+              git rebase --abort
+              git reset --hard origin/main
+            }
+          else
+            git checkout -B "$FLYWHEEL_BRANCH" origin/main
+          fi
+          echo "round writes onto $(git branch --show-current) @ $(git rev-parse --short HEAD)" \
+            "(main @ $(git rev-parse --short origin/main))"
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.4"
@@ -75,25 +107,10 @@ jobs:
           ROUND_BODY: /tmp/pubid-flywheel/pr-body.md
         run: |
           set -euo pipefail
-          BRANCH=flywheel/candidates
+          # the round ran on the branch (switched above, before it wrote)
+          test "$(git branch --show-current)" = "$FLYWHEEL_BRANCH"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          # The branch accumulates rounds until the review PR merges; it
-          # rebases onto main each night. On a rebase conflict (the
-          # queue is add-only YAML, so this is rare) the branch is
-          # rebuilt from main - unmerged rows would be re-proposed by
-          # the next round rather than lost silently.
-          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
-            git fetch origin "$BRANCH"
-            git checkout -B "$BRANCH" "origin/$BRANCH"
-            git rebase origin/main || {
-              git rebase --abort
-              git reset --hard origin/main
-            }
-          else
-            git checkout -B "$BRANCH" origin/main
-          fi
 
           # Explicit paths only - never a stage-all.
           git add candidates coverage-matrix.json
@@ -104,17 +121,20 @@ jobs:
           echo "staged:"
           git diff --cached --name-only
           git commit -m "Flywheel round: harvest -> triage -> candidate rows (issue #131)"
-          git push origin "$BRANCH"
+          # The nightly rebase (above) rewrites the branch onto main, so
+          # the push is never fast-forward. The lease still protects the
+          # branch: a push made by anyone else since the fetch rejects it.
+          git push --force-with-lease origin "$FLYWHEEL_BRANCH"
 
           # the review PR: created once, updated each round
           gh label create flywheel --color 0e8a16 \
             --description "attestation flywheel candidates" --force || true
-          NUMBER=$(gh pr list --head "$BRANCH" --state open --json number \
+          NUMBER=$(gh pr list --repo "$GH_REPO" --head "$FLYWHEEL_BRANCH" --state open --json number \
             --jq '.[0].number')
           if [ -z "$NUMBER" ]; then
-            gh pr create --base main --head "$BRANCH" \
+            gh pr create --repo "$GH_REPO" --base main --head "$FLYWHEEL_BRANCH" \
               --title "Flywheel: candidate corpus rows (attested + provenance)" \
               --body-file "$ROUND_BODY" --label flywheel
           else
-            gh pr edit "$NUMBER" --body-file "$ROUND_BODY"
+            gh pr edit "$NUMBER" --repo "$GH_REPO" --body-file "$ROUND_BODY"
           fi
