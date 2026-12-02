@@ -8,13 +8,12 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 3f8bf570fce323cf001ac5b08e707666277cd398
-  clean: false
-  dirty_paths:
-  - ".round-freeze"
+  commit: 11b8fbf1714ed2de862a93621f7419e614ce542a
+  clean: true
+  dirty_paths: []
   parsanol_version: "~> 1.5.0"
   grammar:
-    commit: 5c0c4698b2e3ec400db5141bb38e2130f153dce0
+    commit: 5aae7edcae7bde43e413b43d10c0d7a4601ee501
     artifact_sha256:
       adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
       aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
@@ -59,7 +58,7 @@ oracle:
       jcgm: 81e20a59a6f9245ba39b8b27e0a6d6f02ceb5e0e864c8f7c099862bb806d62ff
       jis: e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591
       nesc: a5e97216ce732f27ed44a60e2430a47316c53ebecbcd0ff52615d400819d433a
-      nist: f34645a78cec5c9eb2dd397cf86062bbbd6d8b2276fd9d7d5b0d2703250751ef
+      nist: 53c283e8ce5ea8bce0d138c63f9088f7f92db33100de2c30b12dbbf979799052
       oasis: 717fcfd6a61fc56c5f0dd33c181536e07e9bc16a511b415160af859bdea84cc5
       ogc: dc64972f391f51a537af35315c1954142e81c9b2810734745a92415576f3e3e9
       oiml: 134d316403bcbd37b19aa14ae4b57a123117ff12f9126023d8b9143e7e9afaf1
@@ -73,36 +72,36 @@ oracle:
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 1b03b915b05815641b731eb615f4f38a11373320
+  commit: 8310447b8461438d3eee1c76f7d862c6324047ec
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/ieee/identifiers/full/complete_dataset.txt
-  - reference-docs/ieee/identifiers/pass/handbook.txt
-  - reference-docs/ieee/identifiers/pass/identifier.txt
-  - reference-docs/ieee/identifiers/pass/joint_development.txt
-  - reference-docs/ieee/identifiers/pass/standard.txt
-  - tests/ieee/_normalization.yaml
-  - tests/ieee/adopted_standard.yaml
-  - tests/ieee/aiee.yaml
-  - tests/ieee/amendment.yaml
-  - tests/ieee/conformance_identifier.yaml
-  - tests/ieee/corrigendum.yaml
-  - tests/ieee/csa_dual_published.yaml
-  - tests/ieee/dual_published.yaml
-  - tests/ieee/joint_development.yaml
-  - tests/ieee/nesc_edition.yaml
-  - tests/ieee/nesc_handbook.yaml
-  - tests/ieee/nesc_preprint.yaml
-  - tests/ieee/project_draft_identifier.yaml
-  - tests/ieee/si_standard.yaml
+  - reference-docs/nist/SUMMARY.txt
+  - reference-docs/nist/identifiers/full/complete.txt
+  - reference-docs/nist/identifiers/pass/commercial_standard.txt
+  - reference-docs/nist/identifiers/pass/commercial_standard_emergency.txt
+  - reference-docs/nist/identifiers/pass/commercial_standards_monthly.txt
+  - reference-docs/nist/identifiers/pass/federal_information_processing_standards.txt
+  - reference-docs/nist/identifiers/pass/identifier.txt
+  - reference-docs/nist/identifiers/pass/report.txt
+  - reference-docs/nist/identifiers/pass/special_publication.txt
+  - tests/nist/_normalization.yaml
+  - tests/nist/circular.yaml
+  - tests/nist/federal_information_processing_standards.yaml
+  - tests/nist/grant_contractor_report.yaml
+  - tests/nist/handbook.yaml
+  - tests/nist/identifier.yaml
+  - tests/nist/interagency_report.yaml
+  - tests/nist/monograph.yaml
+  - tests/nist/ncstar.yaml
+  - tests/nist/nsrds.yaml
 ruby:
   version: 4.0.7
 counts:
   flavors: 52
   payloads: 428
-  cases: 125970
-  aliases: 11828
+  cases: 125975
+  aliases: 11831
   negatives: 573
 payloads:
 - path: adobe/_normalization.yaml
@@ -1036,10 +1035,10 @@ payloads:
   sha256: b052559bca87779213b98e1ec46396cff8774f7d92b7e2386862226a083a927c
   bytes: 588
 - path: nist/_normalization.yaml
-  sha256: 9da760e5a71fb1cd5560e9b9b2e59a97eec03ba20f39ab486d96f89ed1f4f4b7
-  bytes: 108264
+  sha256: 10829aa6c94dadf06212a87ceb1844d3f23e038e0fcb4252f0473a5fe0042dcb
+  bytes: 108272
 - path: nist/circular.yaml
-  sha256: 83e81139cf10a1726dfd48f85a99015bae2d3148b274c3874402647cb4c1b337
+  sha256: 9644471359600bb171b3db05f89b3834218af248105aed604f33f9a90d77c4af
   bytes: 198647
 - path: nist/commercial_standard.yaml
   sha256: 6a9db4f5376be60de7594e80a363fb7bd66ab243004c09d4554b79b48950c0b5
@@ -1054,19 +1053,19 @@ payloads:
   sha256: 1efb513903ebba3cfb9f0d828654c2b941f2685c7a20c27c57a24e17f6db0eb5
   bytes: 95248
 - path: nist/federal_information_processing_standards.yaml
-  sha256: d52ddeffd4be25c020ef458abb9e9af57d177bf0542624deee0b010dc0d1c8e4
-  bytes: 123696
+  sha256: 53926ec21f4cca726812cb63e7a142e005e1bb392ca277e27fec51ff3c4c0eb3
+  bytes: 123771
 - path: nist/grant_contractor_report.yaml
-  sha256: 553fbb7d0b1061c717190215d54ad35df8849244425d5ea38acc4deb42a5edc3
+  sha256: f2c308c832499c9686d07919ad52eae09e6c61f7609320f798d6c25249f4fb2b
   bytes: 29967
 - path: nist/handbook.yaml
-  sha256: 734220a8085bd06ec47166f5176e037cc147146cd09b410e22951694fe799eb9
+  sha256: b03eb623bf551a9cd7175c3ccca8150353839186553f759f97413269fca08aa5
   bytes: 94309
 - path: nist/identifier.yaml
-  sha256: 10f6b25d2994362ca35b1f91e1c4bd34930463278744e3bd013b222715f96fbf
-  bytes: 202375
+  sha256: f61a0c22ecf30c8505fb44fbc7d964a8c8064b44839257bf1139611bf3809f4a
+  bytes: 203416
 - path: nist/interagency_report.yaml
-  sha256: e92ee35fc50482af723277a99f23f0f5374aaaeee6a4b0bc369c2fc2be721af6
+  sha256: 9964c28a105b66843391df6a012534074621f17f11e1bfa563c54e73e6c31226
   bytes: 1876595
 - path: nist/letter_circular.yaml
   sha256: cddb43dbe288ada510a49047fc2b05b67c060620270ec3cc3c316e92fb2a406f
@@ -1075,25 +1074,25 @@ payloads:
   sha256: ecdf03649453ad5c103a95de48591ec4f27784529803a5103f503e0d53ec8566
   bytes: 71439
 - path: nist/monograph.yaml
-  sha256: 733fa13725daca414d85299d742d56d77355e33f1a388e9d2931a46a4859c876
+  sha256: dac3d63696b4cc49f7d3884d84e514d9ec30ce469b5f78a09e5154168dc76b78
   bytes: 56713
 - path: nist/ncstar.yaml
-  sha256: 535f1d726ade949729921baef9993311cb89280c772199512b91d4ae4f4348ba
+  sha256: 7456da563c615579f343206f9157a444465de0e5cbd6ced5f1d1301b029d377c
   bytes: 17352
 - path: nist/nsrds.yaml
-  sha256: d1111a41f5ca4e7afd33b80d5e94a48cb96346df3954b8edb0a0ae4705941185
+  sha256: 104075e9b127f999404ddca11cb8d81042101db658bb50793774db2926509cbc
   bytes: 25269
 - path: nist/owmwp.yaml
-  sha256: 840cfbd37916ebafae543aa7d84292252d05566429fae14dac90ba8767723de3
+  sha256: 8ba2bf3228022762133899ddf038ee6db7e3b122216082acf99583d712326bd2
   bytes: 350
 - path: nist/report.yaml
-  sha256: 55594a8d1ad6edfb6de7ee1dd012e44d35084c435748e35fe6732cf7143d2657
-  bytes: 376785
+  sha256: '0092567449a30f99e344067731f45a9c2593c868a4e9486a007cd072142c360d'
+  bytes: 377061
 - path: nist/special_publication.yaml
-  sha256: 68e2f30bf600921ed24fb1705106f3d3fbfe0640dc54fc3f2eaf0b4fb85f6243
-  bytes: 749287
+  sha256: b519bb4b58984dfa8de3780b1ccfeaa9f82b25e831f1a86ced51a82b7e03fc9d
+  bytes: 749288
 - path: nist/technical_note.yaml
-  sha256: cf633be7e944dc4ed9adf2a28dbcd6179b621230bc2a26e9992d2512bae53a9d
+  sha256: 67cd650bb500102beaaca7077057982edf4474ae3e931bd8ae3f51b9af6c24d8
   bytes: 470635
 - path: oasis/standard.yaml
   sha256: 703f0030c651c16f698c19771e8871903a71292518c2c516ea4d63c769729920
