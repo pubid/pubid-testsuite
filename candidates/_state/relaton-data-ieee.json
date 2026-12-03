@@ -2,12 +2,12 @@
   "schema": "pubid-testsuite/flywheel-state/1",
   "source": "relaton-data-ieee",
   "kind": "relaton_data",
-  "last_commit": "17032ae7078c37c2c39dc0e1ba2f765268be5f36",
+  "last_commit": "8cf01760d4efb2198f46254fdd1979be46fd6715",
   "last_ref": "v2",
   "complete": true,
   "scan_mode": "full",
   "pool": {
-    "commit": "17032ae7078c37c2c39dc0e1ba2f765268be5f36",
+    "commit": "8cf01760d4efb2198f46254fdd1979be46fd6715",
     "unique": 43059,
     "covered": 8922,
     "by_flavor": {
@@ -21,9 +21,11 @@
     }
   },
   "proposals": {
-    "total": 0,
-    "overflow": 0,
-    "by_classification": {}
+    "total": 500,
+    "overflow": 33637,
+    "by_classification": {
+      "grammar_gap": 500
+    }
   },
-  "updated_at": "2026-12-02T12:53:23Z"
+  "updated_at": "2026-12-03T00:45:24Z"
 }
