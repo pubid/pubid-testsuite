@@ -1,0 +1,31 @@
+{
+  "schema": "pubid-testsuite/flywheel-state/1",
+  "source": "relaton-data-ieee",
+  "kind": "relaton_data",
+  "last_commit": "278d6625660cfe39a5919eb5e7677797784616a3",
+  "last_ref": "v2",
+  "complete": true,
+  "scan_mode": "full",
+  "pool": {
+    "commit": "278d6625660cfe39a5919eb5e7677797784616a3",
+    "unique": 43077,
+    "covered": 9422,
+    "by_flavor": {
+      "ansi": 30,
+      "iec": 85,
+      "ieee": 15955,
+      "iso": 54,
+      "aiee": 1,
+      "amca": 17,
+      "unknown": 17513
+    }
+  },
+  "proposals": {
+    "total": 500,
+    "overflow": 33637,
+    "by_classification": {
+      "grammar_gap": 500
+    }
+  },
+  "updated_at": "2026-12-05T11:00:11Z"
+}
