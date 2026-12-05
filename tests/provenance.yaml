@@ -8,12 +8,12 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 11b8fbf1714ed2de862a93621f7419e614ce542a
+  commit: 9dd6224a5db03fd61bec02ae121101cd46a6f21d
   clean: true
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
   grammar:
-    commit: 5aae7edcae7bde43e413b43d10c0d7a4601ee501
+    commit: 86bb512974f13b10e39460823bd236e86fa2b80a
     artifact_sha256:
       adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
       aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
@@ -32,7 +32,7 @@ oracle:
       ccsds: b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a
       cen_cenelec: a7c5ab96091d4b091a7981d0d2209c933a72aacdefb3b515ba9b7a2e5056ceb6
       cen_pfs: 4604d76dd2dbc2323f168cff937851563e113898b40047790d3458727976099d
-      cie: 74352b5991875d50626c8b3a1fdfa6357239610cdd14623288d483b7d9f72f9e
+      cie: 84afe78287f9ee1e284e6c44b3f3138b32c3fef7f07f55daa4278023dca14ed3
       csa: 7d94f42ab91710bdd1e8ad13c801fc978ce22f2c3202ef9abab37f596472d8f6
       doi: 448dba29b6222e87d41da3a06ae2cc23702822ff25a34dcece2b8215268efd6b
       doi_pfs: a9131d620659403a4ef7f1ac3c11c5d2b81dcafeac26265d07a350db2b731be9
@@ -72,36 +72,36 @@ oracle:
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 8310447b8461438d3eee1c76f7d862c6324047ec
+  commit: df2d02d0aad4e36946aaec405d374bece7d321b9
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/nist/SUMMARY.txt
-  - reference-docs/nist/identifiers/full/complete.txt
-  - reference-docs/nist/identifiers/pass/commercial_standard.txt
-  - reference-docs/nist/identifiers/pass/commercial_standard_emergency.txt
-  - reference-docs/nist/identifiers/pass/commercial_standards_monthly.txt
-  - reference-docs/nist/identifiers/pass/federal_information_processing_standards.txt
-  - reference-docs/nist/identifiers/pass/identifier.txt
-  - reference-docs/nist/identifiers/pass/report.txt
-  - reference-docs/nist/identifiers/pass/special_publication.txt
-  - tests/nist/_normalization.yaml
-  - tests/nist/circular.yaml
-  - tests/nist/federal_information_processing_standards.yaml
-  - tests/nist/grant_contractor_report.yaml
-  - tests/nist/handbook.yaml
-  - tests/nist/identifier.yaml
-  - tests/nist/interagency_report.yaml
-  - tests/nist/monograph.yaml
-  - tests/nist/ncstar.yaml
-  - tests/nist/nsrds.yaml
+  - reference-docs/ccsds/SUMMARY.txt
+  - reference-docs/ccsds/identifiers/full/international_standard.txt
+  - reference-docs/ccsds/identifiers/pass/corrigendum.txt
+  - reference-docs/cie/SUMMARY.txt
+  - reference-docs/cie/identifiers/full/technical-reports-guides.txt
+  - reference-docs/cie/identifiers/pass/corrigendum.txt
+  - tests/ccsds/base.yaml
+  - tests/ccsds/corrigendum.yaml
+  - tests/cie/conference.yaml
+  - tests/cie/corrigendum.yaml
+  - tests/cie/dual_published.yaml
+  - tests/cie/identical.yaml
+  - tests/cie/joint_published.yaml
+  - tests/cie/proceedings.yaml
+  - tests/cie/standard.yaml
+  - tests/cie/supplement.yaml
+  - tests/cie/tutorial_bundle.yaml
+  - tests/provenance.yaml
+  - tests/ccsds/_normalization.yaml
 ruby:
   version: 4.0.7
 counts:
   flavors: 52
-  payloads: 428
-  cases: 125975
-  aliases: 11831
+  payloads: 429
+  cases: 125977
+  aliases: 11832
   negatives: 573
 payloads:
 - path: adobe/_normalization.yaml
@@ -395,12 +395,15 @@ payloads:
 - path: calconnect_pfs/standard.yaml
   sha256: 9874a8bcd746cd9479de19028e6931076face8657e20830494f4319725c857ae
   bytes: 43528
+- path: ccsds/_normalization.yaml
+  sha256: 39b587c1fdfa7ea54dd2e87f479f395440bed32387ebbc5174ce09cb3b729c3f
+  bytes: 63
 - path: ccsds/base.yaml
-  sha256: e2aa9a974c844b4f5e6fe6af3c44a80471b2098d684251f7f4b1a65a800bb722
+  sha256: d209866cb1a21f6ad408a14017deda6d5c1ca33cf87c3d5b51201d907692ab0f
   bytes: 99685
 - path: ccsds/corrigendum.yaml
-  sha256: ee67d26b75500074cc371ac1388590e72482df8bdf889870824d4901eb5f8b92
-  bytes: 12833
+  sha256: 2bd5f86db90ae2565f2e374faa0ec83c5ca1515886c6dc3ab2f4d2c44955f12b
+  bytes: 13212
 - path: cen_cenelec/_debt.yaml
   sha256: c265e244136640cc76a6870b41952740bde95b6fefcec6a33d3170a6847b4572
   bytes: 4566
@@ -510,31 +513,31 @@ payloads:
   sha256: 6aad26a9bd7a4d1d67f4d80ef957922f88b972e5a578323cfee3b914dfaa1e1e
   bytes: 635
 - path: cie/conference.yaml
-  sha256: '086128d781e32545df0796bfa13c9faffc3df927a7bf60c8e606ec855442dbb8'
+  sha256: 65d83aa992011527df704ee91640cd4a7b8bc98ea9576f42be222b3438f2d16c
   bytes: 9396
 - path: cie/corrigendum.yaml
-  sha256: a58566688353cd90fbe49cb4d8aac0b2a08245bd7cceeed519cbf7e445210e0c
-  bytes: 678
+  sha256: cbe6be9186e0970d68fbe549ecf3d4a5a0857cde021a4593b33d4742c78cc815
+  bytes: 930
 - path: cie/dual_published.yaml
-  sha256: b110c743d0377ee9786a486ab21720ec521744da207ec52510035a553302c242
+  sha256: f106e0bc4f8b8e7367a9effb106a771b0ac11d1e281e017b15eb39e96098daac
   bytes: 309
 - path: cie/identical.yaml
-  sha256: a3a72144690b49af533bc2449061b876508cf4bd45d25789fd73a3b695ba3088
+  sha256: 82a36f4e05d98472c57b7391d29b031f0c8f38cdf169f81f816582d5199e406f
   bytes: 6058
 - path: cie/joint_published.yaml
-  sha256: b3d8f56590e6445b6cd0d79da80d3bf9981354e4f841a0905c1cc3913bfc9bf7
+  sha256: 1d11e695c78cb39ac7342619f28cd39f883dc3dd2422a01244c450695b84441f
   bytes: 6469
 - path: cie/proceedings.yaml
-  sha256: 6406a4477df8aae4b8a955285a0898faf377cc00f339ff99171d57178f3012d0
+  sha256: 283bc37ddceb67b8610a69642d0c88a1c63cd57ba021bb26129a183fe39876f4
   bytes: 2067
 - path: cie/standard.yaml
-  sha256: 56bb1887573282e99e214b779f1899c8b826c34cda4ba726227745fd62def9b5
+  sha256: '0768c6a0579078738da1549a5fe5a5acc2da4a99fb6aa2c7eb0792e26e57606b'
   bytes: 56688
 - path: cie/supplement.yaml
-  sha256: 26f4d35f2bc6dda2845793259a9e97c5afabc70747bf19ddf38ec86906917ac7
+  sha256: a7371101beab16421f8bd288a636264f6f93468bd507b63e4105f45e727797ac
   bytes: 834
 - path: cie/tutorial_bundle.yaml
-  sha256: 5fb168b94f0295e740a39e26cbeacfe5961110ae3eed42d475311dfbd2344ea7
+  sha256: ebe7103a2f3a6d0592c6210f7e51bf8f4879cdd90027a8985f6eaf28d1195b66
   bytes: 208
 - path: csa/_debt.yaml
   sha256: d7a0c0d64ba6414ad21974d7a5e49595102224aec39558c7a5a91058d0c8617d
