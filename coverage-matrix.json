@@ -1,16 +1,16 @@
 {
   "format": "pubid-testsuite/coverage-matrix/1",
-  "generated_at": "2026-12-04T03:21:43Z",
+  "generated_at": "2026-12-05T10:56:02Z",
   "generator": "tools/harvest (the attestation flywheel, pubid/pubid-testsuite#131)",
   "corpus": {
     "flavors": 52,
     "cases": 128523
   },
   "queue": {
-    "rows": 2100,
+    "rows": 2600,
     "by_classification": {
       "grammar_gap": 1863,
-      "parses_clean": 237
+      "parses_clean": 737
     }
   },
   "sources": [
@@ -18,15 +18,14 @@
       "source": "relaton-data-iec",
       "status": "ok",
       "scan_mode": "full",
-      "pool_unique": 65987,
-      "covered": 8879,
+      "pool_unique": 65997,
+      "covered": 9379,
       "classified": {
-        "parses_clean": 54988,
-        "grammar_gap": 263,
-        "new_flavor": 1857
+        "parses_clean": 54760,
+        "new_flavor": 1858
       },
       "proposed": 500,
-      "overflow": 56608,
+      "overflow": 56118,
       "extract_errors": 11
     },
     {
@@ -55,12 +54,18 @@
     },
     {
       "source": "relaton-data-itu",
-      "status": "unchanged",
-      "scan_mode": "unchanged",
-      "pool_unique": 22044,
+      "status": "ok",
+      "scan_mode": "full",
+      "pool_unique": 22047,
       "covered": 1761,
-      "classified": {},
-      "proposed": 0
+      "classified": {
+        "parses_clean": 18823,
+        "grammar_gap": 1,
+        "new_flavor": 1462
+      },
+      "proposed": 0,
+      "overflow": 0,
+      "extract_errors": 34
     },
     {
       "source": "relaton-data-iala",
@@ -118,16 +123,11 @@
       "canonical": 196,
       "debt": 0,
       "negatives": 0,
-      "harvest_pool": 36,
-      "proposed": 6,
+      "harvest_pool": 30,
+      "proposed": 0,
       "queue": 243,
       "thin": false,
       "sources": [
-        {
-          "source": "relaton-data-iec",
-          "pool": 6,
-          "proposed": 6
-        },
         {
           "source": "relaton-data-ieee",
           "pool": 30,
@@ -177,16 +177,11 @@
       "canonical": 727,
       "debt": 0,
       "negatives": 0,
-      "harvest_pool": 6,
-      "proposed": 5,
+      "harvest_pool": 1,
+      "proposed": 0,
       "queue": 5,
       "thin": false,
       "sources": [
-        {
-          "source": "relaton-data-iec",
-          "pool": 5,
-          "proposed": 5
-        },
         {
           "source": "relaton-data-iso",
           "pool": 1,
@@ -200,17 +195,11 @@
       "canonical": 248,
       "debt": 0,
       "negatives": 0,
-      "harvest_pool": 1,
-      "proposed": 1,
+      "harvest_pool": 0,
+      "proposed": 0,
       "queue": 1,
       "thin": false,
-      "sources": [
-        {
-          "source": "relaton-data-iec",
-          "pool": 1,
-          "proposed": 1
-        }
-      ]
+      "sources": []
     },
     {
       "flavor": "bipm",
@@ -506,15 +495,15 @@
       "canonical": 12357,
       "debt": 130,
       "negatives": 132,
-      "harvest_pool": 84902,
-      "proposed": 485,
-      "queue": 1585,
+      "harvest_pool": 84422,
+      "proposed": 500,
+      "queue": 2085,
       "thin": true,
       "sources": [
         {
           "source": "relaton-data-iec",
-          "pool": 48792,
-          "proposed": 485
+          "pool": 48312,
+          "proposed": 500
         },
         {
           "source": "relaton-data-iso",
@@ -534,14 +523,14 @@
       "canonical": 9356,
       "debt": 136,
       "negatives": 59,
-      "harvest_pool": 17033,
+      "harvest_pool": 17036,
       "proposed": 0,
       "queue": 151,
       "thin": true,
       "sources": [
         {
           "source": "relaton-data-iec",
-          "pool": 317,
+          "pool": 320,
           "proposed": 0
         },
         {
@@ -598,15 +587,15 @@
       "canonical": 7652,
       "debt": 6,
       "negatives": 3,
-      "harvest_pool": 161970,
-      "proposed": 3,
+      "harvest_pool": 161968,
+      "proposed": 0,
       "queue": 3,
       "thin": true,
       "sources": [
         {
           "source": "relaton-data-iec",
-          "pool": 6130,
-          "proposed": 3
+          "pool": 6128,
+          "proposed": 0
         },
         {
           "source": "relaton-data-iso",
