@@ -13,37 +13,28 @@ oracle:
   dirty_paths: []
   parsanol_version: "~> 1.5.0"
 repository:
-  commit: a35e29c7b78f445b2389dcc463c20d290798d99c
+  commit: 4d8cbdae38d69884819d69c970e12a27a44001bb
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/bsi/SUMMARY.txt
-  - reference-docs/bsi/identifiers/fail/unknown.txt
-  - reference-docs/bsi/identifiers/pass/adopted_european_norm.txt
-  - tests/bsi/_debt.yaml
-  - tests/bsi/_negative.yaml
-  - tests/bsi/_normalization.yaml
-  - tests/bsi/adopted_european_norm.yaml
-  - tests/bsi/adopted_international_standard.yaml
-  - tests/bsi/aerospace_standard.yaml
-  - tests/bsi/bundled_identifier.yaml
-  - tests/bsi/consolidated_identifier.yaml
-  - tests/bsi/disc.yaml
-  - tests/bsi/draft_document.yaml
-  - tests/bsi/expert_commentary.yaml
-  - tests/bsi/flex.yaml
-  - tests/bsi/national_annex.yaml
-  - tests/bsi/publicly_available_specification.yaml
-  - tests/bsi/published_document.yaml
-  - tests/bsi/section.yaml
+  - reference-docs/cen_cenelec/SUMMARY.txt
+  - reference-docs/cen_cenelec/identifiers/fail/unknown.txt
+  - reference-docs/cen_cenelec/identifiers/pass/harmonization_document.txt
+  - tests/cen_cenelec/_debt.yaml
+  - tests/cen_cenelec/_negative.yaml
+  - tests/cen_cenelec/adopted_european_norm.yaml
+  - tests/cen_cenelec/consolidated_identifier.yaml
+  - tests/cen_cenelec/european_norm.yaml
+  - tests/cen_cenelec/harmonization_document.yaml
+  - tests/provenance.yaml
 ruby:
   version: 4.0.7
 counts:
   flavors: 52
   payloads: 430
-  cases: 125998
+  cases: 126002
   aliases: 11831
-  negatives: 570
+  negatives: 566
 payloads:
 - path: adobe/_normalization.yaml
   sha256: 6c781ba0c6ca52f23abb96b01ecdcee22924b3940d311a7463860c4a14149b95
@@ -346,16 +337,16 @@ payloads:
   sha256: 2bd5f86db90ae2565f2e374faa0ec83c5ca1515886c6dc3ab2f4d2c44955f12b
   bytes: 13212
 - path: cen_cenelec/_debt.yaml
-  sha256: c265e244136640cc76a6870b41952740bde95b6fefcec6a33d3170a6847b4572
-  bytes: 4566
+  sha256: 568fc0cf16b5954e4fd8d7fe96d5809e88877c7260f54719cc9df0db726361a8
+  bytes: 3329
 - path: cen_cenelec/_negative.yaml
-  sha256: 0ab1ea4f5dae51f9c903894493c887c43ee5903e47ea4d0bce0cd05bbb6b1657
-  bytes: 1528
+  sha256: aa0ceac1c40f1046f3c1cdce67c99404df5f27aeef0782b04be03a9887a5cdb2
+  bytes: 1096
 - path: cen_cenelec/_normalization.yaml
   sha256: 6b09d53ba84c17a906c9053f0dd48b3823127be1d7172d37d94c08f919a6a755
   bytes: 625
 - path: cen_cenelec/adopted_european_norm.yaml
-  sha256: ce743f5c51933dc432c4108a719f8bc5fc5d88023ba5ed5fea9f1005418261af
+  sha256: cae4db00e346ee9694525a807deada1b51e242c2e7ad3478028430dcadd10ab8
   bytes: 5742
 - path: cen_cenelec/amendment.yaml
   sha256: bae0306da1d6d9293ecaf9a1535ceb1c497d64177a94ff699a23cec76c2ee546
@@ -367,13 +358,13 @@ payloads:
   sha256: d768e1a466960d920e70d33b5cb58851e5377af61c1931f89a7ba38e037ccb2c
   bytes: 262
 - path: cen_cenelec/consolidated_identifier.yaml
-  sha256: 905eaec0b8955728454ee608aa6198aa500d94783295ae73fcc5f34e41cbaad7
+  sha256: 0ad9b881b550fb04f13b937d69b8a787c23708e446478bfe031af9fb92b1cfa7
   bytes: 10673
 - path: cen_cenelec/corrigendum.yaml
   sha256: beb79e791d07e06957305c6293c4dbc0e39a3fef5c9c9250d65b436883802c62
   bytes: 5033
 - path: cen_cenelec/european_norm.yaml
-  sha256: 55e45e0453c6b8e3761984afefe92c94ebe5026f6c7e2b5e1f21a813c3f79221
+  sha256: ce693ee1d14e77699179d1dd12020cfaadf864f804258fe17c79a5431a0f1d41
   bytes: 15040
 - path: cen_cenelec/european_prestandard.yaml
   sha256: fd466ebd7585590ba72be40c4f399c515572c605e6929e8d3e3bae475e878d9d
@@ -388,8 +379,8 @@ payloads:
   sha256: c33884dc028dc4f63098b948a7e6a3e32704d1ea00c1276383e20de2956ae01f
   bytes: 2686
 - path: cen_cenelec/harmonization_document.yaml
-  sha256: 68bf654b764f3fccee3d2c4ce1a5b114f62008d7f82109fcaa73c2e3854941a5
-  bytes: 716
+  sha256: 7e53001ceaebb2ebd82baf75f6b8bce968d8f007403fcf0e20567279f08c165b
+  bytes: 1916
 - path: cen_cenelec/technical_report.yaml
   sha256: d7f73dea933acf66c1c7b9db46f04c8b6b7746de14e918e004716da2f9ac2b5e
   bytes: 1875
