@@ -544,6 +544,21 @@ module RoundFreeze
 
   # --- gates (output streams through; the log keeps the evidence) ---
 
+  # The env every `rake provenance` run carries. PUBID_PATH names the
+  # pinned gem tree the oracle commit is read from; PARG_DIR names the
+  # ASSEMBLED grammar tree, which tools/provenance.rb otherwise resolves
+  # as the sibling ../pubid-grammar - whatever branch that checkout parks
+  # on. That is the stale-sibling hazard this tool exists to remove, on
+  # the grammar side: a round run from a workspace whose sibling is on
+  # another lane's branch records THAT branch head as its grammar pin,
+  # with the artifact hashes of that tree. A failed (lenient) grammar pin
+  # forwards nothing, so the block is omitted rather than lied about.
+  def provenance_env(gem_dir, grammar_dir, grammar_sha)
+    env = { "PUBID_PATH" => gem_dir }
+    env["PARG_DIR"] = grammar_dir if grammar_sha
+    env
+  end
+
   def gate_validate!(gem_dir)
     run(%w[rake validate], env: { "PUBID_GEM_PATH" => gem_dir })
   end
@@ -736,15 +751,14 @@ module RoundFreeze
       puts "   negative ledger: #{neg_note}"
 
       puts "-- provenance (after the last payload rewrite)"
-      run!("provenance (post-payload)", %w[rake provenance],
-           env: { "PUBID_PATH" => gem_dir })
+      prov_env = provenance_env(gem_dir, grammar_dir, grammar_sha)
+      run!("provenance (post-payload)", %w[rake provenance], env: prov_env)
 
       puts "-- README counts markers (from the fresh manifest)"
       bumps = bump_readme!(manifest_counts)
 
       puts "-- provenance LAST (after any file rewrite)"
-      run!("provenance (LAST)", %w[rake provenance],
-           env: { "PUBID_PATH" => gem_dir })
+      run!("provenance (LAST)", %w[rake provenance], env: prov_env)
     end
 
     # --- gates ---
