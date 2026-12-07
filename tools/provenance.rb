@@ -58,16 +58,31 @@ counts["negatives"] = Dir[File.join(tests, "*", "_negative.yaml")].sum do |path|
 end
 
 # Engine provenance, read textually so the tool stays gem-free: the
-# parsanol pin the oracle bundle resolves, and the grammar artifact
-# checksums a sibling pubid-grammar checkout carries (the wasm consumers
-# run these exact bytes).
-def parsanol_version(gem_dir)
-  lock = File.join(gem_dir, "Gemfile.lock")
-  return nil unless File.exist?(lock)
+# versions the oracle bundle RESOLVED (the engine and the serializer are
+# identity — a corpus frozen under one parsanol/lutaml-model pair does not
+# reproduce under another, so the gate reinstalls exactly these), and the
+# grammar artifact checksums a sibling pubid-grammar checkout carries (the
+# wasm consumers run these exact bytes).
+#
+# The lookup reads the lockfile's GEM/GIT spec entries (four-space indent,
+# "parsanol (1.5.1.0)") — never a dependency line ("      parsanol
+# (~> 1.5.0)" inside a sibling's spec), which is a constraint, not the
+# resolved version.
+def resolved_version(lines, name)
+  lines.find { |l| l.match?(/\A {4}#{Regexp.escape(name)} \(([^)]+)\)/) }&.match(/\(([^)]+)\)/)&.[](1)
+end
 
-  File.readlines(lock).find { |l| l.include?("parsanol (") }&.match(/\(([^)]+)\)/)&.[](1)
+def oracle_versions(gem_dir)
+  lock = File.join(gem_dir, "Gemfile.lock")
+  return {} unless File.exist?(lock)
+
+  lines = File.readlines(lock)
+  %w[parsanol lutaml-model].to_h do |name|
+    version = resolved_version(lines, name)
+    ["#{name.tr('-', '_')}_version", version]
+  end.compact
 rescue StandardError
-  nil
+  {}
 end
 
 def grammar_provenance
@@ -85,8 +100,7 @@ rescue StandardError
 end
 
 oracle = { "gem" => "pubid" }.merge(git_info(GEM_DIR))
-pv = parsanol_version(GEM_DIR)
-oracle["parsanol_version"] = pv if pv
+oracle.merge!(oracle_versions(GEM_DIR))
 gp = grammar_provenance
 oracle["grammar"] = gp if gp
 
@@ -99,7 +113,9 @@ manifest = {
   },
   "oracle" => oracle,
   "repository" => git_info(REPO),
-  "ruby" => { "version" => RUBY_VERSION },
+  # The freeze platform is part of the oracle environment: the same
+  # released gem set regenerates differently on another OS/Ruby.
+  "ruby" => { "version" => RUBY_VERSION, "platform" => RUBY_PLATFORM },
   "counts" => counts,
   "payloads" => generated,
   "curated" => curated,

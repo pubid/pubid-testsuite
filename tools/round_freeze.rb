@@ -377,12 +377,14 @@ module RoundFreeze
   end
 
   # The parsanol line the oracle provenance records (same lookup
-  # provenance.rb does, so the summary quotes what will be committed).
+  # provenance.rb does, so the summary quotes what will be committed):
+  # the lockfile's RESOLVED spec entry (four-space indent), never a
+  # dependency line inside a sibling's spec (a constraint, not a version).
   def parsanol_version(gem_dir)
     lock = File.join(gem_dir, "Gemfile.lock")
     return "unknown" unless File.exist?(lock)
 
-    File.readlines(lock).find { |l| l.include?("parsanol (") }
+    File.readlines(lock).find { |l| l.match?(/\A {4}parsanol \(([^)]+)\)/) }
         &.match(/\(([^)]+)\)/)&.[](1) || "unknown"
   rescue StandardError
     "unknown"
