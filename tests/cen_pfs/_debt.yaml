@@ -1,4 +1,36 @@
 ---
+- id: cen_pfs.debt.242d25cddad1
+  input: HD 384.7.711 S1:2003
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39], '' '', ''-'', '' V'', '':'', ''/'', ''+''] at line
+    1 char 7.'
+- id: cen_pfs.debt.fecdf5fd7842
+  input: HD 629.3 S1:2024
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39], '' '', ''-'', '' V'', '':'', ''/'', ''+''] at line
+    1 char 7.'
+- id: cen_pfs.debt.77b409ab64bb
+  input: HD 629.2 S3:2024
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39], '' '', ''-'', '' V'', '':'', ''/'', ''+''] at line
+    1 char 7.'
+- id: cen_pfs.debt.78ffc73b8a18
+  input: HD 629.1 S3:2019
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39], '' '', ''-'', '' V'', '':'', ''/'', ''+''] at line
+    1 char 7.'
 - id: cen_pfs.debt.b6d2d72e2a87
   input: CLC GUIDE 1
   expect:

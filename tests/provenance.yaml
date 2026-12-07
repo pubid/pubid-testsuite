@@ -72,12 +72,11 @@ oracle:
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: eace4394b51d2f4e33c13f2b3ba97136cbcd70ff
+  commit: f46cdd9d665d5d7f494c575ba1f9e339bcf2ee12
   clean: false
   dirty_paths:
-  - tests/bsi_pfs/_debt.yaml
-  - tests/bsi_pfs/_negative.yaml
-  - tests/bsi_pfs/_normalization.yaml
+  - tests/cen_pfs/_debt.yaml
+  - tests/cen_pfs/_negative.yaml
   - tests/provenance.yaml
 ruby:
   version: 4.0.7
@@ -86,7 +85,7 @@ counts:
   payloads: 430
   cases: 128025
   aliases: 11831
-  negatives: 563
+  negatives: 559
 payloads:
 - path: adobe/_normalization.yaml
   sha256: 6c781ba0c6ca52f23abb96b01ecdcee22924b3940d311a7463860c4a14149b95
@@ -440,11 +439,11 @@ payloads:
   sha256: 7e14414db57836767e9a8ee657d3d89cbd885e41a3c4178a8d5b9b9b9445a094
   bytes: 1057
 - path: cen_pfs/_debt.yaml
-  sha256: cb17e5e688959c32d5dec6423d39fe1ef6e0ef9e4363d8638cf8ffd31359ef59
-  bytes: 6987
+  sha256: 73dd95eb7237c2e0b4989696d0eb463a6f65708abb40b5b2f4d2dcee26392224
+  bytes: 8147
 - path: cen_pfs/_negative.yaml
-  sha256: 3750029fb34ec6cb07e9243b6097b1aa86511ce315fdbf21c4b76385395d74d4
-  bytes: 1472
+  sha256: aca98e34c43d0f3d77ea64d677d97e2603dff22ae844624964e8bf231e09e0d7
+  bytes: 1056
 - path: cen_pfs/_normalization.yaml
   sha256: 6b09d53ba84c17a906c9053f0dd48b3823127be1d7172d37d94c08f919a6a755
   bytes: 625
