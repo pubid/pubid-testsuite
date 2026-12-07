@@ -11,7 +11,8 @@ oracle:
   commit: 34449c51363ec2bd16aac73e8258b64dc8bd4726
   clean: true
   dirty_paths: []
-  parsanol_version: "~> 1.5.0"
+  parsanol_version: 1.5.1.0
+  lutaml_model_version: 0.8.211
   grammar:
     commit: e8be48f80538f592cc54799a26473060b720f39e
     artifact_sha256:
@@ -30,7 +31,7 @@ oracle:
       calconnect: 39dc5ab533aa941e6dd11885c0f6ad2f8eec71ec8312a99ff62bb8315615992e
       calconnect_pfs: c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7
       ccsds: b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a
-      cen_cenelec: a7c5ab96091d4b091a7981d0d2209c933a72aacdefb3b515ba9b7a2e5056ceb6
+      cen_cenelec: c5644b49321706e2f89d932a14ecb07d6c6647d7eab4f041a758e6738370b784
       cen_pfs: 4604d76dd2dbc2323f168cff937851563e113898b40047790d3458727976099d
       cie: 84afe78287f9ee1e284e6c44b3f3138b32c3fef7f07f55daa4278023dca14ed3
       csa: 7d94f42ab91710bdd1e8ad13c801fc978ce22f2c3202ef9abab37f596472d8f6
@@ -46,14 +47,14 @@ oracle:
       gost: 830f339aa340cb2bf02687bc3d50a07a9f2946012f4f26aa7231080993b4ae50
       iala: 6631e5e2e6cb9059c18778a1b8063e4b091591104e3f08e3daa602d8aadfe123
       iana: 4eed6e4bc7585958653ac12df6395099a30126e259b54a1c70f88e1ca5f4aed0
-      idf: a3f0031363464d01b264bd6c1262cf33b35b7b6f63754003845d34b3d63b1be1
-      iec: 8e799e34f223e20c7c98c38aa227c68c01d588f3895b678ddac5f8e0dcf9eb38
+      idf: f5a6b9e241c8a5fa278dbe0b0f8be09ebb384aaee0459bba308c544103e1856f
+      iec: 03acc6f143d4dc2db1d7402f82814abfdbb11ecbe31ddb8ac44ab013c3a2f333
       ieee: 9c76e67db1cdfa05155b112baab0384b2dabe74bfc131a8256151e0fadb50a49
       ietf: ed459ebebc336daf1af9e1b9ae0f27f19c873ad00fe994165f9920d7de957825
       iho: 2f61c05dd5b009288f33c327dd119dc8f8f447d484d54f1ab233c572b940fddb
       ire: c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f
       isbn: 689da0c5fef122b99f1b5d6c02339e46c9443590b9ec9b6ce81ff1b9300e73a0
-      iso: 4268e92dbb27e9ebd9caf28c2d52fdab2a9c1ed8287b011161bc14f62fb45d20
+      iso: 640f50175ae37b523489d1177cd5d72d50df683c32ee9ffbae3bba80da5a656e
       itu: f5203726e1d42212ebcf67dee31e0b46ee354b85ad1576d9ffebb4831f5b0f41
       jcgm: 81e20a59a6f9245ba39b8b27e0a6d6f02ceb5e0e864c8f7c099862bb806d62ff
       jis: e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591
@@ -72,14 +73,12 @@ oracle:
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: f46cdd9d665d5d7f494c575ba1f9e339bcf2ee12
-  clean: false
-  dirty_paths:
-  - tests/cen_pfs/_debt.yaml
-  - tests/cen_pfs/_negative.yaml
-  - tests/provenance.yaml
+  commit: 30df28c52933e2cb4de851781019a99da599ab48
+  clean: true
+  dirty_paths: []
 ruby:
   version: 4.0.7
+  platform: arm64-darwin23
 counts:
   flavors: 52
   payloads: 430
