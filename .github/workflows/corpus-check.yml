@@ -11,10 +11,11 @@ name: corpus-check
 # bundle installed (the engine and the serializer are identity — a corpus
 # frozen under one pair does not reproduce under another), and the freeze
 # Ruby version and platform (the same gem set regenerates differently on
-# another OS/Ruby). The gem's own version is read from a sparse checkout
-# of the oracle commit; everything else is installed from rubygems'
-# immutable releases through Bundler, which — unlike `gem install` —
-# backtracks across transitive constraints.
+# another OS/Ruby). The gem's released version is the release tag that
+# points at the oracle commit (main's version file lags one patch by
+# design); everything is installed from rubygems' immutable releases
+# through Bundler, which — unlike `gem install` — backtracks across
+# transitive constraints.
 #
 # Failure modes this gate has had:
 # - Reading the gem's DEFAULT BRANCH left it permanently red between
@@ -29,6 +30,9 @@ name: corpus-check
 #   moved bsi_pfs/etsi/ieee; lutaml-model at 0.8.213 instead of the
 #   freeze's 0.8.211 moved more; and the drift set differed between an
 #   ubuntu/Ruby-3.4 runner and the freeze machine.
+# - The oracle commit's lib/pubid/version.rb names the PREVIOUS release
+#   (main lags one patch by design): reading it pinned pubid 2.0.64 for
+#   the 2.0.65 oracle. The version comes from the release tag instead.
 
 on:
   workflow_dispatch: {}
@@ -76,19 +80,23 @@ jobs:
             puts "ruby=#{ruby}"
             puts "os=#{os}"
           ' | tee -a "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v7
-        with:
-          repository: pubid/pubid
-          ref: ${{ steps.oracle.outputs.commit }}
-          path: pubid
-          sparse-checkout: lib/pubid/version.rb
-          sparse-checkout-cone-mode: false
+      # The oracle's RELEASED gem. main's lib/pubid/version.rb lags one
+      # patch by design (the release stamps the number at publish), so the
+      # version is read from the release tag that points AT the oracle
+      # commit — never from the tree. An oracle without a release tag is
+      # not yet a released gem: fail loudly instead of freezing against
+      # a version number that names a different gem.
       - name: The oracle's released gem version
         id: version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ steps.oracle.outputs.commit }}
         run: |
-          version=$(ruby -e 'puts File.read("pubid/lib/pubid/version.rb")[/VERSION = "([^"]+)"/, 1]')
-          test -n "$version" || { echo "::error::lib/pubid/version.rb at the oracle commit carries no VERSION"; exit 1; }
-          echo "gem=$version" >> "$GITHUB_OUTPUT"
+          tag=$(gh api "repos/pubid/pubid/git/matching-refs/tags/v" --paginate \
+            --jq ".[] | select(.object.type == \"commit\" and .object.sha == \"$COMMIT\") | .ref" \
+            | sed 's#^refs/tags/##' | sort -V | tail -1)
+          test -n "$tag" || { echo "::error::pubid@$COMMIT carries no release tag — the oracle is not a released gem"; exit 1; }
+          echo "gem=${tag#v}" >> "$GITHUB_OUTPUT"
 
   check:
     needs: resolve
