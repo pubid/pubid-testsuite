@@ -1732,6 +1732,48 @@
 - id: bsi.adopted_european_norm.0962
   identifier:
     _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '629'
+      part: '1'
+      year: '2019'
+      sheet: '3'
+      part_separator: "."
+  representations:
+    human: BS HD 629.1 S3:2019
+    urn: urn:bsi:bs:629:-1:2019
+  style: v3
+- id: bsi.adopted_european_norm.0963
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '629'
+      part: '2'
+      year: '2024'
+      sheet: '3'
+      part_separator: "."
+  representations:
+    human: BS HD 629.2 S3:2024
+    urn: urn:bsi:bs:629:-2:2024
+  style: v3
+- id: bsi.adopted_european_norm.0964
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '629'
+      part: '3'
+      year: '2024'
+      sheet: '1'
+      part_separator: "."
+  representations:
+    human: BS HD 629.3 S1:2024
+    urn: urn:bsi:bs:629:-3:2024
+  style: v3
+- id: bsi.adopted_european_norm.0965
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
     edition: '1'
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1745,7 +1787,7 @@
     human: BS HD IEC 60364-8-81 ED1
     urn: urn:bsi:bs:60364:-8:-81:v1
   style: v3
-- id: bsi.adopted_european_norm.1162
+- id: bsi.adopted_european_norm.1165
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1762,7 +1804,7 @@
     human: DD CEN ISO/TS 12180-1:2007
     urn: urn:bsi:dd:12180:-1:2007
   style: v3
-- id: bsi.adopted_european_norm.1163
+- id: bsi.adopted_european_norm.1166
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1779,7 +1821,7 @@
     human: DD CEN ISO/TS 12180-2:2007
     urn: urn:bsi:dd:12180:-2:2007
   style: v3
-- id: bsi.adopted_european_norm.1164
+- id: bsi.adopted_european_norm.1167
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1796,7 +1838,7 @@
     human: DD CEN ISO/TS 12780-2:2007
     urn: urn:bsi:dd:12780:-2:2007
   style: v3
-- id: bsi.adopted_european_norm.1165
+- id: bsi.adopted_european_norm.1168
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1813,7 +1855,7 @@
     human: DD CEN ISO/TS 12781-2:2007
     urn: urn:bsi:dd:12781:-2:2007
   style: v3
-- id: bsi.adopted_european_norm.1166
+- id: bsi.adopted_european_norm.1169
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1830,7 +1872,7 @@
     human: DD CEN ISO/TS 14253-3:2007
     urn: urn:bsi:dd:14253:-3:2007
   style: v3
-- id: bsi.adopted_european_norm.1167
+- id: bsi.adopted_european_norm.1170
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1847,7 +1889,7 @@
     human: DD CEN ISO/TS 14822-1:2006
     urn: urn:bsi:dd:14822:-1:2006
   style: v3
-- id: bsi.adopted_european_norm.1168
+- id: bsi.adopted_european_norm.1171
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1863,7 +1905,7 @@
     human: DD CEN ISO/TS 14823:2008
     urn: urn:bsi:dd:14823:2008
   style: v3
-- id: bsi.adopted_european_norm.1169
+- id: bsi.adopted_european_norm.1172
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1880,7 +1922,7 @@
     human: DD CEN ISO/TS 14907-1:2005
     urn: urn:bsi:dd:14907:-1:2005
   style: v3
-- id: bsi.adopted_european_norm.1170
+- id: bsi.adopted_european_norm.1173
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1897,7 +1939,7 @@
     human: DD CEN ISO/TS 14907-2:2006
     urn: urn:bsi:dd:14907:-2:2006
   style: v3
-- id: bsi.adopted_european_norm.1171
+- id: bsi.adopted_european_norm.1174
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1914,7 +1956,7 @@
     human: DD CEN ISO/TS 15011-5:2006
     urn: urn:bsi:dd:15011:-5:2006
   style: v3
-- id: bsi.adopted_european_norm.1172
+- id: bsi.adopted_european_norm.1175
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1931,7 +1973,7 @@
     human: DD CEN ISO/TS 15874-7:2003
     urn: urn:bsi:dd:15874:-7:2003
   style: v3
-- id: bsi.adopted_european_norm.1173
+- id: bsi.adopted_european_norm.1176
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1948,7 +1990,7 @@
     human: DD CEN ISO/TS 15875-7:2003
     urn: urn:bsi:dd:15875:-7:2003
   style: v3
-- id: bsi.adopted_european_norm.1174
+- id: bsi.adopted_european_norm.1177
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1965,7 +2007,7 @@
     human: DD CEN ISO/TS 15876-7:2003
     urn: urn:bsi:dd:15876:-7:2003
   style: v3
-- id: bsi.adopted_european_norm.1175
+- id: bsi.adopted_european_norm.1178
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1982,7 +2024,7 @@
     human: DD CEN ISO/TS 15877-7:2003
     urn: urn:bsi:dd:15877:-7:2003
   style: v3
-- id: bsi.adopted_european_norm.1176
+- id: bsi.adopted_european_norm.1179
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1998,7 +2040,7 @@
     human: DD CEN ISO/TS 17226:2003
     urn: urn:bsi:dd:17226:2003
   style: v3
-- id: bsi.adopted_european_norm.1177
+- id: bsi.adopted_european_norm.1180
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2014,7 +2056,7 @@
     human: DD CEN ISO/TS 17234:2003
     urn: urn:bsi:dd:17234:2003
   style: v3
-- id: bsi.adopted_european_norm.1178
+- id: bsi.adopted_european_norm.1181
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2030,7 +2072,7 @@
     human: DD CEN ISO/TS 17261:2005
     urn: urn:bsi:dd:17261:2005
   style: v3
-- id: bsi.adopted_european_norm.1179
+- id: bsi.adopted_european_norm.1182
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2046,7 +2088,7 @@
     human: DD CEN ISO/TS 17262:2003
     urn: urn:bsi:dd:17262:2003
   style: v3
-- id: bsi.adopted_european_norm.1180
+- id: bsi.adopted_european_norm.1183
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2062,7 +2104,7 @@
     human: DD CEN ISO/TS 17263:2003
     urn: urn:bsi:dd:17263:2003
   style: v3
-- id: bsi.adopted_european_norm.1181
+- id: bsi.adopted_european_norm.1184
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2079,7 +2121,7 @@
     human: DD CEN ISO/TS 17450-1:2007
     urn: urn:bsi:dd:17450:-1:2007
   style: v3
-- id: bsi.adopted_european_norm.1182
+- id: bsi.adopted_european_norm.1185
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2095,7 +2137,7 @@
     human: DD CEN ISO/TS 17573:2003
     urn: urn:bsi:dd:17573:2003
   style: v3
-- id: bsi.adopted_european_norm.1183
+- id: bsi.adopted_european_norm.1186
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2111,7 +2153,7 @@
     human: DD CEN ISO/TS 17574:2004
     urn: urn:bsi:dd:17574:2004
   style: v3
-- id: bsi.adopted_european_norm.1184
+- id: bsi.adopted_european_norm.1187
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2128,7 +2170,7 @@
     human: DD CEN ISO/TS 17764-1:2006
     urn: urn:bsi:dd:17764:-1:2006
   style: v3
-- id: bsi.adopted_european_norm.1185
+- id: bsi.adopted_european_norm.1188
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2145,7 +2187,7 @@
     human: DD CEN ISO/TS 17764-2:2006
     urn: urn:bsi:dd:17764:-2:2006
   style: v3
-- id: bsi.adopted_european_norm.1186
+- id: bsi.adopted_european_norm.1189
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2161,7 +2203,7 @@
     human: DD CEN ISO/TS 17845:2004
     urn: urn:bsi:dd:17845:2004
   style: v3
-- id: bsi.adopted_european_norm.1187
+- id: bsi.adopted_european_norm.1190
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2178,7 +2220,7 @@
     human: DD CEN ISO/TS 18234-1:2006
     urn: urn:bsi:dd:18234:-1:2006
   style: v3
-- id: bsi.adopted_european_norm.1188
+- id: bsi.adopted_european_norm.1191
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2195,7 +2237,7 @@
     human: DD CEN ISO/TS 18234-2:2006
     urn: urn:bsi:dd:18234:-2:2006
   style: v3
-- id: bsi.adopted_european_norm.1189
+- id: bsi.adopted_european_norm.1192
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2212,7 +2254,7 @@
     human: DD CEN ISO/TS 18234-3:2006
     urn: urn:bsi:dd:18234:-3:2006
   style: v3
-- id: bsi.adopted_european_norm.1190
+- id: bsi.adopted_european_norm.1193
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2229,7 +2271,7 @@
     human: DD CEN ISO/TS 18234-4:2006
     urn: urn:bsi:dd:18234:-4:2006
   style: v3
-- id: bsi.adopted_european_norm.1191
+- id: bsi.adopted_european_norm.1194
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2246,7 +2288,7 @@
     human: DD CEN ISO/TS 18234-5:2006
     urn: urn:bsi:dd:18234:-5:2006
   style: v3
-- id: bsi.adopted_european_norm.1192
+- id: bsi.adopted_european_norm.1195
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2263,7 +2305,7 @@
     human: DD CEN ISO/TS 18234-6:2006
     urn: urn:bsi:dd:18234:-6:2006
   style: v3
-- id: bsi.adopted_european_norm.1193
+- id: bsi.adopted_european_norm.1196
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2279,7 +2321,7 @@
     human: DD CEN ISO/TS 19139:2009
     urn: urn:bsi:dd:19139:2009
   style: v3
-- id: bsi.adopted_european_norm.1194
+- id: bsi.adopted_european_norm.1197
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2295,7 +2337,7 @@
     human: DD CEN ISO/TS 20836:2005
     urn: urn:bsi:dd:20836:2005
   style: v3
-- id: bsi.adopted_european_norm.1195
+- id: bsi.adopted_european_norm.1198
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2311,7 +2353,7 @@
     human: DD CEN ISO/TS 21432:2005
     urn: urn:bsi:dd:21432:2005
   style: v3
-- id: bsi.adopted_european_norm.1196
+- id: bsi.adopted_european_norm.1199
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2327,7 +2369,7 @@
     human: DD CEN ISO/TS 22367:2010
     urn: urn:bsi:dd:22367:2010
   style: v3
-- id: bsi.adopted_european_norm.1197
+- id: bsi.adopted_european_norm.1200
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2344,7 +2386,7 @@
     human: DD CEN ISO/TS 22475-2:2006
     urn: urn:bsi:dd:22475:-2:2006
   style: v3
-- id: bsi.adopted_european_norm.1198
+- id: bsi.adopted_european_norm.1201
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2361,7 +2403,7 @@
     human: DD CEN ISO/TS 22475-3:2007
     urn: urn:bsi:dd:22475:-3:2007
   style: v3
-- id: bsi.adopted_european_norm.1199
+- id: bsi.adopted_european_norm.1202
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2378,7 +2420,7 @@
     human: DD CEN ISO/TS 22476-11:2006
     urn: urn:bsi:dd:22476:-11:2006
   style: v3
-- id: bsi.adopted_european_norm.1200
+- id: bsi.adopted_european_norm.1203
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2395,7 +2437,7 @@
     human: DD CEN ISO/TS 24530-1:2006
     urn: urn:bsi:dd:24530:-1:2006
   style: v3
-- id: bsi.adopted_european_norm.1201
+- id: bsi.adopted_european_norm.1204
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2412,7 +2454,7 @@
     human: DD CEN ISO/TS 24530-2:2006
     urn: urn:bsi:dd:24530:-2:2006
   style: v3
-- id: bsi.adopted_european_norm.1202
+- id: bsi.adopted_european_norm.1205
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2429,7 +2471,7 @@
     human: DD CEN ISO/TS 24530-3:2006
     urn: urn:bsi:dd:24530:-3:2006
   style: v3
-- id: bsi.adopted_european_norm.1203
+- id: bsi.adopted_european_norm.1206
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2446,7 +2488,7 @@
     human: DD CEN ISO/TS 24530-4:2006
     urn: urn:bsi:dd:24530:-4:2006
   style: v3
-- id: bsi.adopted_european_norm.1204
+- id: bsi.adopted_european_norm.1207
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2463,7 +2505,7 @@
     human: DD CEN ISO/TS 24534-3:2008
     urn: urn:bsi:dd:24534:-3:2008
   style: v3
-- id: bsi.adopted_european_norm.1205
+- id: bsi.adopted_european_norm.1208
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2480,7 +2522,7 @@
     human: DD CEN ISO/TS 24534-4:2008
     urn: urn:bsi:dd:24534:-4:2008
   style: v3
-- id: bsi.adopted_european_norm.1206
+- id: bsi.adopted_european_norm.1209
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2496,7 +2538,7 @@
     human: DD CEN ISO/TS 24817:2011
     urn: urn:bsi:dd:24817:2011
   style: v3
-- id: bsi.adopted_european_norm.1207
+- id: bsi.adopted_european_norm.1210
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2512,7 +2554,7 @@
     human: DD CEN ISO/TS 25377:2007
     urn: urn:bsi:dd:25377:2007
   style: v3
-- id: bsi.adopted_european_norm.1208
+- id: bsi.adopted_european_norm.1211
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2526,7 +2568,7 @@
     human: DD CEN/TS 15506:2007
     urn: urn:bsi:dd:15506:2007
   style: v3
-- id: bsi.adopted_european_norm.1209
+- id: bsi.adopted_european_norm.1212
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2541,7 +2583,7 @@
     human: DD CEN/TS 15916-1:2011
     urn: urn:bsi:dd:15916:-1:2011
   style: v3
-- id: bsi.adopted_european_norm.1210
+- id: bsi.adopted_european_norm.1213
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2556,7 +2598,7 @@
     human: DD CEN/TS 16233-1:2011
     urn: urn:bsi:dd:16233:-1:2011
   style: v3
-- id: bsi.adopted_european_norm.1211
+- id: bsi.adopted_european_norm.1214
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2571,7 +2613,7 @@
     human: DD CEN/TS 16233-2:2011
     urn: urn:bsi:dd:16233:-2:2011
   style: v3
-- id: bsi.adopted_european_norm.1212
+- id: bsi.adopted_european_norm.1215
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2586,7 +2628,7 @@
     human: DD CLC/TS 50131-2-2:2004
     urn: urn:bsi:dd:50131:-2-2:2004
   style: v3
-- id: bsi.adopted_european_norm.1213
+- id: bsi.adopted_european_norm.1216
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2601,7 +2643,7 @@
     human: DD CLC/TS 50131-2-3:2004
     urn: urn:bsi:dd:50131:-2-3:2004
   style: v3
-- id: bsi.adopted_european_norm.1214
+- id: bsi.adopted_european_norm.1217
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2616,7 +2658,7 @@
     human: DD CLC/TS 50131-2-4:2004
     urn: urn:bsi:dd:50131:-2-4:2004
   style: v3
-- id: bsi.adopted_european_norm.1215
+- id: bsi.adopted_european_norm.1218
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2631,7 +2673,7 @@
     human: DD CLC/TS 50131-2-5:2004
     urn: urn:bsi:dd:50131:-2-5:2004
   style: v3
-- id: bsi.adopted_european_norm.1216
+- id: bsi.adopted_european_norm.1219
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2646,7 +2688,7 @@
     human: DD CLC/TS 50131-2-6:2004
     urn: urn:bsi:dd:50131:-2-6:2004
   style: v3
-- id: bsi.adopted_european_norm.1217
+- id: bsi.adopted_european_norm.1220
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2661,7 +2703,7 @@
     human: DD CLC/TS 50131-3:2003
     urn: urn:bsi:dd:50131:-3:2003
   style: v3
-- id: bsi.adopted_european_norm.1218
+- id: bsi.adopted_european_norm.1221
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2676,7 +2718,7 @@
     human: DD CLC/TS 50131-4:2006
     urn: urn:bsi:dd:50131:-4:2006
   style: v3
-- id: bsi.adopted_european_norm.1219
+- id: bsi.adopted_european_norm.1222
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2691,7 +2733,7 @@
     human: DD CLC/TS 50131-7:2003
     urn: urn:bsi:dd:50131:-7:2003
   style: v3
-- id: bsi.adopted_european_norm.1220
+- id: bsi.adopted_european_norm.1223
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2706,7 +2748,7 @@
     human: DD CLC/TS 50134-7:2003
     urn: urn:bsi:dd:50134:-7:2003
   style: v3
-- id: bsi.adopted_european_norm.1221
+- id: bsi.adopted_european_norm.1224
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2721,7 +2763,7 @@
     human: DD CLC/TS 50136-4:2004
     urn: urn:bsi:dd:50136:-4:2004
   style: v3
-- id: bsi.adopted_european_norm.1222
+- id: bsi.adopted_european_norm.1225
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2735,7 +2777,7 @@
     human: DD CLC/TS 50217:2005
     urn: urn:bsi:dd:50217:2005
   style: v3
-- id: bsi.adopted_european_norm.1223
+- id: bsi.adopted_european_norm.1226
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2752,7 +2794,7 @@
   non_normalized_aliases:
   - spelling: DD CLC TS 50349:2004
     style: v3
-- id: bsi.adopted_european_norm.1224
+- id: bsi.adopted_european_norm.1227
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2766,7 +2808,7 @@
     human: DD CLC/TS 50398:2002
     urn: urn:bsi:dd:50398:2002
   style: v3
-- id: bsi.adopted_european_norm.1225
+- id: bsi.adopted_european_norm.1228
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2780,7 +2822,7 @@
     human: DD CLC/TS 50418:2004
     urn: urn:bsi:dd:50418:2004
   style: v3
-- id: bsi.adopted_european_norm.1226
+- id: bsi.adopted_european_norm.1229
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2794,7 +2836,7 @@
     human: DD CLC/TS 50429:2005
     urn: urn:bsi:dd:50429:2005
   style: v3
-- id: bsi.adopted_european_norm.1227
+- id: bsi.adopted_european_norm.1230
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2808,7 +2850,7 @@
     human: DD CLC/TS 50430:2005
     urn: urn:bsi:dd:50430:2005
   style: v3
-- id: bsi.adopted_european_norm.1228
+- id: bsi.adopted_european_norm.1231
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2822,7 +2864,7 @@
     human: DD CLC/TS 50431:2005
     urn: urn:bsi:dd:50431:2005
   style: v3
-- id: bsi.adopted_european_norm.1229
+- id: bsi.adopted_european_norm.1232
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2836,7 +2878,7 @@
     human: DD CLC/TS 50433:2005
     urn: urn:bsi:dd:50433:2005
   style: v3
-- id: bsi.adopted_european_norm.1230
+- id: bsi.adopted_european_norm.1233
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2851,7 +2893,7 @@
     human: DD CLC/TS 50457-1:2008
     urn: urn:bsi:dd:50457:-1:2008
   style: v3
-- id: bsi.adopted_european_norm.1231
+- id: bsi.adopted_european_norm.1234
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2866,7 +2908,7 @@
     human: DD CLC/TS 50457-2:2008
     urn: urn:bsi:dd:50457:-2:2008
   style: v3
-- id: bsi.adopted_european_norm.1232
+- id: bsi.adopted_european_norm.1235
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2881,7 +2923,7 @@
     human: DD CLC/TS 50459-1:2005
     urn: urn:bsi:dd:50459:-1:2005
   style: v3
-- id: bsi.adopted_european_norm.1233
+- id: bsi.adopted_european_norm.1236
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2896,7 +2938,7 @@
     human: DD CLC/TS 50459-2:2005
     urn: urn:bsi:dd:50459:-2:2005
   style: v3
-- id: bsi.adopted_european_norm.1234
+- id: bsi.adopted_european_norm.1237
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2911,7 +2953,7 @@
     human: DD CLC/TS 50459-3:2005
     urn: urn:bsi:dd:50459:-3:2005
   style: v3
-- id: bsi.adopted_european_norm.1235
+- id: bsi.adopted_european_norm.1238
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2926,7 +2968,7 @@
     human: DD CLC/TS 50459-4:2005
     urn: urn:bsi:dd:50459:-4:2005
   style: v3
-- id: bsi.adopted_european_norm.1236
+- id: bsi.adopted_european_norm.1239
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2941,7 +2983,7 @@
     human: DD CLC/TS 50459-5:2005
     urn: urn:bsi:dd:50459:-5:2005
   style: v3
-- id: bsi.adopted_european_norm.1237
+- id: bsi.adopted_european_norm.1240
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2956,7 +2998,7 @@
     human: DD CLC/TS 50459-6:2005
     urn: urn:bsi:dd:50459:-6:2005
   style: v3
-- id: bsi.adopted_european_norm.1238
+- id: bsi.adopted_european_norm.1241
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2970,7 +3012,7 @@
     human: DD CLC/TS 50466:2006
     urn: urn:bsi:dd:50466:2006
   style: v3
-- id: bsi.adopted_european_norm.1239
+- id: bsi.adopted_european_norm.1242
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2984,7 +3026,7 @@
     human: DD CLC/TS 50467:2008
     urn: urn:bsi:dd:50467:2008
   style: v3
-- id: bsi.adopted_european_norm.1240
+- id: bsi.adopted_european_norm.1243
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -2998,7 +3040,7 @@
     human: DD CLC/TS 50502:2007
     urn: urn:bsi:dd:50502:2007
   style: v3
-- id: bsi.adopted_european_norm.1241
+- id: bsi.adopted_european_norm.1244
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3012,7 +3054,7 @@
     human: DD CLC/TS 50509:2007
     urn: urn:bsi:dd:50509:2007
   style: v3
-- id: bsi.adopted_european_norm.1242
+- id: bsi.adopted_european_norm.1245
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3027,7 +3069,7 @@
     human: DD CLC/TS 50539-12:2010
     urn: urn:bsi:dd:50539:-12:2010
   style: v3
-- id: bsi.adopted_european_norm.1243
+- id: bsi.adopted_european_norm.1246
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3040,7 +3082,7 @@
     human: DD ENV 206:1992
     urn: urn:bsi:dd:206:1992
   style: v3
-- id: bsi.adopted_european_norm.1244
+- id: bsi.adopted_european_norm.1247
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3053,7 +3095,7 @@
     human: DD ENV 41112:1991
     urn: urn:bsi:dd:41112:1991
   style: v3
-- id: bsi.adopted_european_norm.1245
+- id: bsi.adopted_european_norm.1248
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3066,7 +3108,7 @@
     human: DD ENV 41511:1991
     urn: urn:bsi:dd:41511:1991
   style: v3
-- id: bsi.adopted_european_norm.1246
+- id: bsi.adopted_european_norm.1249
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3081,7 +3123,7 @@
     human: DD ENV ISO 11079:1999
     urn: urn:bsi:dd:11079:1999
   style: v3
-- id: bsi.adopted_european_norm.1247
+- id: bsi.adopted_european_norm.1250
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3096,7 +3138,7 @@
     human: DD ENV ISO/TR 13843:2001
     urn: urn:bsi:dd:13843:2001
   style: v3
-- id: bsi.adopted_european_norm.1415
+- id: bsi.adopted_european_norm.1418
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3113,7 +3155,7 @@
     human: PD CEN ISO/TR 52019-2:2017
     urn: urn:bsi:pd:52019:-2:2017
   style: v3
-- id: bsi.adopted_european_norm.1416
+- id: bsi.adopted_european_norm.1419
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3128,7 +3170,7 @@
     human: PD CEN/TR 16931-6:2017
     urn: urn:bsi:pd:16931:-6:2017
   style: v3
-- id: bsi.adopted_european_norm.1417
+- id: bsi.adopted_european_norm.1420
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3142,7 +3184,7 @@
     human: PD CEN/TR 16953:2017
     urn: urn:bsi:pd:16953:2017
   style: v3
-- id: bsi.adopted_european_norm.1418
+- id: bsi.adopted_european_norm.1421
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3157,7 +3199,7 @@
     human: PD CEN/TS 15531-7:2025
     urn: urn:bsi:pd:15531:-7:2025
   style: v3
-- id: bsi.adopted_european_norm.1419
+- id: bsi.adopted_european_norm.1422
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3172,7 +3214,7 @@
     human: PD CEN/TS 16614-6:2024
     urn: urn:bsi:pd:16614:-6:2024
   style: v3
-- id: bsi.adopted_european_norm.1420
+- id: bsi.adopted_european_norm.1423
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3186,7 +3228,7 @@
     human: PD CEN/TS 16731:2014
     urn: urn:bsi:pd:16731:2014
   style: v3
-- id: bsi.adopted_european_norm.1421
+- id: bsi.adopted_european_norm.1424
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3201,7 +3243,7 @@
     human: PD CEN/TS 16931-3-3:2017
     urn: urn:bsi:pd:16931:-3-3:2017
   style: v3
-- id: bsi.adopted_european_norm.1422
+- id: bsi.adopted_european_norm.1425
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3216,7 +3258,7 @@
     human: PD CEN/TS 16931-3-4:2017
     urn: urn:bsi:pd:16931:-3-4:2017
   style: v3
-- id: bsi.adopted_european_norm.1430
+- id: bsi.adopted_european_norm.1433
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3236,7 +3278,7 @@
   non_normalized_aliases:
   - spelling: PD CLC IEC/TS 62271-314:2025
     style: v3
-- id: bsi.adopted_european_norm.1431
+- id: bsi.adopted_european_norm.1434
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3250,7 +3292,7 @@
     human: PD CLC/TR 50480:2011
     urn: urn:bsi:pd:50480:2011
   style: v3
-- id: bsi.adopted_european_norm.1432
+- id: bsi.adopted_european_norm.1435
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3265,7 +3307,7 @@
     human: PD CLC/TS 50539-12:2013
     urn: urn:bsi:pd:50539:-12:2013
   style: v3
-- id: bsi.adopted_european_norm.1433
+- id: bsi.adopted_european_norm.1436
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3280,7 +3322,7 @@
     human: PD CLC/TS 50625-3-5:2017
     urn: urn:bsi:pd:50625:-3-5:2017
   style: v3
-- id: bsi.adopted_european_norm.1434
+- id: bsi.adopted_european_norm.1437
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3295,7 +3337,7 @@
     human: PD CLC/TS 51643-32:2020
     urn: urn:bsi:pd:51643:-32:2020
   style: v3
-- id: bsi.adopted_european_norm.1435
+- id: bsi.adopted_european_norm.1438
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3308,7 +3350,7 @@
     human: PD CR 10313:2000
     urn: urn:bsi:pd:10313:2000
   style: v3
-- id: bsi.adopted_european_norm.1436
+- id: bsi.adopted_european_norm.1439
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3321,7 +3363,7 @@
     human: PD CR 12660:1999
     urn: urn:bsi:pd:12660:1999
   style: v3
-- id: bsi.adopted_european_norm.1437
+- id: bsi.adopted_european_norm.1440
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3335,7 +3377,7 @@
     human: PD CR 12953-14:2002
     urn: urn:bsi:pd:12953:-14:2002
   style: v3
-- id: bsi.adopted_european_norm.1438
+- id: bsi.adopted_european_norm.1441
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3348,7 +3390,7 @@
     human: PD CR 13425:1999
     urn: urn:bsi:pd:13425:1999
   style: v3
-- id: bsi.adopted_european_norm.1439
+- id: bsi.adopted_european_norm.1442
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3361,7 +3403,7 @@
     human: PD CR 13426:1999
     urn: urn:bsi:pd:13426:1999
   style: v3
-- id: bsi.adopted_european_norm.1440
+- id: bsi.adopted_european_norm.1443
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3374,7 +3416,7 @@
     human: PD CR 13436:1999
     urn: urn:bsi:pd:13436:1999
   style: v3
-- id: bsi.adopted_european_norm.1441
+- id: bsi.adopted_european_norm.1444
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3388,7 +3430,7 @@
     human: PD CR 13445-7:2002
     urn: urn:bsi:pd:13445:-7:2002
   style: v3
-- id: bsi.adopted_european_norm.1442
+- id: bsi.adopted_european_norm.1445
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3401,7 +3443,7 @@
     human: PD CR 13455:1999
     urn: urn:bsi:pd:13455:1999
   style: v3
-- id: bsi.adopted_european_norm.1443
+- id: bsi.adopted_european_norm.1446
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3414,7 +3456,7 @@
     human: PD CR 13456:1999
     urn: urn:bsi:pd:13456:1999
   style: v3
-- id: bsi.adopted_european_norm.1444
+- id: bsi.adopted_european_norm.1447
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3427,7 +3469,7 @@
     human: PD CR 13576:1999
     urn: urn:bsi:pd:13576:1999
   style: v3
-- id: bsi.adopted_european_norm.1445
+- id: bsi.adopted_european_norm.1448
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3440,7 +3482,7 @@
     human: PD CR 13686:2001
     urn: urn:bsi:pd:13686:2001
   style: v3
-- id: bsi.adopted_european_norm.1446
+- id: bsi.adopted_european_norm.1449
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3453,7 +3495,7 @@
     human: PD CR 13694:1999
     urn: urn:bsi:pd:13694:1999
   style: v3
-- id: bsi.adopted_european_norm.1447
+- id: bsi.adopted_european_norm.1450
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3467,7 +3509,7 @@
     human: PD CR 13695-1:2000
     urn: urn:bsi:pd:13695:-1:2000
   style: v3
-- id: bsi.adopted_european_norm.1448
+- id: bsi.adopted_european_norm.1451
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3480,7 +3522,7 @@
     human: PD CR 13933:2000
     urn: urn:bsi:pd:13933:2000
   style: v3
-- id: bsi.adopted_european_norm.1449
+- id: bsi.adopted_european_norm.1452
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3493,7 +3535,7 @@
     human: PD CR 13935:2000
     urn: urn:bsi:pd:13935:2000
   style: v3
-- id: bsi.adopted_european_norm.1450
+- id: bsi.adopted_european_norm.1453
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3506,7 +3548,7 @@
     human: PD CR 14269:2001
     urn: urn:bsi:pd:14269:2001
   style: v3
-- id: bsi.adopted_european_norm.1451
+- id: bsi.adopted_european_norm.1454
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3519,7 +3561,7 @@
     human: PD CR 14311:2002
     urn: urn:bsi:pd:14311:2002
   style: v3
-- id: bsi.adopted_european_norm.1452
+- id: bsi.adopted_european_norm.1455
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3532,7 +3574,7 @@
     human: PD CR 14376:2002
     urn: urn:bsi:pd:14376:2002
   style: v3
-- id: bsi.adopted_european_norm.1453
+- id: bsi.adopted_european_norm.1456
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3545,7 +3587,7 @@
     human: PD CR 14378:2002
     urn: urn:bsi:pd:14378:2002
   style: v3
-- id: bsi.adopted_european_norm.1454
+- id: bsi.adopted_european_norm.1457
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3558,7 +3600,7 @@
     human: PD CR 1750:1999
     urn: urn:bsi:pd:1750:1999
   style: v3
-- id: bsi.adopted_european_norm.1455
+- id: bsi.adopted_european_norm.1458
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3571,7 +3613,7 @@
     human: PD CR 1752:1999
     urn: urn:bsi:pd:1752:1999
   style: v3
-- id: bsi.adopted_european_norm.1456
+- id: bsi.adopted_european_norm.1459
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3585,7 +3627,7 @@
     human: PD CR 954-100:1999
     urn: urn:bsi:pd:954:-100:1999
   style: v3
-- id: bsi.adopted_european_norm.1457
+- id: bsi.adopted_european_norm.1460
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3601,7 +3643,7 @@
     human: PD CR ISO 13434:1999
     urn: urn:bsi:pd:13434:1999
   style: v3
-- id: bsi.adopted_european_norm.1458
+- id: bsi.adopted_european_norm.1461
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -3615,7 +3657,7 @@
     human: PD ES 59008-1:2000
     urn: urn:bsi:pd:59008:-1:2000
   style: v3
-- id: bsi.adopted_european_norm.1459
+- id: bsi.adopted_european_norm.1462
   identifier:
     _type: pubid:bsi:adopted-european-norm
     publisher:

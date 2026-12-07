@@ -32,9 +32,36 @@ EVS 811:2018 et-en
 EVS-EN 1993-1-1:2005+NA:2010 et
 # The wave-2 rows (the EVS catalogue examples).
 EVS-EN 16798-1:2019
-EVS-EN TS 16798-1:2019
+# The adopted TS face is dropped on render (pubid ruling 2026-10-13): a
+# normalizing parse, recorded in the "!input!rendered" pass-fixture shape.
+!EVS-EN TS 16798-1:2019!EVS-EN 16798-1:2019
 EVS-EN 302 326-2 V2.2.1:2026
 EVS-EN 301 406-1 V3.2.1:2026
 EVS-EN IEC 61000-4-30:2026
 EVS 906:2026
 EVS 945:2023
+# The direct ISO/IEC adoptions of the corpus (pubid#822): the joint
+# ISO/IEC org, and the amendment/corrigendum faces a direct adoption
+# carries itself.
+EVS-ISO 28000:2022
+EVS-ISO 28000:2022+A1:2024
+EVS-ISO 28000:2022/A1:2024
+EVS-ISO 30301:2019/A1:2024
+EVS-ISO 37001:2018
+EVS-ISO/IEC 20000-1:2013
+EVS-EN ISO 13485:2016/AC:2018
+# The three residual forms of pubid#826, each read off the EVS shop: the
+# HD series (a CENELEC harmonization document carries a sheet column and a
+# dotted part), the slash face of the typed plain standard, and the
+# amendment chains — two to seven deep, with the national annex among them.
+EVS-HD 120 S1:2003
+EVS-HD 138 S2:2003
+EVS-HD 21.11 S1:2001
+EVS-HD 21.11 S1:2001/A1:2003
+EVS-HD 60364-4-42:2011+A1+A11:2021
+EVS/TS 1:2025
+EVS 807:2016+A1+A2:2022
+EVS-IEC 60050-131:2013+A1+A2+A3:2021
+EVS-EN 1992-1-2:2005+NA+A1:2019
+EVS-EN 1993-1-4:2006+A1+NA+A2:2021
+EVS-EN 13480-2:2017+A1+A2+A3+A7:2020/A8:2021

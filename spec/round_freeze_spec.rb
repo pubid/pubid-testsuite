@@ -150,4 +150,16 @@ RSpec.describe RoundFreeze do
       FileUtils.remove_entry(dir) if dir
     end
   end
+
+  describe ".provenance_env" do
+    it "names the pinned gem tree AND the assembled grammar tree" do
+      env = described_class.provenance_env("/tmp/gem", "/tmp/grammar", "cafe123")
+      expect(env).to eq("PUBID_PATH" => "/tmp/gem", "PARG_DIR" => "/tmp/grammar")
+    end
+
+    it "forwards no grammar dir when the lenient grammar pin failed" do
+      env = described_class.provenance_env("/tmp/gem", "/tmp/grammar", nil)
+      expect(env).to eq("PUBID_PATH" => "/tmp/gem")
+    end
+  end
 end
