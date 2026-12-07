@@ -1,10 +1,16 @@
 name: corpus-check
 
 # The corpus contracts gate: regenerate every flavor from the reference
-# gem (the sibling pubid checkout, exactly like validate.yml resolves it)
-# and fail on any drift. The regen path never half-writes tests/ — the
-# exporter builds into a staging dir and swaps (the same gate pattern the
-# pubid-grammar repo runs for its schemas/corpora).
+# gem AT THE PROVENANCE ORACLE COMMIT (tests/provenance.yaml oracle.commit,
+# the tree the corpus is attested against — the same resolution
+# validate.yml uses) and fail on any drift. The regen path never
+# half-writes tests/ — the exporter builds into a staging dir and swaps
+# (the same gate pattern the pubid-grammar repo runs for its
+# schemas/corpora). The gem's main moving PAST the oracle is not drift
+# here — that is the flywheel's signal (new candidate rows); this gate
+# pins that the committed corpus still reproduces from its own oracle.
+# Reading the default branch instead left this check permanently red
+# between corpus rounds (three consecutive weekly runs, 2026-11-23..12-07).
 
 on:
   workflow_dispatch: {}
@@ -17,9 +23,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: The provenance oracle commit
+        id: oracle
+        run: echo "commit=$(ruby -ryaml -e 'puts YAML.load_file("tests/provenance.yaml").dig("oracle", "commit")')" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v7
         with:
           repository: pubid/pubid
+          ref: ${{ steps.oracle.outputs.commit }}
           path: pubid
       - uses: ruby/setup-ruby@v1
         with:
