@@ -1,16 +1,35 @@
 name: corpus-check
 
 # The corpus contracts gate: regenerate every flavor from the reference
-# gem AT THE PROVENANCE ORACLE COMMIT (tests/provenance.yaml oracle.commit,
-# the tree the corpus is attested against — the same resolution
-# validate.yml uses) and fail on any drift. The regen path never
-# half-writes tests/ — the exporter builds into a staging dir and swaps
-# (the same gate pattern the pubid-grammar repo runs for its
-# schemas/corpora). The gem's main moving PAST the oracle is not drift
-# here — that is the flywheel's signal (new candidate rows); this gate
-# pins that the committed corpus still reproduces from its own oracle.
-# Reading the default branch instead left this check permanently red
-# between corpus rounds (three consecutive weekly runs, 2026-11-23..12-07).
+# gem AT THE PROVENANCE ORACLE (tests/provenance.yaml oracle.commit, the
+# tree the corpus is attested against — the same resolution validate.yml
+# uses) and fail on any drift. The regen path never half-writes tests/ —
+# the exporter builds into a staging dir and swaps (the same gate pattern
+# the pubid-grammar repo runs for its schemas/corpora). The gem's main
+# moving PAST the oracle is not drift here — that is the flywheel's signal
+# (new candidate rows); this gate pins that the committed corpus still
+# reproduces from its own oracle.
+#
+# Two failure modes this gate has had:
+# - Reading the gem's DEFAULT BRANCH left it permanently red between
+#   corpus rounds (three consecutive weekly runs, 2026-11-23..12-07: the
+#   regen tracked main, not the oracle).
+# - `bundle install` inside the oracle CHECKOUT is not reproducible: the
+#   gemfile pins its GitHub siblings by branch, and a branch moves its
+#   requirements (lutaml-model main came to require parsanol ~> 1.7 while
+#   the 2.0.65 oracle's gemfile pins parsanol 1.5.1.0 — version solving
+#   failed). The oracle's RELEASED gem carries immutable gemspec
+#   constraints, so the regen runs against that: a throwaway Gemfile pins
+#   `pubid` at the oracle's version and the PARSANOL ENGINE at the oracle's
+#   own gemfile pin (both read from a sparse checkout), and Bundler
+#   resolves the rest from rubygems. The engine pin is identity, not
+#   hygiene: with parsanol floating to the newest 1.5.x the regen drifts
+#   on bsi_pfs, etsi and ieee. Bundler, unlike `gem install`, backtracks
+#   across transitive constraints — pubid 2.0.65 + parsanol 1.5.1.0
+#   resolves with lutaml-model 0.8.213, where a plain `gem install` takes
+#   the newest lutaml-model and fails on parsanol. An oracle commit whose
+#   version is not yet published fails the resolve loudly — the corpus is
+#   attested by a released gem.
 
 on:
   workflow_dispatch: {}
@@ -31,11 +50,29 @@ jobs:
           repository: pubid/pubid
           ref: ${{ steps.oracle.outputs.commit }}
           path: pubid
+          sparse-checkout: |
+            lib/pubid/version.rb
+            Gemfile
+          sparse-checkout-cone-mode: false
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.4"
-      - name: Corpus contracts gate (regen + diff, never writes tests/)
+      - name: Resolve the oracle's released gem and engine
         run: |
-          cd pubid
-          bundle install --path vendor/bundle
-          bundle exec ruby ../tools/export.rb --check
+          version=$(ruby -e 'puts File.read("pubid/lib/pubid/version.rb")[/VERSION = "([^"]+)"/, 1]')
+          engine=$(ruby -e 'puts File.read("pubid/Gemfile")[/^gem "parsanol",\s*"([^"]+)"/, 1]')
+          echo "oracle gem version: $version; engine pin: $engine"
+          test -n "$version" && test -n "$engine"
+          mkdir -p oracle-env
+          {
+            echo 'source "https://rubygems.org"'
+            echo
+            echo "gem \"pubid\", \"= $version\""
+            echo "gem \"parsanol\", \"$engine\""
+            echo 'gem "json_schemer"'
+          } > oracle-env/Gemfile
+          cd oracle-env
+          bundle config set --local path vendor/bundle
+          bundle install --jobs 4
+      - name: Corpus contracts gate (regen + diff, never writes tests/)
+        run: bundle exec --gemfile=oracle-env/Gemfile ruby tools/export.rb --check
