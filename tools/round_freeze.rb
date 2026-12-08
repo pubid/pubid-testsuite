@@ -710,9 +710,19 @@ module RoundFreeze
 
     grammar_sha = nil
     unless opts[:check]
-      grammar_sha = assemble_tree!("grammar", opts[:grammar_source],
-                                   opts[:grammar_ref], grammar_dir,
-                                   lenient: true)
+      # ROUND_GRAMMAR_DIR is a tree the caller prepared, exactly like
+      # ROUND_GEM_DIR: verified (clean + at the ref), never rewritten. It
+      # used to fall through to the lenient assembly, which refuses an
+      # unmarked tree - so a prepared grammar clone silently DROPPED the
+      # provenance grammar block instead of pinning it.
+      grammar_sha =
+        if ENV["ROUND_GRAMMAR_DIR"]
+          verify_prepared_tree!("ROUND_GRAMMAR_DIR", grammar_dir, opts[:grammar_ref])
+        else
+          assemble_tree!("grammar", opts[:grammar_source],
+                         opts[:grammar_ref], grammar_dir,
+                         lenient: true)
+        end
       puts "grammar:   #{opts[:grammar_ref]} @ #{grammar_sha} (provenance input)" if grammar_sha
     end
 
