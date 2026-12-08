@@ -154,30 +154,6 @@
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
     ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
-- id: bsi_pfs.debt.8c36d2bbf222
-  input: BS HD 629.1 S3:2019
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], '' '', ''-'', '' AMD'', '':'', ''+'', ''/'', ''
-    V'', '' ED''] at line 1 char 7.'
-- id: bsi_pfs.debt.1f3db48ef42f
-  input: BS HD 629.2 S3:2024
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], '' '', ''-'', '' AMD'', '':'', ''+'', ''/'', ''
-    V'', '' ED''] at line 1 char 7.'
-- id: bsi_pfs.debt.006441a747bc
-  input: BS HD 629.3 S1:2024
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], '' '', ''-'', '' AMD'', '':'', ''+'', ''/'', ''
-    V'', '' ED''] at line 1 char 7.'
 - id: bsi_pfs.debt.8627152c92a0
   input: PD CISPR TR 16-3:2003
   expect:
@@ -7888,30 +7864,6 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' FRAG''] at line 1 char 16.'
-- id: bsi_pfs.debt.8c36d2bbf222
-  input: BS HD 629.1 S3:2019
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], '' '', ''-'', '' AMD'', '':'', ''+'', ''/'', ''
-    V'', '' ED''] at line 1 char 7.'
-- id: bsi_pfs.debt.1f3db48ef42f
-  input: BS HD 629.2 S3:2024
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], '' '', ''-'', '' AMD'', '':'', ''+'', ''/'', ''
-    V'', '' ED''] at line 1 char 7.'
-- id: bsi_pfs.debt.006441a747bc
-  input: BS HD 629.3 S1:2024
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], '' '', ''-'', '' AMD'', '':'', ''+'', ''/'', ''
-    V'', '' ED''] at line 1 char 7.'
 - id: bsi_pfs.debt.0a86ebca92b4
   input: BS EN 13445-3 AMD5
   expect:
@@ -8271,8 +8223,8 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], ''-'', '' AMD'', '':'', ''+'', ''/'', '' V'', ''
-    ED''] at line 1 char 14.'
+    expected one of [[\x30-\x39], ''-'', ''.'', '' AMD'', '':'', ''+'', ''/'', ''
+    S'', '' V'', '' ED''] at line 1 char 14.'
 - id: bsi_pfs.debt.79da7aa14537
   input: BS 2A 241:2005+A2:2011
   expect:
