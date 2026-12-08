@@ -73,9 +73,13 @@ oracle:
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 30df28c52933e2cb4de851781019a99da599ab48
-  clean: true
-  dirty_paths: []
+  commit: e7f2b872230264bcec569df54da120a43ac6524b
+  clean: false
+  dirty_paths:
+  - tests/etsi/amendment.yaml
+  - tests/etsi/corrigendum.yaml
+  - tests/etsi/etsi_standard.yaml
+  - tests/provenance.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
@@ -582,14 +586,14 @@ payloads:
   sha256: 23952bcbe3b972f70ac2a11fd04881388ad75d5f6ac606477e12226535f02827
   bytes: 14224
 - path: etsi/amendment.yaml
-  sha256: f6345d930f69f46e79c884e2e4db5a2ac82d4727192e7e398f089bb62d4b3c3c
-  bytes: 44783
+  sha256: 0c63f2f2163cfeced4502e2efe9af78990b820ba22618a19ae649953f6f389e8
+  bytes: 45256
 - path: etsi/corrigendum.yaml
-  sha256: e4cb1d205183237c23e1dd557ed2429cbbb5d6071304dc9b49065d4e82f2c486
-  bytes: 18998
+  sha256: bc891e0fa97dfce4d70dbdeff7392d9ab9425034379c4f09f90d8ade24ebaf4a
+  bytes: 19264
 - path: etsi/etsi_standard.yaml
-  sha256: 9a9a738934a96b66bdc699a659b20a09585ba246abc7d70127da3296225213f9
-  bytes: 7029227
+  sha256: d36e47a4c7c478d60e1427d43414972c0d7f2e023ed787d75ab76833e7e49fcd
+  bytes: 7175902
 - path: etsi_pfs/amendment.yaml
   sha256: de60359f0a42c19209cfb21493caa4b5c3844f801c1c34162a4e8fe4462ba5c3
   bytes: 45732
