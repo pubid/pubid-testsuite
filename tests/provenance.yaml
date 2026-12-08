@@ -73,18 +73,10 @@ oracle:
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: e3dffccfe7f5ec694f84da14aa9147b0a84fb8ec
+  commit: 0c615c4a03da8709c265f6528ab8f489825486ba
   clean: false
   dirty_paths:
-  - README.md
-  - tests/bsi_pfs/_debt.yaml
-  - tests/bsi_pfs/adopted_european_norm.yaml
-  - tests/bsi_pfs/adopted_international_standard.yaml
-  - tests/bsi_pfs/consolidated_identifier.yaml
-  - tests/bsi_pfs/draft_document.yaml
-  - tests/bsi_pfs/publicly_available_specification.yaml
-  - tests/bsi_pfs/published_document.yaml
-  - tests/bsi_pfs/technical_specification.yaml
+  - tests/ieee/_normalization.yaml
   - tests/provenance.yaml
 ruby:
   version: 4.0.7
@@ -781,7 +773,7 @@ payloads:
   sha256: fafff0df03c9bc6ebf66ec624d5cc8356282f37840bf8b85ba252e1a5ac6ad6b
   bytes: 7363
 - path: ieee/_normalization.yaml
-  sha256: 5bcb2e5ee1f3c4d5fee901c1e1f48cc15d3f1de71d4b78e851959c15484f3cea
+  sha256: 7c8bb2647c2a977e186aac2c86b75c1856d4d7330c37b4323f47cf0d5e9d035c
   bytes: 778339
 - path: ieee/adopted_standard.yaml
   sha256: 61713109e68478bef14d78afd274c30d55d088b060f2d76c0e79ec3c5272d69d
