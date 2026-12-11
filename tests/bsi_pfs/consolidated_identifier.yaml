@@ -974,6 +974,7 @@
           adopted:
             _type: pubid:iec:international-standard
             number: '60065'
+            year: '2014'
     identifiers:
     - _type: pubid:bsi:adopted-european-norm
       base:
@@ -981,6 +982,7 @@
         adopted:
           _type: pubid:iec:international-standard
           number: '60065'
+          year: '2014'
     - _type: pubid:bsi:amendment
       number: '11'
       base:
@@ -990,10 +992,11 @@
           adopted:
             _type: pubid:iec:international-standard
             number: '60065'
+            year: '2014'
       year: '2017'
   representations:
-    human: BS EN IEC 60065+A11:2017
-    urn: urn:bsi:bs:60065:amd:11:2017
+    human: BS EN IEC 60065:2014+A11:2017
+    urn: urn:bsi:bs:60065:2014:amd:11:2017
   style: v3
   non_normalized_aliases:
   - spelling: BS EN 60065:2014+A11:2017
