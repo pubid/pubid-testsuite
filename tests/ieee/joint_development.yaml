@@ -53,9 +53,10 @@
     - IEEE
     lead_party: ISO
     iso_stage: CDV
+    ieee_draft: D1
     stage: CDV
   representations:
-    human: IEC/IEEE CDV P60980.344, June 2019
+    human: IEC/IEEE CDV P60980.344/D1, June 2019
     urn: urn:ieee:iec-ieee:P60980.344:2019:June
   style: v3
   non_normalized_aliases:
@@ -76,9 +77,10 @@
     - IEEE
     lead_party: ISO
     iso_stage: CDV
+    ieee_draft: D4
     stage: CDV
   representations:
-    human: IEC/IEEE CDV P62704.2, July 2016
+    human: IEC/IEEE CDV P62704.2/D4, July 2016
     urn: urn:ieee:iec-ieee:P62704.2:2016:July
   style: v3
   non_normalized_aliases:
@@ -1592,9 +1594,10 @@
     - IEC
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D1
     stage: DIS
   representations:
-    human: ISO/IEC DIS P24748.1, August 2017
+    human: ISO/IEC DIS P24748.1/D1, August 2017
     urn: urn:ieee:iso-iec:P24748.1:2017:August
   style: v3
   non_normalized_aliases:
@@ -3371,36 +3374,13 @@
     - IEEE
     lead_party: ISO
     iso_stage: CD
+    ieee_draft: D1
     stage: CD
   representations:
-    human: ISO/IEC/IEEE CD P26515, March 2017
+    human: ISO/IEC/IEEE CD P26515/D1, March 2017
     urn: urn:ieee:iso-iec-ieee:P26515:2017:March
   style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEC/IEEE CD P26515/D1, March 2017
-    style: v3
 - id: ieee.joint_development.9203
-  identifier:
-    _type: pubid:ieee:joint-development
-    number: '26531'
-    year: '2013'
-    month: December
-    prefix: P
-    publishers:
-    - ISO
-    - IEC
-    - IEEE
-    lead_party: ISO
-    iso_stage: CD
-    stage: CD
-  representations:
-    human: ISO/IEC/IEEE CD P26531, December 2013
-    urn: urn:ieee:iso-iec-ieee:P26531:2013:December
-  style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEC/IEEE CD P26531/D2.1, December 2013
-    style: v3
-- id: ieee.joint_development.9204
   identifier:
     _type: pubid:ieee:joint-development
     number: '26531'
@@ -3417,6 +3397,25 @@
   representations:
     human: ISO/IEC/IEEE CD P26531, June 2013
     urn: urn:ieee:iso-iec-ieee:P26531:2013:June
+  style: v3
+- id: ieee.joint_development.9204
+  identifier:
+    _type: pubid:ieee:joint-development
+    number: '26531'
+    year: '2013'
+    month: December
+    prefix: P
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+    iso_stage: CD
+    ieee_draft: D2.1
+    stage: CD
+  representations:
+    human: ISO/IEC/IEEE CD P26531/D2.1, December 2013
+    urn: urn:ieee:iso-iec-ieee:P26531:2013:December
   style: v3
 - id: ieee.joint_development.9205
   identifier:
@@ -3682,9 +3681,10 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D1
     stage: DIS
   representations:
-    human: ISO/IEC/IEEE DIS P24748.2, August 2017
+    human: ISO/IEC/IEEE DIS P24748.2/D1, August 2017
     urn: urn:ieee:iso-iec-ieee:P24748.2:2017:August
   style: v3
   non_normalized_aliases:
@@ -3742,14 +3742,12 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D2.2
     stage: DIS
   representations:
-    human: ISO/IEC/IEEE DIS P26531, March 2014
+    human: ISO/IEC/IEEE DIS P26531/D2.2, March 2014
     urn: urn:ieee:iso-iec-ieee:P26531:2014:March
   style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEC/IEEE DIS P26531/D2.2, March 2014
-    style: v3
 - id: ieee.joint_development.9221
   identifier:
     _type: pubid:ieee:joint-development
@@ -3826,14 +3824,12 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D1
     stage: DIS
   representations:
-    human: ISO/IEC/IEEE DIS P42030, December 2017
+    human: ISO/IEC/IEEE DIS P42030/D1, December 2017
     urn: urn:ieee:iso-iec-ieee:P42030:2017:December
   style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEC/IEEE DIS P42030/D1, December 2017
-    style: v3
 - id: ieee.joint_development.9236
   identifier:
     _type: pubid:ieee:joint-development
@@ -3889,9 +3885,10 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D3
     stage: FDIS
   representations:
-    human: ISO/IEC/IEEE FDIS P15288:2007
+    human: ISO/IEC/IEEE FDIS P15288/D3, 2007
     urn: urn:ieee:iso-iec-ieee:P15288:2007
   style: v3
   non_normalized_aliases:
@@ -3944,17 +3941,31 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D3
     stage: FDIS
   representations:
-    human: ISO/IEC/IEEE FDIS P15289:2017
+    human: ISO/IEC/IEEE FDIS P15289/D3, 2017
     urn: urn:ieee:iso-iec-ieee:P15289:2017
   style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEC/IEEE FDIS P15289/D3, 2017
-    style: v3
-  - spelling: ISO/IEC/IEEE FDIS P15289/D4, 2017
-    style: v3
 - id: ieee.joint_development.9242
+  identifier:
+    _type: pubid:ieee:joint-development
+    number: '15289'
+    year: '2017'
+    prefix: P
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+    iso_stage: FDIS
+    ieee_draft: D4
+    stage: FDIS
+  representations:
+    human: ISO/IEC/IEEE FDIS P15289/D4, 2017
+    urn: urn:ieee:iso-iec-ieee:P15289:2017
+  style: v3
+- id: ieee.joint_development.9243
   identifier:
     _type: pubid:ieee:joint-development
     number: '16085'
@@ -3975,7 +3986,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P16085/ FDIS, August 2020
     style: v3
-- id: ieee.joint_development.9243
+- id: ieee.joint_development.9244
   identifier:
     _type: pubid:ieee:joint-development
     number: '21841'
@@ -3993,7 +4004,7 @@
     human: ISO/IEC/IEEE FDIS P21841, April 2019
     urn: urn:ieee:iso-iec-ieee:P21841:2019:April
   style: v3
-- id: ieee.joint_development.9244
+- id: ieee.joint_development.9245
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4009,15 +4020,16 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D3
     stage: FDIS
   representations:
-    human: ISO/IEC/IEEE FDIS P24748.2, June 2018
+    human: ISO/IEC/IEEE FDIS P24748.2/D3, June 2018
     urn: urn:ieee:iso-iec-ieee:P24748.2:2018:June
   style: v3
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE/FDIS P24748-2/D3, June 2018
     style: v3
-- id: ieee.joint_development.9245
+- id: ieee.joint_development.9246
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4042,7 +4054,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24748-3/D3_FDIS, April 2020 (E)
     style: v3
-- id: ieee.joint_development.9246
+- id: ieee.joint_development.9247
   identifier:
     _type: pubid:ieee:joint-development
     number: '24765'
@@ -4063,7 +4075,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE FDIS P24765 FDIS, October 2016
     style: v3
-- id: ieee.joint_development.9247
+- id: ieee.joint_development.9248
   identifier:
     _type: pubid:ieee:joint-development
     number: '26511'
@@ -4083,27 +4095,6 @@
     human: ISO/IEC/IEEE FDIS P26511.2:2018
     urn: urn:ieee:iso-iec-ieee:P26511.2:2018
   style: v3
-- id: ieee.joint_development.9248
-  identifier:
-    _type: pubid:ieee:joint-development
-    number: '26512'
-    year: '2017'
-    month: January
-    prefix: P
-    publishers:
-    - ISO
-    - IEC
-    - IEEE
-    lead_party: ISO
-    iso_stage: FDIS
-    stage: FDIS
-  representations:
-    human: ISO/IEC/IEEE FDIS P26512, January 2017
-    urn: urn:ieee:iso-iec-ieee:P26512:2017:January
-  style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEC/IEEE FDIS P26512/D3, January 2017
-    style: v3
 - id: ieee.joint_development.9249
   identifier:
     _type: pubid:ieee:joint-development
@@ -4117,15 +4108,32 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D1
     stage: FDIS
   representations:
-    human: ISO/IEC/IEEE FDIS P26512, October 2016
+    human: ISO/IEC/IEEE FDIS P26512/D1, October 2016
     urn: urn:ieee:iso-iec-ieee:P26512:2016:October
   style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEC/IEEE FDIS P26512/D1, October 2016
-    style: v3
 - id: ieee.joint_development.9250
+  identifier:
+    _type: pubid:ieee:joint-development
+    number: '26512'
+    year: '2017'
+    month: January
+    prefix: P
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+    iso_stage: FDIS
+    ieee_draft: D3
+    stage: FDIS
+  representations:
+    human: ISO/IEC/IEEE FDIS P26512/D3, January 2017
+    urn: urn:ieee:iso-iec-ieee:P26512:2017:January
+  style: v3
+- id: ieee.joint_development.9251
   identifier:
     _type: pubid:ieee:joint-development
     number: '26515'
@@ -4146,7 +4154,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P26515 FDIS, May 2018
     style: v3
-- id: ieee.joint_development.9251
+- id: ieee.joint_development.9252
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -4167,7 +4175,7 @@
     human: ISO/IEC/IEEE FDIS P29119.1, September 2021
     urn: urn:ieee:iso-iec-ieee:P29119.1:2021:September
   style: v3
-- id: ieee.joint_development.9252
+- id: ieee.joint_development.9253
   identifier:
     _type: pubid:ieee:joint-development
     number: '42020'
@@ -4187,27 +4195,6 @@
   style: v3
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P42020 FDIS March 2019
-    style: v3
-- id: ieee.joint_development.9253
-  identifier:
-    _type: pubid:ieee:joint-development
-    number: '42030'
-    year: '2018'
-    month: August
-    prefix: P
-    publishers:
-    - ISO
-    - IEC
-    - IEEE
-    lead_party: ISO
-    iso_stage: FDIS
-    stage: FDIS
-  representations:
-    human: ISO/IEC/IEEE FDIS P42030, August 2018
-    urn: urn:ieee:iso-iec-ieee:P42030:2018:August
-  style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEC/IEEE FDIS P42030/D2, August 2018
     style: v3
 - id: ieee.joint_development.9254
   identifier:
@@ -4230,7 +4217,26 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE/FDIS P42030, March 2019
     style: v3
-- id: ieee.joint_development.9258
+- id: ieee.joint_development.9255
+  identifier:
+    _type: pubid:ieee:joint-development
+    number: '42030'
+    year: '2018'
+    month: August
+    prefix: P
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+    iso_stage: FDIS
+    ieee_draft: D2
+    stage: FDIS
+  representations:
+    human: ISO/IEC/IEEE FDIS P42030/D2, August 2018
+    urn: urn:ieee:iso-iec-ieee:P42030:2018:August
+  style: v3
+- id: ieee.joint_development.9259
   identifier:
     _type: pubid:ieee:joint-development
     number: '14764'
@@ -4250,7 +4256,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P14764/CD2, June 2020
     style: v3
-- id: ieee.joint_development.9259
+- id: ieee.joint_development.9260
   identifier:
     _type: pubid:ieee:joint-development
     number: '14764'
@@ -4270,7 +4276,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P14764/DIS, January 2021
     style: v3
-- id: ieee.joint_development.9260
+- id: ieee.joint_development.9261
   identifier:
     _type: pubid:ieee:joint-development
     number: '14764'
@@ -4290,7 +4296,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P14764/FDIS, July 2021
     style: v3
-- id: ieee.joint_development.9261
+- id: ieee.joint_development.9262
   identifier:
     _type: pubid:ieee:joint-development
     number: '15026'
@@ -4313,7 +4319,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P15026-1/DIS
     style: v3
-- id: ieee.joint_development.9263
+- id: ieee.joint_development.9264
   identifier:
     _type: pubid:ieee:joint-development
     number: '15026'
@@ -4336,7 +4342,7 @@
   non_normalized_aliases:
   - spelling: IEEE-P15026-3-DIS-January 2015
     style: v3
-- id: ieee.joint_development.9264
+- id: ieee.joint_development.9265
   identifier:
     _type: pubid:ieee:joint-development
     number: '15026'
@@ -4359,7 +4365,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P15026-4/DIS, February 2020
     style: v3
-- id: ieee.joint_development.9265
+- id: ieee.joint_development.9266
   identifier:
     _type: pubid:ieee:joint-development
     number: '15026'
@@ -4382,7 +4388,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P15026-4/DIS2, September 2020
     style: v3
-- id: ieee.joint_development.9266
+- id: ieee.joint_development.9267
   identifier:
     _type: pubid:ieee:joint-development
     number: '15026'
@@ -4405,7 +4411,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P15026-4/DIS2, February 2021
     style: v3
-- id: ieee.joint_development.9269
+- id: ieee.joint_development.9270
   identifier:
     _type: pubid:ieee:joint-development
     number: '15289'
@@ -4423,7 +4429,7 @@
     human: ISO/IEC/IEEE P15289, Jun 2018
     urn: urn:ieee:iso-iec-ieee:p:P15289:2018:Jun
   style: v3
-- id: ieee.joint_development.9270
+- id: ieee.joint_development.9271
   identifier:
     _type: pubid:ieee:joint-development
     number: '15289'
@@ -4443,7 +4449,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P15289/FDIS, February 2019
     style: v3
-- id: ieee.joint_development.9271
+- id: ieee.joint_development.9272
   identifier:
     _type: pubid:ieee:joint-development
     number: '16085'
@@ -4463,7 +4469,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P16085/CD2, February 2019
     style: v3
-- id: ieee.joint_development.9272
+- id: ieee.joint_development.9273
   identifier:
     _type: pubid:ieee:joint-development
     number: '16085'
@@ -4483,7 +4489,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P16085/CD3, August 2019
     style: v3
-- id: ieee.joint_development.9273
+- id: ieee.joint_development.9274
   identifier:
     _type: pubid:ieee:joint-development
     number: '16326'
@@ -4503,7 +4509,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P16326_FDIS, April 2019
     style: v3
-- id: ieee.joint_development.9274
+- id: ieee.joint_development.9275
   identifier:
     _type: pubid:ieee:joint-development
     number: '16326'
@@ -4522,7 +4528,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P16326:201x WD.4a, July 2017
     style: v3
-- id: ieee.joint_development.9275
+- id: ieee.joint_development.9276
   identifier:
     _type: pubid:ieee:joint-development
     number: '16326'
@@ -4541,7 +4547,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P16326:201x WD5, December 2017
     style: v3
-- id: ieee.joint_development.9276
+- id: ieee.joint_development.9277
   identifier:
     _type: pubid:ieee:joint-development
     number: '21451'
@@ -4562,7 +4568,7 @@
     human: ISO/IEC/IEEE P21451-7, April 2011
     urn: urn:ieee:iso-iec-ieee:p:P21451-7:2011:April
   style: v3
-- id: ieee.joint_development.9277
+- id: ieee.joint_development.9278
   identifier:
     _type: pubid:ieee:joint-development
     number: '21839'
@@ -4580,7 +4586,7 @@
     human: ISO/IEC/IEEE P21839, April 2017
     urn: urn:ieee:iso-iec-ieee:p:P21839:2017:April
   style: v3
-- id: ieee.joint_development.9278
+- id: ieee.joint_development.9279
   identifier:
     _type: pubid:ieee:joint-development
     number: '21839'
@@ -4600,7 +4606,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE/P21839, 2019(E)
     style: v3
-- id: ieee.joint_development.9279
+- id: ieee.joint_development.9280
   identifier:
     _type: pubid:ieee:joint-development
     number: '21839'
@@ -4620,7 +4626,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P21839/DIS, July 2018
     style: v3
-- id: ieee.joint_development.9280
+- id: ieee.joint_development.9281
   identifier:
     _type: pubid:ieee:joint-development
     number: '21840'
@@ -4640,7 +4646,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P21840, DIS-2019
     style: v3
-- id: ieee.joint_development.9281
+- id: ieee.joint_development.9282
   identifier:
     _type: pubid:ieee:joint-development
     number: '21841'
@@ -4660,7 +4666,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P21841/FDIS, April 2019
     style: v3
-- id: ieee.joint_development.9282
+- id: ieee.joint_development.9283
   identifier:
     _type: pubid:ieee:joint-development
     number: '23026'
@@ -4680,7 +4686,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P23026/CD, January 2022
     style: v3
-- id: ieee.joint_development.9283
+- id: ieee.joint_development.9284
   identifier:
     _type: pubid:ieee:joint-development
     number: '24641'
@@ -4700,7 +4706,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24641/DIS, September 2021
     style: v3
-- id: ieee.joint_development.9284
+- id: ieee.joint_development.9285
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4721,7 +4727,7 @@
     human: ISO/IEC/IEEE P24748-3, January 2019
     urn: urn:ieee:iso-iec-ieee:p:P24748-3:2019:January
   style: v3
-- id: ieee.joint_development.9285
+- id: ieee.joint_development.9286
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4744,7 +4750,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24748-3/DIS, August 2019
     style: v3
-- id: ieee.joint_development.9288
+- id: ieee.joint_development.9289
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4767,7 +4773,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24748-5/CD3, February 2015
     style: v3
-- id: ieee.joint_development.9289
+- id: ieee.joint_development.9290
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4790,7 +4796,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24748-5/FDIS, December 2016
     style: v3
-- id: ieee.joint_development.9290
+- id: ieee.joint_development.9291
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4811,7 +4817,7 @@
     human: ISO/IEC/IEEE P24748-6, March 2021
     urn: urn:ieee:iso-iec-ieee:p:P24748-6:2021:March
   style: v3
-- id: ieee.joint_development.9291
+- id: ieee.joint_development.9292
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4834,7 +4840,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24748-6/CD2, September 2021
     style: v3
-- id: ieee.joint_development.9292
+- id: ieee.joint_development.9293
   identifier:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -4857,7 +4863,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24748-9/CD, August 2021
     style: v3
-- id: ieee.joint_development.9294
+- id: ieee.joint_development.9295
   identifier:
     _type: pubid:ieee:joint-development
     number: '24765'
@@ -4875,7 +4881,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24765/D3:2017
     style: v3
-- id: ieee.joint_development.9295
+- id: ieee.joint_development.9296
   identifier:
     _type: pubid:ieee:joint-development
     number: '24774'
@@ -4895,7 +4901,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P24774/DIS, July 2020
     style: v3
-- id: ieee.joint_development.9296
+- id: ieee.joint_development.9297
   identifier:
     _type: pubid:ieee:joint-development
     number: '26511'
@@ -4918,7 +4924,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P26511.2/FDIS, 2018
     style: v3
-- id: ieee.joint_development.9297
+- id: ieee.joint_development.9298
   identifier:
     _type: pubid:ieee:joint-development
     number: '26514'
@@ -4938,7 +4944,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P26514/CD2, August 2020
     style: v3
-- id: ieee.joint_development.9298
+- id: ieee.joint_development.9299
   identifier:
     _type: pubid:ieee:joint-development
     number: '26514'
@@ -4958,7 +4964,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P26514/FDIS, August 2021
     style: v3
-- id: ieee.joint_development.9299
+- id: ieee.joint_development.9300
   identifier:
     _type: pubid:ieee:joint-development
     number: '26531'
@@ -4978,7 +4984,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P26531/DIS, January 2022
     style: v3
-- id: ieee.joint_development.9300
+- id: ieee.joint_development.9301
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5001,7 +5007,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-1/CD, June 2020
     style: v3
-- id: ieee.joint_development.9301
+- id: ieee.joint_development.9302
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5024,7 +5030,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-1/DIS, September 2012
     style: v3
-- id: ieee.joint_development.9302
+- id: ieee.joint_development.9303
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5047,7 +5053,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-1/DIS, December 2020
     style: v3
-- id: ieee.joint_development.9303
+- id: ieee.joint_development.9304
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5070,7 +5076,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-1/FDIS, March 2013
     style: v3
-- id: ieee.joint_development.9304
+- id: ieee.joint_development.9305
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5093,7 +5099,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-1/FDIS, April 2013
     style: v3
-- id: ieee.joint_development.9305
+- id: ieee.joint_development.9306
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5116,7 +5122,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-1/FDIS, September 2021
     style: v3
-- id: ieee.joint_development.9306
+- id: ieee.joint_development.9307
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5139,7 +5145,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-2/FDIS, April 2013
     style: v3
-- id: ieee.joint_development.9307
+- id: ieee.joint_development.9308
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5162,7 +5168,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-2_FDIS, December 2020
     style: v3
-- id: ieee.joint_development.9308
+- id: ieee.joint_development.9309
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5185,7 +5191,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-2/FDIS, June 2021
     style: v3
-- id: ieee.joint_development.9310
+- id: ieee.joint_development.9311
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5208,7 +5214,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-3/FDIS, April 2013
     style: v3
-- id: ieee.joint_development.9311
+- id: ieee.joint_development.9312
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5231,7 +5237,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-3/FDIS, June 2021
     style: v3
-- id: ieee.joint_development.9312
+- id: ieee.joint_development.9313
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5254,7 +5260,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-4_CD2, February 2012
     style: v3
-- id: ieee.joint_development.9313
+- id: ieee.joint_development.9314
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5277,7 +5283,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-4/CD3, September 2012
     style: v3
-- id: ieee.joint_development.9314
+- id: ieee.joint_development.9315
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5300,7 +5306,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-4-FDIS April 2015
     style: v3
-- id: ieee.joint_development.9315
+- id: ieee.joint_development.9316
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5323,7 +5329,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-4/FDIS, August 2019
     style: v3
-- id: ieee.joint_development.9317
+- id: ieee.joint_development.9318
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5346,7 +5352,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-5-CD1 April 2014
     style: v3
-- id: ieee.joint_development.9318
+- id: ieee.joint_development.9319
   identifier:
     _type: pubid:ieee:joint-development
     number: '29119'
@@ -5369,7 +5375,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29119-5/FDIS1, July 2016
     style: v3
-- id: ieee.joint_development.9321
+- id: ieee.joint_development.9322
   identifier:
     _type: pubid:ieee:joint-development
     number: '29148'
@@ -5389,7 +5395,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29148/FCD-June2010
     style: v3
-- id: ieee.joint_development.9322
+- id: ieee.joint_development.9323
   identifier:
     _type: pubid:ieee:joint-development
     number: '29148'
@@ -5409,7 +5415,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P29148_FDIS, September 2018
     style: v3
-- id: ieee.joint_development.9324
+- id: ieee.joint_development.9325
   identifier:
     _type: pubid:ieee:joint-development
     number: '80005'
@@ -5430,7 +5436,7 @@
     human: ISO/IEC/IEEE P80005-1, June 2016
     urn: urn:ieee:iso-iec-ieee:p:P80005-1:2016:June
   style: v3
-- id: ieee.joint_development.9325
+- id: ieee.joint_development.9326
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5450,7 +5456,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10101:2004(E)
     style: v3
-- id: ieee.joint_development.9327
+- id: ieee.joint_development.9328
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5470,7 +5476,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10101:2020(E)
     style: v3
-- id: ieee.joint_development.9328
+- id: ieee.joint_development.9329
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5490,7 +5496,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10201:2004(E)
     style: v3
-- id: ieee.joint_development.9329
+- id: ieee.joint_development.9330
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5510,7 +5516,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10201:2020(E)
     style: v3
-- id: ieee.joint_development.9330
+- id: ieee.joint_development.9331
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5530,7 +5536,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10207:2019(E)
     style: v3
-- id: ieee.joint_development.9331
+- id: ieee.joint_development.9332
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5550,7 +5556,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10407:2010(E)
     style: v3
-- id: ieee.joint_development.9332
+- id: ieee.joint_development.9333
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5570,7 +5576,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10408:2010(E)
     style: v3
-- id: ieee.joint_development.9333
+- id: ieee.joint_development.9334
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5590,7 +5596,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10415:2010(E)
     style: v3
-- id: ieee.joint_development.9334
+- id: ieee.joint_development.9335
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5610,7 +5616,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10417:2010(E)
     style: v3
-- id: ieee.joint_development.9335
+- id: ieee.joint_development.9336
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5630,7 +5636,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10419:2019(E)
     style: v3
-- id: ieee.joint_development.9336
+- id: ieee.joint_development.9337
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5650,7 +5656,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10424:2016(E)
     style: v3
-- id: ieee.joint_development.9337
+- id: ieee.joint_development.9338
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5670,7 +5676,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10425:2019(E)
     style: v3
-- id: ieee.joint_development.9338
+- id: ieee.joint_development.9339
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5690,7 +5696,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10427:2018(E)
     style: v3
-- id: ieee.joint_development.9339
+- id: ieee.joint_development.9340
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5710,7 +5716,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-20101:2004(E)
     style: v3
-- id: ieee.joint_development.9340
+- id: ieee.joint_development.9341
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5730,7 +5736,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-20601:2010(E)
     style: v3
-- id: ieee.joint_development.9341
+- id: ieee.joint_development.9342
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5750,7 +5756,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-20601:2016(E)
     style: v3
-- id: ieee.joint_development.9342
+- id: ieee.joint_development.9343
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5770,7 +5776,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-20701:2020(E)
     style: v3
-- id: ieee.joint_development.9343
+- id: ieee.joint_development.9344
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5790,7 +5796,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-20702:2018(E)
     style: v3
-- id: ieee.joint_development.9344
+- id: ieee.joint_development.9345
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5810,7 +5816,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-30200:2004(E)
     style: v3
-- id: ieee.joint_development.9345
+- id: ieee.joint_development.9346
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5830,7 +5836,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-30300:2004(E)
     style: v3
-- id: ieee.joint_development.9346
+- id: ieee.joint_development.9347
   identifier:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -5845,36 +5851,14 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D13
     stage: DIS
   representations:
-    human: ISO/IEEE DIS P11073.10418, January 2011
+    human: ISO/IEEE DIS P11073.10418/D13, January 2011
     urn: urn:ieee:iso-ieee:P11073.10418:2011:January
   style: v3
   non_normalized_aliases:
   - spelling: ISO/IEEE DIS P11073-10418 D13, January 2011
-    style: v3
-- id: ieee.joint_development.9347
-  identifier:
-    _type: pubid:ieee:joint-development
-    number: '11073'
-    year: '2010'
-    month: July
-    prefix: P
-    parts:
-    - '10418'
-    separator: "."
-    publishers:
-    - ISO
-    - IEEE
-    lead_party: ISO
-    iso_stage: DIS
-    stage: DIS
-  representations:
-    human: ISO/IEEE DIS P11073.10418, July 2010
-    urn: urn:ieee:iso-ieee:P11073.10418:2010:July
-  style: v3
-  non_normalized_aliases:
-  - spelling: ISO/IEEE DIS P11073-10418/D8, July 2010
     style: v3
 - id: ieee.joint_development.9348
   identifier:
@@ -5891,11 +5875,36 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D15
     stage: DIS
   representations:
-    human: ISO/IEEE DIS P11073.10418, June 2011
+    human: ISO/IEEE DIS P11073.10418/D15, June 2011
     urn: urn:ieee:iso-ieee:P11073.10418:2011:June
   style: v3
   non_normalized_aliases:
   - spelling: ISO/IEEE DIS P11073-10418/D15, June 2011
+    style: v3
+- id: ieee.joint_development.9349
+  identifier:
+    _type: pubid:ieee:joint-development
+    number: '11073'
+    year: '2010'
+    month: July
+    prefix: P
+    parts:
+    - '10418'
+    separator: "."
+    publishers:
+    - ISO
+    - IEEE
+    lead_party: ISO
+    iso_stage: DIS
+    ieee_draft: D8
+    stage: DIS
+  representations:
+    human: ISO/IEEE DIS P11073.10418/D8, July 2010
+    urn: urn:ieee:iso-ieee:P11073.10418:2010:July
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEEE DIS P11073-10418/D8, July 2010
     style: v3
