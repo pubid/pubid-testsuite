@@ -1,5 +1,37 @@
 ---
-- id: idf.reviewed_method.0022
+- id: idf.reviewed_method.0030
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '123'
+    year: '2020'
+    publisher:
+      body: IDF
+    type:
+      name: Approved Work Item for Reviewed Method
+      abbr: AWI RM
+      type_code: rm
+    stage:
+      name: Approved Work Item for Reviewed Method
+      stage_code: awi
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+      abbr: AWI RM
+    typed_stage:
+      name: Approved Work Item for Reviewed Method
+      code: awirm
+      type_code: rm
+      stage_code: awi
+      abbr:
+      - AWI RM
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+  representations:
+    human: IDF/AWI RM 123:2020
+    urn: urn:idf:123:2020:awirm
+  style: v3
+- id: idf.reviewed_method.0031
   identifier:
     _type: pubid:idf:reviewed-method
     number: '210'
@@ -29,12 +61,12 @@
       - '20.00'
   representations:
     human: IDF/AWI RM 210:2024
-    urn: urn:idf:210:2024:awi rm
+    urn: urn:idf:210:2024:awirm
   style: v3
   non_normalized_aliases:
   - spelling: IDF AWI RM 210:2024
     style: v3
-- id: idf.reviewed_method.0023
+- id: idf.reviewed_method.0032
   identifier:
     _type: pubid:idf:reviewed-method
     number: '270'
@@ -64,12 +96,12 @@
       - '20.00'
   representations:
     human: IDF/AWI RM 270:2023
-    urn: urn:idf:270:2023:awi rm
+    urn: urn:idf:270:2023:awirm
   style: v3
   non_normalized_aliases:
   - spelling: IDF AWI RM 270:2023
     style: v3
-- id: idf.reviewed_method.0026
+- id: idf.reviewed_method.0037
   identifier:
     _type: pubid:idf:reviewed-method
     number: '185'
@@ -109,12 +141,12 @@
       - '30.99'
   representations:
     human: IDF/CD RM 185:2022
-    urn: urn:idf:185:2022:cd rm
+    urn: urn:idf:185:2022:cdrm
   style: v3
   non_normalized_aliases:
   - spelling: IDF CD RM 185:2022
     style: v3
-- id: idf.reviewed_method.0027
+- id: idf.reviewed_method.0038
   identifier:
     _type: pubid:idf:reviewed-method
     number: '215'
@@ -154,12 +186,12 @@
       - '30.99'
   representations:
     human: IDF/CD RM 215:2023
-    urn: urn:idf:215:2023:cd rm
+    urn: urn:idf:215:2023:cdrm
   style: v3
   non_normalized_aliases:
   - spelling: IDF CD RM 215:2023
     style: v3
-- id: idf.reviewed_method.0030
+- id: idf.reviewed_method.0041
   identifier:
     _type: pubid:idf:reviewed-method
     number: '155'
@@ -202,7 +234,7 @@
   non_normalized_aliases:
   - spelling: IDF DRM 155:2023
     style: v3
-- id: idf.reviewed_method.0031
+- id: idf.reviewed_method.0042
   identifier:
     _type: pubid:idf:reviewed-method
     number: '165'
@@ -245,7 +277,7 @@
   non_normalized_aliases:
   - spelling: IDF DRM 165:2022
     style: v3
-- id: idf.reviewed_method.0036
+- id: idf.reviewed_method.0047
   identifier:
     _type: pubid:idf:reviewed-method
     number: '135'
@@ -286,7 +318,7 @@
   non_normalized_aliases:
   - spelling: IDF FDRM 135:2023
     style: v3
-- id: idf.reviewed_method.0037
+- id: idf.reviewed_method.0048
   identifier:
     _type: pubid:idf:reviewed-method
     number: '145'
@@ -327,7 +359,7 @@
   non_normalized_aliases:
   - spelling: IDF FDRM 145:2022
     style: v3
-- id: idf.reviewed_method.0040
+- id: idf.reviewed_method.0051
   identifier:
     _type: pubid:idf:reviewed-method
     number: '190'
@@ -365,12 +397,12 @@
       - '10.98'
   representations:
     human: IDF/NP RM 190:2023
-    urn: urn:idf:190:2023:np rm
+    urn: urn:idf:190:2023:nprm
   style: v3
   non_normalized_aliases:
   - spelling: IDF NP RM 190:2023
     style: v3
-- id: idf.reviewed_method.0041
+- id: idf.reviewed_method.0052
   identifier:
     _type: pubid:idf:reviewed-method
     number: '260'
@@ -408,12 +440,12 @@
       - '10.98'
   representations:
     human: IDF/NP RM 260:2022
-    urn: urn:idf:260:2022:np rm
+    urn: urn:idf:260:2022:nprm
   style: v3
   non_normalized_aliases:
   - spelling: IDF NP RM 260:2022
     style: v3
-- id: idf.reviewed_method.0042
+- id: idf.reviewed_method.0053
   identifier:
     _type: pubid:idf:reviewed-method
     number: '175'
@@ -458,7 +490,7 @@
   non_normalized_aliases:
   - spelling: IDF PDRM 175:2024
     style: v3
-- id: idf.reviewed_method.0043
+- id: idf.reviewed_method.0054
   identifier:
     _type: pubid:idf:reviewed-method
     number: '195'
@@ -503,7 +535,7 @@
   non_normalized_aliases:
   - spelling: IDF PDRM 195:2023
     style: v3
-- id: idf.reviewed_method.0046
+- id: idf.reviewed_method.0057
   identifier:
     _type: pubid:idf:reviewed-method
     number: '115'
@@ -541,12 +573,12 @@
       - '50.99'
   representations:
     human: IDF/PRF RM 115:2024
-    urn: urn:idf:115:2024:prf rm
+    urn: urn:idf:115:2024:prfrm
   style: v3
   non_normalized_aliases:
   - spelling: IDF PRF RM 115:2024
     style: v3
-- id: idf.reviewed_method.0047
+- id: idf.reviewed_method.0058
   identifier:
     _type: pubid:idf:reviewed-method
     number: '125'
@@ -584,12 +616,12 @@
       - '50.99'
   representations:
     human: IDF/PRF RM 125:2023
-    urn: urn:idf:125:2023:prf rm
+    urn: urn:idf:125:2023:prfrm
   style: v3
   non_normalized_aliases:
   - spelling: IDF PRF RM 125:2023
     style: v3
-- id: idf.reviewed_method.0050
+- id: idf.reviewed_method.0061
   identifier:
     _type: pubid:idf:reviewed-method
     number: '220'
@@ -629,12 +661,12 @@
       - '00.99'
   representations:
     human: IDF/PWI RM 220:2023
-    urn: urn:idf:220:2023:pwi rm
+    urn: urn:idf:220:2023:pwirm
   style: v3
   non_normalized_aliases:
   - spelling: IDF PWI RM 220:2023
     style: v3
-- id: idf.reviewed_method.0051
+- id: idf.reviewed_method.0062
   identifier:
     _type: pubid:idf:reviewed-method
     number: '240'
@@ -674,12 +706,12 @@
       - '00.99'
   representations:
     human: IDF/PWI RM 240:2024
-    urn: urn:idf:240:2024:pwi rm
+    urn: urn:idf:240:2024:pwirm
   style: v3
   non_normalized_aliases:
   - spelling: IDF PWI RM 240:2024
     style: v3
-- id: idf.reviewed_method.0052
+- id: idf.reviewed_method.0063
   identifier:
     _type: pubid:idf:reviewed-method
     number: '180'
@@ -714,7 +746,7 @@
   non_normalized_aliases:
   - spelling: IDF RM 180:2018
     style: v3
-- id: idf.reviewed_method.0053
+- id: idf.reviewed_method.0064
   identifier:
     _type: pubid:idf:reviewed-method
     number: '200'
@@ -749,7 +781,7 @@
   non_normalized_aliases:
   - spelling: IDF RM 200:2015
     style: v3
-- id: idf.reviewed_method.0054
+- id: idf.reviewed_method.0065
   identifier:
     _type: pubid:idf:reviewed-method
     number: '208'
@@ -780,7 +812,7 @@
     human: IDF/RM 208
     urn: urn:idf:208:rm
   style: v3
-- id: idf.reviewed_method.0055
+- id: idf.reviewed_method.0066
   identifier:
     _type: pubid:idf:reviewed-method
     number: '233'
@@ -816,7 +848,7 @@
   non_normalized_aliases:
   - spelling: IDF RM 233-1:2017
     style: v3
-- id: idf.reviewed_method.0056
+- id: idf.reviewed_method.0067
   identifier:
     _type: pubid:idf:reviewed-method
     number: '254'
@@ -851,7 +883,7 @@
   non_normalized_aliases:
   - spelling: IDF RM 254:2022
     style: v3
-- id: idf.reviewed_method.0057
+- id: idf.reviewed_method.0069
   identifier:
     _type: pubid:idf:reviewed-method
     number: '82'
@@ -883,7 +915,7 @@
     human: IDF/RM 82:2004
     urn: urn:idf:82:2004:rm
   style: v3
-- id: idf.reviewed_method.0061
+- id: idf.reviewed_method.0073
   identifier:
     _type: pubid:idf:reviewed-method
     number: '205'
@@ -921,12 +953,12 @@
       - '20.99'
   representations:
     human: IDF/WD RM 205:2023
-    urn: urn:idf:205:2023:wd rm
+    urn: urn:idf:205:2023:wdrm
   style: v3
   non_normalized_aliases:
   - spelling: IDF WD RM 205:2023
     style: v3
-- id: idf.reviewed_method.0062
+- id: idf.reviewed_method.0074
   identifier:
     _type: pubid:idf:reviewed-method
     number: '230'
@@ -964,7 +996,7 @@
       - '20.99'
   representations:
     human: IDF/WD RM 230:2022
-    urn: urn:idf:230:2022:wd rm
+    urn: urn:idf:230:2022:wdrm
   style: v3
   non_normalized_aliases:
   - spelling: IDF WD RM 230:2022
