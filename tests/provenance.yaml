@@ -8,113 +8,44 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: b1f203fe19f1aa27bd9d0570ab7d053be7e7f7b3
-  clean: true
-  dirty_paths: []
-  parsanol_version: 1.8.5.0-aarch64-linux
-  grammar:
-    commit: 1b4b7b3349f33c9d20a7774a3c55134cebefe250
-    artifact_sha256:
-      adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
-      aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
-      amca: 51ec2c39eae0e18e03bafbb4e34084053cfb64edab0a48fc959734b3e0200364
-      ansi: e06aae330d683c900072050a398c6b5c777889c009e7f71515f0913d4d4cea30
-      api: 870fb6cfd0d3b567dda4f453864cb57f5fb9ab4a8db85992e80c8ac2720a3acb
-      arxiv: 4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31
-      ashrae: ffda04cd27bba412948c03017335fd88a8484fbce73ab91a051e7756372c2aa8
-      asme: 1e81dea03755c1090093fd4a57a8d965aaacd5c44d0f9615151aa0735ccc3fcd
-      astm: cfd60fea03d606f98df6be40847a09ca4c5f7d193d2421cec27c563442545311
-      bipm: 1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c
-      bipm_units: 6531f13d7746727f97633c35950b89f6bd66b13cc556985be56df81cf2a8b2b9
-      bsi: 6fb241aab56084de832b7ca97a220811dd5359cdedda58fbd0b1f49d7e8b0048
-      bsi_pfs: 7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0
-      bsi_units: a4f939bbe04d517d435b57774f666261eaa1d24c52bfa07f929b8a6550803507
-      calconnect: 39dc5ab533aa941e6dd11885c0f6ad2f8eec71ec8312a99ff62bb8315615992e
-      calconnect_pfs: c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7
-      calconnect_units: c0168f42b635dc193e00e49fe0b0d695ff086fc68dd3e2a1c4fd5e06a59c612a
-      ccsds: b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a
-      cen_cenelec: c5644b49321706e2f89d932a14ecb07d6c6647d7eab4f041a758e6738370b784
-      cen_cenelec_units: 6f2c1582bf098655fbbc2dd200b35728df4fd8e77d528342c2eadf58d289bebf
-      cen_pfs: 4604d76dd2dbc2323f168cff937851563e113898b40047790d3458727976099d
-      cie: 990ca1b83152fb1f55596709339a9c4ab249ba594201e0f072a02170f458b226
-      cie_units: 990b5ceaba9fb4d0685d9236baea92430054bc097df3b1a4276369323670cc21
-      csa: 7d94f42ab91710bdd1e8ad13c801fc978ce22f2c3202ef9abab37f596472d8f6
-      csa_units: 02512ed323baf859d32a260c541af57e7d28fadaa92107d90d06e0bdc1e20026
-      doi: 448dba29b6222e87d41da3a06ae2cc23702822ff25a34dcece2b8215268efd6b
-      doi_pfs: a9131d620659403a4ef7f1ac3c11c5d2b81dcafeac26265d07a350db2b731be9
-      easc: 295b0f476f887df12edbf8b756ddf0f05d060660d5cef7984c02d9e801f1e327
-      ecma: c00b04261a47f398fcd8596a1610587b39d57b00bc06b49e718e8131c75472ad
-      etsi: b0b4d7409cfbfd2112504ddd694272627cb554b32341c5c3bbfa151485e6d8fe
-      etsi_pfs: 6c75bc61d61a3909fcea629a4dee3a65b24d9221cb985d02d34ed9f87e91e47a
-      eu: 451aebe27c5f41859237adc45681cc98ab9e570cb63b989dadfb8053b7ec870d
-      evs: a6107e4a35eccfb2ba321c4ba65073892248e2a77689ba59d473187e093bc514
-      gb: 7724e6e1454eb7a680780e286a085049e85c1ef021ff5a35af16266c613d9b5f
-      gb_units: b33eff00c69c84872ab0cac0d739a95d713fe5b4db773cfdea39ea8391273a98
-      gost: 830f339aa340cb2bf02687bc3d50a07a9f2946012f4f26aa7231080993b4ae50
-      iala: 6631e5e2e6cb9059c18778a1b8063e4b091591104e3f08e3daa602d8aadfe123
-      iala_units: be70d2e6ffc9faadcd6da0d2dc95ec247dce03d5df21b89a62605bca845ffc25
-      iana: 4eed6e4bc7585958653ac12df6395099a30126e259b54a1c70f88e1ca5f4aed0
-      idf: f5a6b9e241c8a5fa278dbe0b0f8be09ebb384aaee0459bba308c544103e1856f
-      iec: 03acc6f143d4dc2db1d7402f82814abfdbb11ecbe31ddb8ac44ab013c3a2f333
-      iec_units: b66f5723e4c2808d6186de0c61a76bf98b911d6aed70b4f1baaabbf28ce2662e
-      ieee: 9c76e67db1cdfa05155b112baab0384b2dabe74bfc131a8256151e0fadb50a49
-      ieee_units: 32712e0ecb7164db17c9dfe31f949bef25d04f04bf2a2bd670a04f3b65f22e71
-      ietf: ed459ebebc336daf1af9e1b9ae0f27f19c873ad00fe994165f9920d7de957825
-      ietf_units: 7126ee33b51262d4a205680f12710495f4e60dc5ca32be7f436115c1cf130253
-      iho: 2f61c05dd5b009288f33c327dd119dc8f8f447d484d54f1ab233c572b940fddb
-      iho_units: b2ffabbaea36a844ec4af794ec55710eb9bcfac419c8371d4ba916bbe6724960
-      ire: c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f
-      isbn: 689da0c5fef122b99f1b5d6c02339e46c9443590b9ec9b6ce81ff1b9300e73a0
-      iso: 640f50175ae37b523489d1177cd5d72d50df683c32ee9ffbae3bba80da5a656e
-      iso_units: 94396000c8fda78ad1116ccba6198d80f4cac352db7b3eddfe695fbda4fcd04c
-      itu: f5203726e1d42212ebcf67dee31e0b46ee354b85ad1576d9ffebb4831f5b0f41
-      itu_units: fb31aa0adf9ced9100407118c32d8d645bfc6a4d346ad216ccefcd6251db7f05
-      jcgm: 81e20a59a6f9245ba39b8b27e0a6d6f02ceb5e0e864c8f7c099862bb806d62ff
-      jcgm_units: afe43cef71cef90e4b78c032ab6d4a4089f942962424b7cf06443b57f5b527fd
-      jis: e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591
-      jis_units: 6f5b736747fb9dfb9bb2e30f037478d090342afa5328af5aedd4cfffbed93e35
-      nesc: a5e97216ce732f27ed44a60e2430a47316c53ebecbcd0ff52615d400819d433a
-      nist: 53c283e8ce5ea8bce0d138c63f9088f7f92db33100de2c30b12dbbf979799052
-      nist_units: 1448b8a4df87967d142a963da8cbf461f17afd71f95a14a707907b6ddb736947
-      oasis: 717fcfd6a61fc56c5f0dd33c181536e07e9bc16a511b415160af859bdea84cc5
-      ogc: dc64972f391f51a537af35315c1954142e81c9b2810734745a92415576f3e3e9
-      ogc_units: 667a91105ba882aadfc36385cecdc0cacfa2fb1eb74c0c481932308ae39b15c3
-      oiml: 134d316403bcbd37b19aa14ae4b57a123117ff12f9126023d8b9143e7e9afaf1
-      oiml_units: d7bd9945b7e7e5bdfa214bbdac2b1db35f69aca46caf83ec31dcd51a51474959
-      omg: 8d439ce0f77d98a408a6a8e824d5752f9715575a4fbe74a2269f18507f3e773d
-      parg: 1976c243c872382a299594d6915b301ebdad77ac700202b0e7c712fb61c672ea
-      plateau: 1ab98d21716e79a656fa055e920439285b78ed76076ce52ebbf2d3de2c7f9cd6
-      sae: cadf4c355d8083de9290260bd3e33d9ef7f7571a947fc8b1b089ecee7424e830
-      tgpp: 8853d07131d9efddbcf93fec04461c36fb6dcb6ca7bc012f2b873771ac9b5e52
-      tgpp_units: 2f7ea92c82ec4c03c40fbba5529a1260f684043710acdaf3f3401d892581a962
-      un: d201ee6387c0d45f84f18cb995a669d6d0f2d32a0b63f1627173623b0344c88a
-      w3c: 38fe8a4edcfa43b2f4d64f04187abaf40666439d7e1ad437ca3d1e3cdd8b6264
-      wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
-      wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
-      xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
+  commit: f4611eabac4473883e2459af8d38dcff3abbf2bc
+  clean: false
+  dirty_paths:
+  - ".round-freeze"
+  parsanol_version: 1.8.5.0
 repository:
-  commit: c06ff73445d15ed061b7fc29392fd977b1cc830c
+  commit: a8410e56fbc2c4554f05e1cb57495256f2b5b8b7
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/ieee/SUMMARY.txt
-  - reference-docs/ieee/identifiers/pass/joint_development.txt
-  - tests/ieee/_normalization.yaml
-  - tests/ieee/adopted_standard.yaml
-  - tests/ieee/amendment.yaml
-  - tests/ieee/dual_published.yaml
-  - tests/ieee/joint_development.yaml
-  - tests/ieee/project_draft_identifier.yaml
+  - reference-docs/idf/SUMMARY.txt
+  - reference-docs/idf/identifiers/full/idf-amdcor.txt
+  - reference-docs/idf/identifiers/full/idf-is.txt
+  - reference-docs/idf/identifiers/full/idf-wd.txt
+  - reference-docs/idf/identifiers/pass/amendment.txt
+  - reference-docs/idf/identifiers/pass/corrigendum.txt
+  - reference-docs/idf/identifiers/pass/international_standard.txt
+  - reference-docs/idf/identifiers/pass/reviewed_method.txt
+  - tests/idf/_normalization.yaml
+  - tests/idf/amendment.yaml
+  - tests/idf/corrigendum.yaml
+  - tests/idf/international_standard.yaml
+  - tests/idf/reviewed_method.yaml
   - tests/provenance.yaml
+  - reference-docs/idf/identifiers/fail/
+  - reference-docs/idf/identifiers/full/idf-rejects.txt
+  - reference-docs/idf/identifiers/pass/all_parts.txt
+  - tests/idf/_debt.yaml
+  - tests/idf/_negative.yaml
 ruby:
-  version: 3.4.10
-  platform: aarch64-linux
+  version: 4.0.7
+  platform: arm64-darwin23
 counts:
   flavors: 52
-  payloads: 430
-  cases: 128029
-  aliases: 11822
-  negatives: 559
+  payloads: 433
+  cases: 128041
+  aliases: 11826
+  negatives: 568
 payloads:
 - path: adobe/_normalization.yaml
   sha256: 6c781ba0c6ca52f23abb96b01ecdcee22924b3940d311a7463860c4a14149b95
@@ -725,21 +656,30 @@ payloads:
 - path: iana/registry.yaml
   sha256: 2077673fe12fb728fc31ede8ff56117265cdcea5d35925aa6470a3fe07d56251
   bytes: 7390
+- path: idf/_debt.yaml
+  sha256: a118ff5b05502b712a2a9636e0412f427a5ab585cb7e66417152e38dd1c4a246
+  bytes: 2394
+- path: idf/_negative.yaml
+  sha256: fec98300dae73cdde1b585ca0a1bab8d73e23be3cff406414cd0e0ec37d5678a
+  bytes: 920
 - path: idf/_normalization.yaml
-  sha256: 9a74c406a697854440289218d246d05d9df27ac2ca54175646e97a8040da8722
-  bytes: 2713
+  sha256: 3d8f394af75c510a11b63075f2366c8f25aa58a29aae2dad314fdf3e7c5e9630
+  bytes: 2941
+- path: idf/all_parts.yaml
+  sha256: 4f9686f6b46b79b875d8e894e85c1d2fcd8ee6b864fef2cd01ab5a1f615fde1c
+  bytes: 786
 - path: idf/amendment.yaml
-  sha256: 623e2d19676fccf99aa0f9d121c925a644b71ea9e4ea49f79423b2d4d968c68c
-  bytes: 2353
+  sha256: 4b694c3e39a3b90afe195cb1205d66c77f11bcf3d4514d4bc3108a46daaa83cb
+  bytes: 6911
 - path: idf/corrigendum.yaml
-  sha256: eaa56fe50395e78bedb6e0d78b5f92b0eaa17663a42a7944cfb3d59039c13bdc
-  bytes: 1199
+  sha256: 216aa92f0e8ce94100e3b6808fbac75560e872804b5003211d88d9eba125387f
+  bytes: 1205
 - path: idf/international_standard.yaml
-  sha256: 923d375764bc4def84278d38eb7c443a02eed866c28ae3e53a389a1c138acf1e
-  bytes: 29306
+  sha256: 0de0ac543a64742856c5d4a44357e30709f780dec3946bbbfd8d696bde86e4c3
+  bytes: 33978
 - path: idf/reviewed_method.yaml
-  sha256: 8f4dd60f47282f8eacd79593ae15535d83c7e3a3f927a9f30641d1af3b74ae02
-  bytes: 20073
+  sha256: 93c40c4fc0e6fdf6358fffe1a7ea0b914825b6b127ed3d43a31d6cd93bb6622c
+  bytes: 20775
 - path: iec/_debt.yaml
   sha256: fdb645a594dac5757006eef5d37df1a10044e611588385a4cc70d3f8374d534d
   bytes: 41691
