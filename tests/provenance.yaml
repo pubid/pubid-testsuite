@@ -8,43 +8,29 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 62368d292eb97728bdddd66f1c54dcb4c0a16831
-  clean: false
-  dirty_paths:
-  - ".round-freeze"
-  parsanol_version: 1.8.6.0
+  commit: a7f70199fd331373c8ee8bab525b70dab5ba4d96
+  clean: true
+  dirty_paths: []
+  parsanol_version: 1.8.7.1-aarch64-linux
 repository:
-  commit: 98960b93a1e7303adc7d3208ddd7d4d5802d0feb
+  commit: 84b16c6f20f41f59331147e9dccfde11e60a90f7
   clean: false
   dirty_paths:
-  - README.md
-  - reference-docs/iec/SUMMARY.txt
-  - reference-docs/iec/identifiers/fail/international_standard.txt
-  - reference-docs/iec/identifiers/pass/societal_technology_trend_report.txt
-  - reference-docs/iec/identifiers/pass/technology_report.txt
-  - reference-docs/iec/identifiers/pass/working_document.txt
-  - tests/iec/_debt.yaml
-  - tests/iec/_negative.yaml
-  - tests/iec/amendment.yaml
-  - tests/iec/corrigendum.yaml
-  - tests/iec/fragment_identifier.yaml
-  - tests/iec/guide.yaml
-  - tests/iec/international_standard.yaml
-  - tests/iec/operational_document.yaml
-  - tests/iec/publicly_available_specification.yaml
-  - tests/iec/societal_technology_trend_report.yaml
-  - tests/iec/technical_report.yaml
-  - tests/iec/technical_specification.yaml
-  - tests/iec/technology_and_market_outlook_paper.yaml
-  - tests/iec/technology_report.yaml
+  - reference-docs/bsi/identifiers/pass/addendum_document.txt
+  - reference-docs/bsi_pfs/identifiers/pass/addendum_document.txt
+  - tests/bsi/_normalization.yaml
+  - tests/bsi/addendum_document.yaml
+  - tests/bsi_pfs/_debt.yaml
+  - tests/bsi_pfs/_normalization.yaml
+  - tests/provenance.yaml
 ruby:
-  version: 3.4.8
-  platform: arm64-darwin23
+  version: 3.4.10
+  platform: aarch64-linux
 counts:
   flavors: 52
   payloads: 437
   cases: 128521
-  aliases: 11826
+  aliases: 11804
   negatives: 578
 payloads:
 - path: adobe/_normalization.yaml
@@ -207,11 +193,11 @@ payloads:
   sha256: ea6cb21ef99e75069eb3649e4ee493506fc94ca7aabf91bc4420e1b76c6a426c
   bytes: 8185
 - path: bsi/_normalization.yaml
-  sha256: 6f8bbcb7436dbc214a1f389e36787ef9c0e56605ee686217d6b3096985eb5276
-  bytes: 6142
+  sha256: 4c2c0fbafcd86e8858095394fe17dcc968d65e9ec270ead7f16459c23a1b4eac
+  bytes: 4528
 - path: bsi/addendum_document.yaml
-  sha256: f850f0784ae1c426a717bdda2e0d788862abe6950573cf0fbe41d747e761806d
-  bytes: 8730
+  sha256: 6e8409d90473941cf6b811b7894e3e5bef8bfc7fb4de24bf1cf331948c5b3dbd
+  bytes: 6878
 - path: bsi/adopted_european_norm.yaml
   sha256: 2bc6517aff43e36dc73d6743f7f9dfecb3a2bf2a3c85dca288e19eccc1ab7826
   bytes: 93377
@@ -291,14 +277,14 @@ payloads:
   sha256: 1be2685e4b5daa0b913e1b0a2df51c02c59b053b5db531ab95e257305b668706
   bytes: 2121
 - path: bsi_pfs/_debt.yaml
-  sha256: e7e617cb46c4fc2335e92320550e8b0b9e82cdb11f5662a368cbf2d7b0cccb54
-  bytes: 425529
+  sha256: c5881a7da9074d865764bfa080dd436e562ce8a3f943684d0ce871889ab52de1
+  bytes: 425507
 - path: bsi_pfs/_negative.yaml
   sha256: 6b608787362ccd25a01efc42fca98284be4dc4e3485318c36110e785a9b982a9
   bytes: 8485
 - path: bsi_pfs/_normalization.yaml
-  sha256: 6f8bbcb7436dbc214a1f389e36787ef9c0e56605ee686217d6b3096985eb5276
-  bytes: 6142
+  sha256: 4c2c0fbafcd86e8858095394fe17dcc968d65e9ec270ead7f16459c23a1b4eac
+  bytes: 4528
 - path: bsi_pfs/adopted_european_norm.yaml
   sha256: e170ebbfd97fa21f67acc076b4e9db1e4877c6898b02a22943315eda70ddac8b
   bytes: 94457
