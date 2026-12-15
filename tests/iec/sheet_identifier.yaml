@@ -69,7 +69,7 @@
     human: IEC 60695-2-4/1:1991
     urn: 'urn:iec:std:iec:60695-2-4::::'
   style: v3
-- id: iec.sheet_identifier.8526
+- id: iec.sheet_identifier.8533
   identifier:
     _type: pubid:iec:sheet-identifier
     base:
@@ -82,4 +82,19 @@
   representations:
     human: IEC TS 60695-2-4/2:1994
     urn: 'urn:iec:std:iec:60695-2-4::ts::'
+  style: v3
+- id: iec.sheet_identifier.8534
+  identifier:
+    _type: pubid:iec:sheet-identifier
+    edition: '1'
+    base:
+      _type: pubid:iec:technical-specification
+      number: '60695'
+      part: '2'
+      subpart: '4'
+    sheet_number: '2'
+    sheet_year: '1994'
+  representations:
+    human: IEC TS 60695-2-4/2:1994 ED1
+    urn: 'urn:iec:std:iec:60695-2-4::ts:ed-1:'
   style: v3

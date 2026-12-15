@@ -104,8 +104,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
-    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'',
-    ''('', '' '', ''(all parts)''] at line 1 char 11.'
+    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '',
+    ''/'', ''('', ''(all parts)''] at line 1 char 11.'
 - id: bsi.debt.0f29eaef57a3
   input: BS EN IEC 55011. Fragment 6
   expect:
@@ -367,15 +367,6 @@
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], ''ISO'', ''IEC'', ''CISPR'', ''Guide'', ''GUIDE'',
     ''TR'', ''TS''] at line 1 char 4.'
-- id: bsi.debt.5999a9093303
-  input: PD IEC WT 01:2001
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
-    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'',
-    ''('', '' '', ''(all parts)''] at line 1 char 8.'
 - id: bsi.debt.934c0396270e
   input: PD ISO/IEC TS 18013-6:2025 - TC
   expect:
@@ -427,7 +418,7 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', ''('', '' '', ''(all parts)'']
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''('', ''(all parts)'']
     at line 1 char 20.'
 - id: bsi.debt.78fd001ddc2a
   input: BS EN IEC 61300-2-18:2023 - TC
@@ -436,7 +427,7 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', ''('', '' '', ''(all parts)'']
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''('', ''(all parts)'']
     at line 1 char 21.'
 - id: bsi.debt.3e13167b1eb6
   input: BS EN IEC 61753-021-02:2023 - TC
@@ -445,7 +436,7 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', ''('', '' '', ''(all parts)'']
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''('', ''(all parts)'']
     at line 1 char 23.'
 - id: bsi.debt.a9abea94f754
   input: BS EN IEC 61753-021-06:2023 - TC
@@ -454,7 +445,7 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', ''('', '' '', ''(all parts)'']
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''('', ''(all parts)'']
     at line 1 char 23.'
 - id: bsi.debt.31b852e5766e
   input: BS EN ISO 10592:2022 - TC
@@ -540,7 +531,7 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', ''('', '' '', ''(all parts)'']
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''('', ''(all parts)'']
     at line 1 char 23.'
 - id: bsi.debt.6d5b7712d0a6
   input: BS ISO 15179 - TC
@@ -582,7 +573,7 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', ''('', '' '', ''(all parts)'']
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''('', ''(all parts)'']
     at line 1 char 20.'
 - id: bsi.debt.ac9c01354114
   input: PD ISO 22000:2018 Handbook

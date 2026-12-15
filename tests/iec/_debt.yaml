@@ -960,8 +960,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
-    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'',
-    ''('', '' '', ''(all parts)''] at line 1 char 10.'
+    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '',
+    ''/'', ''('', ''(all parts)''] at line 1 char 10.'
 - id: iec.debt.d9aea3566bc2
   input: IEC CAB-P01:2023-04, Ed. 2.0
   expect:
@@ -1040,8 +1040,8 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 30.'
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 30.'
 - id: iec.debt.8636d8c58908
   input: IEC CAB-PM01:2022-09, Ed. 2.1
   expect:
@@ -1098,40 +1098,40 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 27.'
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 27.'
 - id: iec.debt.763d9c470185
   input: IECEE 01-S:2025-03, Ed. 5.1 Redline Version
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 28.'
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 28.'
 - id: iec.debt.850dfadd20bf
   input: IECEx 01-S:2022-05, Ed. 2.2 Redline Version
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 28.'
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 28.'
 - id: iec.debt.af516d8f9189
   input: IECQ 01-S:2024-03, Ed. 3.0 Redline Version
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 27.'
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 27.'
 - id: iec.debt.bec31cf50150
   input: IECRE 01-S:2025-02, Ed. 5.1 Redline version
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 28.'
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 28.'
 - id: iec.debt.89c853428c42
   input: IEC 60050-802/COR1/FRAGC1 ED1
   expect:
