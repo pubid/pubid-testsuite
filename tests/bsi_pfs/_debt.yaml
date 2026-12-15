@@ -1,153 +1,153 @@
 ---
-- id: bsi_pfs.debt.05d5882d6f2a
-  input: BS 1902-2.3:Addendum No.  1:1976
+- id: bsi_pfs.debt.18ce2f5d221f
+  input: BS 1902-2.3:Addendum No. 1:1976
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 13.'
-- id: bsi_pfs.debt.1852fcd46f3a
-  input: BS 2000-0:Addendum  1:1983
+- id: bsi_pfs.debt.0d21476c8f82
+  input: BS 2000-0:Addendum 1:1983
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 11.'
-- id: bsi_pfs.debt.133631351ecb
-  input: BS 2000-0:Addendum No.  1:1987
+- id: bsi_pfs.debt.014ab62acee2
+  input: BS 2000-0:Addendum No. 1:1987
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 11.'
-- id: bsi_pfs.debt.959aad4e651d
-  input: BS 2000-0:Addendum No.  2:1982
+- id: bsi_pfs.debt.9c0e93eb6be4
+  input: BS 2000-0:Addendum No. 2:1982
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 11.'
-- id: bsi_pfs.debt.a3b8e71b1709
-  input: BS 2742:Addendum No.  1:1972
+- id: bsi_pfs.debt.b85c802a70a2
+  input: BS 2742:Addendum No. 1:1972
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.433b3111dc5f
-  input: BS 2880:Addendum No.  1:1959
+- id: bsi_pfs.debt.e845dffa2fd4
+  input: BS 2880:Addendum No. 1:1959
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.ab0c2d41dd21
-  input: BS 3144:Addendum No.  1:1981
+- id: bsi_pfs.debt.926dc79d731a
+  input: BS 3144:Addendum No. 1:1981
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.2345e3ddcb9d
-  input: BS 3144:Addendum No.  2:1981
+- id: bsi_pfs.debt.a7682078ce6a
+  input: BS 3144:Addendum No. 2:1981
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.5b363a8193a0
-  input: BS 3934:Addendum No.  1:1967
+- id: bsi_pfs.debt.fb3e51ed4295
+  input: BS 3934:Addendum No. 1:1967
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.513cb222cdc9
-  input: BS 3934:Addendum No.  2:1971
+- id: bsi_pfs.debt.a8c66b06ac03
+  input: BS 3934:Addendum No. 2:1971
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.fd99e7a549bc
-  input: BS 3934:Addendum No.  3:1975
+- id: bsi_pfs.debt.dc158d5cbac3
+  input: BS 3934:Addendum No. 3:1975
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.cb0c45340a2a
-  input: BS 3934:Addendum No.  4:1980
+- id: bsi_pfs.debt.3fc1d7110974
+  input: BS 3934:Addendum No. 4:1980
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.7275ce4b06f0
-  input: BS 3934:Addendum No.  5:1983
+- id: bsi_pfs.debt.240e346ee2cb
+  input: BS 3934:Addendum No. 5:1983
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.265633cfd269
-  input: BS 3934:Addendum No.  6:1989
+- id: bsi_pfs.debt.5b7c85a748b8
+  input: BS 3934:Addendum No. 6:1989
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.5888e569a7d2
-  input: BS 4140:Addendum No.  2:1974
+- id: bsi_pfs.debt.f32eebbdf079
+  input: BS 4140:Addendum No. 2:1974
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.4bcaaf7358e1
-  input: BS 4341:Addendum No.  1:1971
+- id: bsi_pfs.debt.40cd025dce8f
+  input: BS 4341:Addendum No. 1:1971
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.6e5f3abd4ae0
-  input: BS 449-2:1969 Addendum No.  1:1975
+- id: bsi_pfs.debt.44b5f69243bb
+  input: BS 449-2:1969 Addendum No. 1:1975
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', ''+''] at line 1 char 14.'
-- id: bsi_pfs.debt.3244f5324427
-  input: BS 5676:Addendum No.  1:1983
+- id: bsi_pfs.debt.c67e5089a4a6
+  input: BS 5676:Addendum No. 1:1983
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 9.'
-- id: bsi_pfs.debt.d59bcf3d620d
-  input: BS 6034:1981:Addendum No.  1:1986
+- id: bsi_pfs.debt.4456fcfa55b9
+  input: BS 6034:1981:Addendum No. 1:1986
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', ''+''] at line 1 char 13.'
-- id: bsi_pfs.debt.814bc03e7359
-  input: BS 6186-1:Addendum No.  1:1993
+- id: bsi_pfs.debt.342f83310aa5
+  input: BS 6186-1:Addendum No. 1:1993
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 11.'
-- id: bsi_pfs.debt.b869ac1143c3
-  input: BS 978-2:Addendum No.  1:1959
+- id: bsi_pfs.debt.2ad3c404bb91
+  input: BS 978-2:Addendum No. 1:1959
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 10.'
-- id: bsi_pfs.debt.85ffb686d95e
-  input: BS CECC 90000:Addendum No.  1:1983
+- id: bsi_pfs.debt.b3554917ba8f
+  input: BS CECC 90000:Addendum No. 1:1983
   expect:
     error:
       code: unclassified
