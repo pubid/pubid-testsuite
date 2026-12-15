@@ -1,1468 +1,459 @@
 ---
-- id: bsi.debt.14911155379472815
-  input: "!BS 1902-2.3:Addendum No. 1:1976!BS 1902-2.3:Addendum No.  1:1976"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3995462666743274067
-  input: "!BS 2000-0:Addendum 1:1983!BS 2000-0:Addendum  1:1983"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2127299971612581621
-  input: "!BS 2000-0:Addendum No. 1:1987!BS 2000-0:Addendum No.  1:1987"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1789574208877528164
-  input: "!BS 2000-0:Addendum No. 2:1982!BS 2000-0:Addendum No.  2:1982"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4161592058837257197
-  input: "!BS 2742:Addendum No. 1:1972!BS 2742:Addendum No.  1:1972"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.511226855896496211
-  input: "!BS 2880:Addendum No. 1:1959!BS 2880:Addendum No.  1:1959"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2872516661640706245
-  input: "!BS 3144:Addendum No. 1:1981!BS 3144:Addendum No.  1:1981"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.410910989473785768
-  input: "!BS 3144:Addendum No. 2:1981!BS 3144:Addendum No.  2:1981"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1347949197720764102
-  input: "!BS 3934:Addendum No. 1:1967!BS 3934:Addendum No.  1:1967"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2173252077446634891
-  input: "!BS 3934:Addendum No. 2:1971!BS 3934:Addendum No.  2:1971"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3926602109058134775
-  input: "!BS 3934:Addendum No. 3:1975!BS 3934:Addendum No.  3:1975"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4481149651516429875
-  input: "!BS 3934:Addendum No. 4:1980!BS 3934:Addendum No.  4:1980"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.967355202331629504
-  input: "!BS 3934:Addendum No. 5:1983!BS 3934:Addendum No.  5:1983"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4430878711352232111
-  input: "!BS 3934:Addendum No. 6:1989!BS 3934:Addendum No.  6:1989"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2944685867050321450
-  input: "!BS 4140:Addendum No. 2:1974!BS 4140:Addendum No.  2:1974"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3116512734852422092
-  input: "!BS 4341:Addendum No. 1:1971!BS 4341:Addendum No.  1:1971"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2943368487397446596
-  input: "!BS 449-2:1969 Addendum No. 1:1975!BS 449-2:1969 Addendum No.  1:1975"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1645200693708019813
-  input: "!BS 5676:Addendum No. 1:1983!BS 5676:Addendum No.  1:1983"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3795573288031018650
-  input: "!BS 6034:1981:Addendum No. 1:1986!BS 6034:1981:Addendum No.  1:1986"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.616157291134042550
-  input: "!BS 6186-1:Addendum No. 1:1993!BS 6186-1:Addendum No.  1:1993"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1900490168821653144
-  input: "!BS 978-2:Addendum No. 1:1959!BS 978-2:Addendum No.  1:1959"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1548428468883093083
-  input: "!BS CECC 90000:Addendum No. 1:1983!BS CECC 90000:Addendum No.  1:1983"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1994578486949400501
-  input: "!BS EN 60477:1999!BS EN IEC 60477:1999"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1417797973745251014
-  input: "!BS EN 60523:1993!BS EN IEC 60523:1993"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4344739622610800248
-  input: "!BS EN 60524:1993!BS EN IEC 60524:1993"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2782419194135883217
-  input: "!BS EN 60564:1993!BS EN IEC 60564:1993"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2388089827201454315
-  input: "!BS EN 60618:1999!BS EN IEC 60618:1999"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2235911191712708958
-  input: "!BS EN 60644:1993!BS EN IEC 60644:1993"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2463888694451362462
-  input: "!DD CLC TS 50349:2004!DD CLC/TS 50349:2004"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3331950192761233307
-  input: "!PD CLC IEC/TS 62271-314:2025!PD CLC IEC TS 62271-314:2025"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4373053239315115947
-  input: "!DD IEC/PAS 62717:2011!DD IEC PAS 62717:2011"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3702185412898192193
-  input: "!DD IEC/PAS 62722-1:2011!DD IEC PAS 62722-1:2011"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.259380318901780523
-  input: "!DD IEC/PAS 62722-2-1:2011!DD IEC PAS 62722-2-1:2011"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4099181955719390884
-  input: "!PD CISPR/TR 16-3:2003!PD CISPR TR 16-3:2003"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3395514555555693546
-  input: "!PD CISPR/TR 16-4-1:2003!PD CISPR TR 16-4-1:2003"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.328072187404107708
-  input: "!PD CISPR/TR 16-4-3:2003!PD CISPR TR 16-4-3:2003"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4216099106401039406
-  input: "!PD CISPR/TR 16-4-3:2004!PD CISPR TR 16-4-3:2004"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1330576798698810227
-  input: "!PD CISPR/TR 16-4-4:2003!PD CISPR TR 16-4-4:2003"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.390964660588657333
-  input: "!PD CISPR/TR 29:2004!PD CISPR TR 29:2004"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2354168967187905848
-  input: "!PD CISPR/TR 31:2003!PD CISPR TR 31:2003"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.576161845403632083
-  input: "!PD IEC/PAS 62883:2014!PD IEC PAS 62883:2014"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4593695640180151833
-  input: "!PD IEC/TR 60695-7-3:1998!PD IEC TR 60695-7-3:1998"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1934207568342939418
-  input: "!PD IEC/TR 62907:2014!PD IEC TR 62907:2014"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1064336984013993700
-  input: "!PD IEC/TR 63051:2017!PD IEC TR 63051:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2716901215041231108
-  input: "!PD IEC/TR 63097:2017!PD IEC TR 63097:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1758615970470029616
-  input: "!PD IEC/TS 60318-7:2017!PD IEC TS 60318-7:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2719459884911279927
-  input: "!PD IEC/TS 60479-2:2017!PD IEC TS 60479-2:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1386641714036048801
-  input: "!PD IEC/TS 62257-7:2017!PD IEC TS 62257-7:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3033793368191384646
-  input: "!PD IEC/TS 62462:2017!PD IEC TS 62462:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4246227056405789629
-  input: "!PD IEC/TS 62862-1-2:2017!PD IEC TS 62862-1-2:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.796738588194483540
-  input: "!PD IEC/TS 62862-1-3:2017!PD IEC TS 62862-1-3:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2991883361496507571
-  input: "!PD ISO/IEC GUIDE 28:2004!PD ISO/IEC Guide 28:2004"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4353483639024193195
-  input: "!BS HC 104:1974+A3:2013!BS HC 104:1974"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3856962413147123897
-  input: "!BS S 134:1965+A2:2015!BS S 134:1965"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.48659728138155593
-  input: "!BS S 155:1976+A1:2016!BS S 155:1976"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1446517863796569936
-  input: "!BS 2A 241:2005+A2:2011!BS 2A 241:2005"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2675221867594259067
-  input: "!BS 2S 201:2004+A1:2011!BS 2S 201:2004"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2178538835708839780
-  input: "!BS 2S 202:2004+A1:2011!BS 2S 202:2004"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1901896183029602569
-  input: "!BS 2SP 90:2008+A1:2016!BS 2SP 90:2008"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4192592813537006470
-  input: "!BS 3HR 1:2010+A1:2016!BS 3HR 1:2010"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3632959271960189553
-  input: "!BS 4S 14:1964+A2:2015!BS 4S 14:1964"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.241276731690612839
-  input: "!BS 5S 15:1964+A2:2015!BS 5S 15:1964"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3091198970612892571
-  input: "!BS 7S 1:1964+A2:2015!BS 7S 1:1964"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3897864444111133315
-  input: "!BS A 242-245:1974+A1:2017!BS A 242-245:1974"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2780450481325125425
-  input: "!BS A 246-249:1974+A1:2017!BS A 246-249:1974"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4149702340273723435
-  input: "!EP 210!BS 210"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2929780213148613251
-  input: "!EP 526!BS 526"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3239750844597119672
-  input: "!EP 201!BS 201"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3600712414335106969
-  input: "!EP 203!BS 203"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.868652595843738097
-  input: "!EP 207!BS 207"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.536645519974598331
-  input: "!EP 526:2001!BS 526:2001"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.84926235880447722
-  input: "!EP 206!BS 206"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1750296232307172832
-  input: "!ep 2001!BS 2001"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2488631045007395886
-  input: "!EP 220!BS 220"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1263924148718550253
-  input: "!EP 230!BS 230"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1186384394174562462
-  input: "!EP 511!BS 511"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4388731832900009747
-  input: "!EP 203:2000!BS 203:2000"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.569830408302966114
-  input: "!EP 201:1998!BS 201:1998"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.548862692931923449
-  input: "!EP 200!BS 200"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2978513687866006084
-  input: "!EP 202:1997!BS 202:1997"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2477356201821147180
-  input: "!EP 203:1997!BS 203:1997"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3518335434071291830
-  input: "!EP 202:1996!BS 202:1996"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1556467968931518403
-  input: "!EP 202:1995!BS 202:1995"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4089009705949791648
-  input: "!EP 201:1995!BS 201:1995"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1834272397217777525
-  input: "!Handbook 17:1963!BS 17:1963"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2372222401575388735
-  input: "!Handbook 3:1985!BS 3:1985"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3277389600144149706
-  input: "!HB 10146:1998!BS 10146:1998"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3604796323175431077
-  input: "!Handbook 26:1996!BS 26:1996"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1578051846967410502
-  input: "!Handbook 22-2:1992!BS 22-2:1992"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1522582168303242658
-  input: "!HB 10140:1997!BS 10140:1997"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.633234659901189038
-  input: "!HB 10170:1999!BS 10170:1999"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2221239176502284396
-  input: "!HB 10168:1999!BS 10168:1999"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1915562729907566809
-  input: "!HB 10204:2002!BS 10204:2002"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3991872642524880432
-  input: "!HB 10105:1996!BS 10105:1996"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3340621479820615412
-  input: "!HB 10051:1994!BS 10051:1994"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4196301797032606666
-  input: "!HB 10213:2001!BS 10213:2001"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3178783004109247058
-  input: "!HB 10005:1995!BS 10005:1995"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.96235116757207503
-  input: "!PP 7307:1986!BS 7307:1986"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.2273166070494808396
-  input: "!PP 7722:2006!BS 7722:2006"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1896828099703506620
-  input: "!PP 888:1982!BS 888:1982"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3707031151821398054
-  input: "!PD 5500 Amd 1 (09/15)!PD 5500 AMD1"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3847204814064279923
-  input: "!BS 7671 Amendment 2:August 2013!BS 7671 AMD2"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.1974944702267911845
-  input: "!BS EN 60065:2014+A11:2017!BS EN IEC 60065:2014+A11:2017"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.858385103745523256
-  input: "!BS EN 60731 AMD1!BS EN IEC 60731 AMD1"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.729711876289935282
-  input: "!BS EN 61184 AMD2!BS EN IEC 61184 AMD2"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4069897628051315781
-  input: "!BS EN 62019 AMD1!BS EN IEC 62019 AMD1"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3936573948467915660
-  input: "!BS EN 62532 AMD1!BS EN IEC 62532 AMD1"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.549942046557165815
-  input: "!BS EN ISO/IEC 80079‑34:2020 ExComm!BS EN ISO/IEC 80079-34:2020 ExComm"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.4235355072950484672
-  input: "!NA+A1:15 to BS EN 1993-1-4:2006+A1:2015!NA+A1:2015 to BS EN 1993-1-4:2006+A1:2015"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.734796365605354266
-  input: "!NA+A2:14 to BS EN 1992-1-1:2004+A1:2014!NA+A2:2014 to BS EN 1992-1-1:2004+A1:2014"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.111054261210912154
-  input: "!BS ISO 20400 + BS ISO 44001+BS ISO 44002!BS ISO 20400 + BS ISO 44001 +
-    BS ISO 44002"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.3168915442048481976
-  input: "!PP 7722:2006 BOOK!BS 7722:2006 BOOK"
-  expect:
-    error:
-      code: parse_failed
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''('', ''AMD'', [\x30-\x39], ''BSI'', ''BS'', ''NA'', ''NA to
-    '', ''BSI Flex'', ''BS Flex'', ''Flex'', ''Handbook'', ''HB'', ''BIP'', ''TS'',
-    ''EP'', ''ep'', ''Draft BS'', ''DBS'', ''DD'', ''PD'', ''PAS'', '
-- id: bsi.debt.333834106034739667
+- id: bsi.debt.477576dbf9d6
   input: BS 2F 52:1959 January 2021
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''AMD'', ''Amd'', ''Amendment'', ''v'', ''ED'', (?i:Expert\ Commentary),
     (?i:ExComm), ''('', ''SPANISH'', ''FRENCH'', ''GERMAN'', ''ITALIAN'', ''PDF'',
     ''BOOK'', ''-''] at line 1 char 15.'
-- id: bsi.debt.864841899710453355
+- id: bsi.debt.404e28ee5cff
   input: BS 2011-2.1Z/AMD:1977
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 15.'
-- id: bsi.debt.2278294473012527810
+- id: bsi.debt.03f1bfec73f4
   input: BS 1428:B2:1953
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], [\x41-\x5a], '':''] at line 1 char 16.'
-- id: bsi.debt.2133463532428538412
+- id: bsi.debt.9a3d82e880f2
   input: BS 1428:D1:1952
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], [\x41-\x5a], '':''] at line 1 char 16.'
-- id: bsi.debt.766800177181421059
+- id: bsi.debt.25f65e889d34
   input: BS 696.1:1936
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], [\x41-\x5a], '' '', '':'', ''-'', ''['', ''+'',
     '';'', '','', ''/''] at line 1 char 7.'
-- id: bsi.debt.2385852536037644953
+- id: bsi.debt.68f9b3664351
   input: BS EN 2591-B2:1994
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], ''-''] at line 1 char 9.'
-- id: bsi.debt.2975844385396242043
+- id: bsi.debt.354700ee7dfd
   input: BS EN 2591-D1:1992
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], ''-''] at line 1 char 9.'
-- id: bsi.debt.3609991256014930918
+- id: bsi.debt.a1220ea91a01
   input: BS EN 55011 Fragments 2-7
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 10.'
-- id: bsi.debt.4132179104023455686
+- id: bsi.debt.1add2740c74d
   input: BS EN 55011 Fragments 2, 6-7
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 10.'
-- id: bsi.debt.1909449137865716326
+- id: bsi.debt.2fbcc3111ff9
   input: BS EN 55011 Fragments 4-5
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 10.'
-- id: bsi.debt.1481158092442463149
+- id: bsi.debt.ed8b5289fcb1
   input: BS EN 60601-1/FRAG10 ED4
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''A'', ''AC''] at line 1 char 12.'
-- id: bsi.debt.1464970128162121015
+- id: bsi.debt.31a40ac6f860
   input: BS EN IEC 55011 Fragment 4
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
     ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '',
     ''/'', ''('', ''(all parts)''] at line 1 char 11.'
-- id: bsi.debt.1062325554209994872
+- id: bsi.debt.0f29eaef57a3
   input: BS EN IEC 55011. Fragment 6
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 11.'
-- id: bsi.debt.1102983437172818490
+- id: bsi.debt.5b19bcc7562e
   input: BS EN IEC 60335-1/AMD1 FRAG2-6
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
     ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('',
     ''/'', ''(all parts)''] at line 1 char 18.'
-- id: bsi.debt.1953160858434141454
+- id: bsi.debt.7875ad739c1e
   input: BS 4584-103.2:1990 (IEC 60249-3A:1976)
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Translation'', ''version''] at line 1 char 25.'
-- id: bsi.debt.2229599577032873237
+- id: bsi.debt.803143999a04
   input: BS 6221-1:1990 (IEC 60326-1:1984)
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Translation'', ''version''] at line 1 char 21.'
-- id: bsi.debt.1543075002125689450
+- id: bsi.debt.f6125d105a67
   input: BS 5499-11:2002 (AMD 16783)
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Translation'', ''version''] at line 1 char 22.'
-- id: bsi.debt.4028618304200379209
+- id: bsi.debt.e80cd0537ba8
   input: BS HD 60364-8-82 (AS BS 7671)
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], ''-'', ''.'', '' AMD'', '':'', ''+'', ''/'', ''
     S'', '' V'', '' ED''] at line 1 char 14.'
-- id: bsi.debt.969342041801791069
+- id: bsi.debt.a0c6d71b2a1d
   input: NA+A1:2014 to BS EN 1993-1-1:2005+A1:14
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 23.'
-- id: bsi.debt.1261935764578230456
+- id: bsi.debt.79d83e364c11
   input: PD 7974-4:2003 PD 8010-1:2015+A1:2016
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''v'', ''AMD'', ''Amd'', ''Amendment'', ''ED'', (?i:Expert\ Commentary),
     (?i:ExComm), ''('', ''SPANISH'', ''FRENCH'', ''GERMAN'', ''ITALIAN'', ''PDF'',
     ''BOOK'', ''-''] at line 1 char 16.'
-- id: bsi.debt.2301588340402187093
+- id: bsi.debt.bcbb0cb8e404
   input: EP 200 Version 3.0
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 9.'
-- id: bsi.debt.553334375242909722
+- id: bsi.debt.42020a56b214
   input: BS EN ISO 3506-1/2:2020 ExComm
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''FDIS Suppl'', ''AWI Suppl'', ''DIS Suppl'', ''PRF Suppl'',
     ''PWI Suppl'', ''Addendum'', ''CD Suppl'', ''FDIS Add'', ''FDIS Cor'', ''NP Suppl'',
     ''WD Suppl'', ''AWI Add'', ''AWI Amd'', ''AWI C'
-- id: bsi.debt.2120147534289642052
+- id: bsi.debt.ca2670f52cb5
   input: BSI Flex 1903 v2.0 2024-06
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''AMD'', ''Amd'', ''Amendment'', ''ED'', (?i:Expert\ Commentary),
     (?i:ExComm), ''('', ''SPANISH'', ''FRENCH'', ''GERMAN'', ''ITALIAN'', ''PDF'',
     ''BOOK'', ''-''] at line 1 char 20.'
-- id: bsi.debt.2850152947612485742
+- id: bsi.debt.f35c45c68b00
   input: 'BSI Flex 2006: v1.0:2025-07'
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Section'', ''Parts'', ''Sections'', [\x30-\x39]] at line 1
     char 15.'
-- id: bsi.debt.2676911563777577176
+- id: bsi.debt.7ff98d21b8ba
   input: 'BSI Flex 2007: v1.0:2025-07'
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Section'', ''Parts'', ''Sections'', [\x30-\x39]] at line 1
     char 15.'
-- id: bsi.debt.3395419983452936717
+- id: bsi.debt.b6fa897d4308
   input: PD 6627:2001 Issue 3.1
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''v'', ''AMD'', ''Amd'', ''Amendment'', ''ED'', (?i:Expert\ Commentary),
     (?i:ExComm), ''('', ''SPANISH'', ''FRENCH'', ''GERMAN'', ''ITALIAN'', ''PDF'',
     ''BOOK'', ''-''] at line 1 char 14.'
-- id: bsi.debt.4054433409336972916
+- id: bsi.debt.f468ab074850
   input: BS EN 100114-1/Issue 2:1994
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''A'', ''AC''] at line 1 char 13.'
-- id: bsi.debt.2469156335281772150
+- id: bsi.debt.cf2bb9ab81e4
   input: BS EN 100114-1/Issue 1:1994
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''A'', ''AC''] at line 1 char 13.'
-- id: bsi.debt.969342041801791069
+- id: bsi.debt.a0c6d71b2a1d
   input: NA+A1:2014 to BS EN 1993-1-1:2005+A1:14
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 23.'
-- id: bsi.debt.2353800033877075506
+- id: bsi.debt.12f348fe56a3
   input: PD 854a:1951
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], [\x41-\x5a], '':'', '' '', ''-'', '';'', '','',
     ''['', ''/'', ''+''] at line 1 char 7.'
-- id: bsi.debt.239673857399410245
+- id: bsi.debt.cdb6892ebcb2
   input: PD CR R210-010:2002
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], ''ISO'', ''IEC'', ''CISPR'', ''Guide'', ''GUIDE'',
     ''TR'', ''TS''] at line 1 char 4.'
-- id: bsi.debt.569146646034862435
+- id: bsi.debt.934c0396270e
   input: PD ISO/IEC TS 18013-6:2025 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 25.'
-- id: bsi.debt.288802301312050837
+- id: bsi.debt.5e4baca88443
   input: BS EN 13557:2024 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''+'', ''/'', '' ED''] at line 1 char 14.'
-- id: bsi.debt.3294855180122001598
+- id: bsi.debt.3612ad58c4cf
   input: BS EN 14983:2024 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''+'', ''/'', '' ED''] at line 1 char 14.'
-- id: bsi.debt.2404184144532444747
+- id: bsi.debt.3f2187d323c5
   input: BS EN 1570-1:2024 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''+'', ''/'', '' ED''] at line 1 char 15.'
-- id: bsi.debt.179949045590883761
+- id: bsi.debt.63dc82801e8c
   input: BS EN 16307-5:2023 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''+'', ''/'', '' ED''] at line 1 char 16.'
-- id: bsi.debt.3909834054856482588
+- id: bsi.debt.60347a66a776
   input: BS EN 50655-1:2023 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''+'', ''/'', '' ED''] at line 1 char 16.'
-- id: bsi.debt.1013434123216590201
+- id: bsi.debt.fdaf972d7011
   input: BS EN IEC 61300-2-1:2023 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/''] at line 1 char 21.'
-- id: bsi.debt.673889173031998347
+- id: bsi.debt.78fd001ddc2a
   input: BS EN IEC 61300-2-18:2023 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/''] at line 1 char 22.'
-- id: bsi.debt.8730900964794745
+- id: bsi.debt.3e13167b1eb6
   input: BS EN IEC 61753-021-02:2023 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/''] at line 1 char 24.'
-- id: bsi.debt.3457119009234175514
+- id: bsi.debt.a9abea94f754
   input: BS EN IEC 61753-021-06:2023 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/''] at line 1 char 24.'
-- id: bsi.debt.276523922236267996
+- id: bsi.debt.31b852e5766e
   input: BS EN ISO 10592:2022 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 16.'
-- id: bsi.debt.2035552788460532617
+- id: bsi.debt.338ce1c9cd03
   input: BS EN ISO 13704:2022 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 16.'
-- id: bsi.debt.103806722082959886
+- id: bsi.debt.e431b148925e
   input: BS EN ISO 14723:2025 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 16.'
-- id: bsi.debt.3864493071447939162
+- id: bsi.debt.d93523371539
   input: BS EN ISO 15527:2018 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 16.'
-- id: bsi.debt.3551114301914766323
+- id: bsi.debt.2efd035a58b3
   input: BS EN ISO 15527:2022 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 16.'
-- id: bsi.debt.1994661769040158080
+- id: bsi.debt.58fd8383c266
   input: BS EN ISO 25457:2023 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 16.'
-- id: bsi.debt.1140355508104872875
+- id: bsi.debt.3e987a01d8ea
   input: BS EN ISO/IEEE 11073-10103:2025 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 27.'
-- id: bsi.debt.2337301105305750721
+- id: bsi.debt.dd91be3e3604
   input: BS HD 60364-8-1:2019 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''+'', ''/'', '' ED''] at line 1 char 18.'
-- id: bsi.debt.1756774230250907068
+- id: bsi.debt.aebe2bb90628
   input: BS HD 60364-8-2:2011+A11:2019 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''+'', ''/'', '' ED''] at line 1 char 18.'
-- id: bsi.debt.3380036367299156702
+- id: bsi.debt.331adbb3fd7c
   input: BS IEC/IEEE 62582-1:2024 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/''] at line 1 char 24.'
-- id: bsi.debt.885576930135154001
+- id: bsi.debt.6d5b7712d0a6
   input: BS ISO 15179 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 13.'
-- id: bsi.debt.999894902040318441
+- id: bsi.debt.7fda1e158159
   input: BS SP 18 and 19:2025 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''AMD'', ''Amd'', ''Amendment''] at line 1 char 22.'
-- id: bsi.debt.80331054098299172
+- id: bsi.debt.a16b6d991dfd
   input: PD CEN ISO/TS 19166:2025 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 19.'
-- id: bsi.debt.1647766149446064545
+- id: bsi.debt.ba59e3b77f7b
   input: PD CLC/TS 50136-9:2017 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''+'', ''/'', '' ED''] at line 1 char 20.'
-- id: bsi.debt.2031218644985777047
+- id: bsi.debt.ba2ccdd3df04
   input: PD IEC GUIDE 115:2023 - TC
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/''] at line 1 char 21.'
-- id: bsi.debt.1503653599299704232
+- id: bsi.debt.ac9c01354114
   input: PD ISO 22000:2018 Handbook
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 16.'
-- id: bsi.debt.597651179636469316
+- id: bsi.debt.d00c12029554
   input: PD ISO 45001:2018 Handbook
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', '' '', ''|'', ''('',
     ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
     at line 1 char 16.'
-- id: bsi.debt.2309024925478218066
+- id: bsi.debt.28209af71d4d
   input: PP 7722:2006 CD & BOOK
   expect:
     error:
-      code: parse_failed
+      code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''v'', ''AMD'', ''Amd'', ''Amendment'', ''ED'', (?i:Expert\ Commentary),
     (?i:ExComm), ''('', ''SPANISH'', ''FRENCH'', ''GERMAN'', ''ITALIAN'', ''PDF'',
