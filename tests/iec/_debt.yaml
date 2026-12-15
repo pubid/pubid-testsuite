@@ -1,1141 +1,1690 @@
 ---
-- id: iec.debt.89c853428c42
-  input: IEC 60050-802/COR1/FRAGC1 ED1
+- id: iec.debt.2699831350284414557
+  input: "!IEC/FDAM 60038-1!IEC 60038-1/FDAM 1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], ''(all parts)''] at line 1 char 26.'
-- id: iec.debt.6daf6ae13730
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2605369622480376390
+  input: "!IEC FDAM 60038-1!IEC 60038-1/FDAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1601684798069036696
+  input: "!IEC/FDAM 60038-1:2019!IEC 60038-1:2019/FDAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.620838245680747214
+  input: "!IEC DAM 60038-1!IEC 60038-1/DAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1774923796861013221
+  input: "!IEC FDAM 60038!IEC 60038/FDAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4095870139343271864
+  input: "!IEC/FDAM 60038-1-2:2020!IEC 60038-1-2:2020/FDAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2143058880276141568
+  input: "!IEC/FDAM 60038-2.3!IEC 60038-2.3/FDAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3530517264898408775
+  input: "!ISO/IEC PDAM 12207!ISO/IEC 12207/PDAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1368261470496116914
+  input: "!ISO/IEC PDAM 2 10646:2012!ISO/IEC 10646:2012/PDAM 2"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.533070814168702711
+  input: "!ISO/IEC FPDAM 9075/1!ISO/IEC 9075-1/FPDAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4579337767055824391
+  input: "!ISO/IEC FDAM 1 14496-12:2004!ISO/IEC 14496-12:2004/FDAM 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3931275587350092157
+  input: "!ISO/IEC 19772:2009/DAM 1:2019(E)!ISO/IEC 19772:2009(en)/DAM 1:2019"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2115405876849033485
+  input: "!IEC/DCOR 60038-1!IEC 60038-1/DCOR 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1773980127466968356
+  input: "!IEC DCOR 60038-1:2019!IEC 60038-1:2019/DCOR 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2101799821150977538
+  input: "!IEC FDCOR 60038-1!IEC 60038-1/FDCOR 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1751889400586799456
+  input: "!IEC CDCor 60038-1!IEC 60038-1/CDCOR 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3918131125600900395
+  input: "!IEC Guide 115\tED3!IEC GUIDE 115 ED3"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3222377234989171066
+  input: "!IEC 60050:—!IEC 60050:--"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.742863547664475128
+  input: "!IECEE AD-001\tED1.6!IECEE AD-001 ED1.6"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3237618311522281893
+  input: "!IECEE AD-001\tED1.7!IECEE AD-001 ED1.7"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1565994122816822382
+  input: "!IECEE AD-003\tED1.2!IECEE AD-003 ED1.2"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2472886201249317834
+  input: "!IECEE AD-004\tED1.2!IECEE AD-004 ED1.2"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3359991348066178509
+  input: "!IECEE AD-005\tED1.1!IECEE AD-005 ED1.1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4048855527297139819
+  input: "!IECEE AD-007\tED1!IECEE AD-007 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4174455090624194780
+  input: "!IECEE AD-008\tED1!IECEE AD-008 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.234263919236195632
+  input: "!IECEE AD-008-F1\tED1!IECEE AD-008-F1 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.221735617153885315
+  input: "!IECEE AD-008-F2\tED1!IECEE AD-008-F2 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.151565357818746427
+  input: "!IECEE AD-009\tED1!IECEE AD-009 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4330897722400801152
+  input: "!IECEE AD-010\tED1!IECEE AD-010 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4133153744446837172
+  input: "!IECEE GD-2053\tED1.2!IECEE GD-2053 ED1.2"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3139714074519848416
+  input: "!IECEE GD-2053-F1\tED1.1!IECEE GD-2053-F1 ED1.1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2305928307683080071
+  input: "!IECEE GD-2053-F2\tED1.1!IECEE GD-2053-F2 ED1.1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4319733389065217659
+  input: "!IECEE GD-2065\tED1!IECEE GD-2065 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.21513984702193501
+  input: "!IECEE GD-2066\tED1!IECEE GD-2066 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1958681592577117544
+  input: "!IECEE GD-5015\tED1!IECEE GD-5015 ED1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4287344613122468515
+  input: "!IEC CABPUB01:2022-09, Ed. 1.1!IEC CAB PUB01:2022-09 ED1.1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3891778390802122106
+  input: "!IEC CA 01:2025-10, Ed. 5.0!IEC CA 01:2025-10 ED5.0"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.308306291396490232
+  input: "!IECEE 01-S:2025-03, Ed. 5.1!IECEE 01-S:2025-03 ED5.1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.3393976138451903268
+  input: "!IECEx 01-S:2025-04, Ed. 3.1!IECEx 01-S:2025-04 ED3.1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1965892010987714808
+  input: "!IECQ 01-S:2024-03, Ed. 3.0!IECQ 01-S:2024-03 ED3.0"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4548980571746868928
+  input: "!IECRE 01-S:2025-02 Ed. 5.1!IECRE 01-S:2025-02 ED5.1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2590882095242322962
+  input: "!IEC/DISH 60038-1!IEC 60038-1/DISH 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.370598912320747977
+  input: "!IEC DISH 60038-1!IEC 60038-1/DISH 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1630727910500045726
+  input: "!IEC DISH 60038-1:2020!IEC 60038-1:2020/DISH 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.767405707849934636
+  input: "!IEC DISH 60050-191!IEC 60050-191/DISH 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.692054906422482611
+  input: "!IEC CDISH 60050-191!IEC 60050-191/CDISH 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1303535917527882051
+  input: "!IEC DISH 60050-191:2014!IEC 60050-191:2014/DISH 1"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2588510554036524225
   input: IEC//// 62920:2017+AMD1:2021 CSV
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.4476f440391c
+- id: iec.debt.3974154138557948589
   input: ISO//IEC// 14763-6 ED1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.5e48e2d60e89
+- id: iec.debt.188220767979543552
   input: ISO//IEC// 30153 ED1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.59e46b70489b
+- id: iec.debt.388697105205893106
   input: ISO//IEC// 30208 ED1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.e776f5350659
+- id: iec.debt.3119940807430991638
   input: ISO//IEC// 40173 ED1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.218904d62c1c
+- id: iec.debt.4461966340221080552
   input: IEC//IEEE// 63195-2 ED2
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.d84198bd4c4d
+- id: iec.debt.1777736427030623725
   input: IEC//IEEE// 63195-3 ED1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.6d11f0cf9e5b
+- id: iec.debt.4184712824945578326
   input: IEC//IEEE// 63195-4 ED1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.69ae2ca75e89
+- id: iec.debt.1164129093504161014
   input: IEC//IEEE// 63480 ED1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.98c2bbea0ad3
+- id: iec.debt.102962180580101846
   input: IEC//IEEE/// PAS 62209-5 ED1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['' '', ''IEC'', ''ISO'', ''IEEE'', ''CIW'', ''SAE'', ''CIE'',
     ''ASME'', ''ASTM'', ''OECD'', ''HL7'', ''CEI'', ''UNDP'', [\x41-\x5a], [\x61-\x7a],
     [\x30-\x39], ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', '''
-- id: iec.debt.3f37b47520cc
+- id: iec.debt.3946489011130573985
   input: IECEE CAB-G01:2021-07
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x41-\x5a]] at line 1 char 10.'
-- id: iec.debt.ceffb7eb10a9
+- id: iec.debt.1158451302485728693
   input: IEC CAB-P01
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.bbb6c87c557a
+- id: iec.debt.956586128391366973
   input: IEC CAB-P02
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.3810a1cd52b4
+- id: iec.debt.3539752961592973152
   input: "IECEE OD-1000\t4.4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.65ffc4c95ab4
+- id: iec.debt.4145770891586195528
   input: "IECEE OD-2004\t3.8"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.237cb54d29ef
+- id: iec.debt.4503624149931167972
   input: "IECEE OD-2004-O\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.396ecb97d336
+- id: iec.debt.206155868469306552
   input: "IECEE OD-2004-R\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.aed5c867cecb
+- id: iec.debt.2231404749339017810
   input: "IECEE OD-2005-2\t1.6"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.94e884eaef17
+- id: iec.debt.105065788580044163
   input: "IECEE OD-2005-2\t1.7"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.ee8c15d0cd23
+- id: iec.debt.1234018256063473771
   input: "IECEE OD-2006\t4.8"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.a111a6c83972
+- id: iec.debt.74881709036773508
   input: "IECEE OD-2006\t4.9"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.5bd5a08db867
+- id: iec.debt.2641119419290461249
   input: "IECEE OD-2006-F1\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.9dabe87a8dd2
+- id: iec.debt.4220521758461956222
   input: "IECEE OD-2006-F2\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.5270dfde8d36
+- id: iec.debt.2504666881475836419
   input: "IECEE OD-2007\t4.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.45590a2464e7
+- id: iec.debt.1002609129315157699
   input: "IECEE OD-2007-F1\t1.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.d64043b0dde6
+- id: iec.debt.2369946197715521460
   input: "IECEE OD-2007-F2b\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.974e68b1c6b5
+- id: iec.debt.1038762727137551443
   input: "IECEE OD-2007-F3\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.862f0fedf887
+- id: iec.debt.1473979303986987038
   input: "IECEE OD-2011\t2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.32d19a989e7f
+- id: iec.debt.1240691073780829637
   input: "IECEE OD-2012\t2.7"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.c47c762b69ad
+- id: iec.debt.1724307020853574733
   input: "IECEE OD-2020\t4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.3988fa579f8b
+- id: iec.debt.2733385671070783936
   input: "IECEE OD-2020\t4.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.42c6f2d81fa1
+- id: iec.debt.1732953103137769364
   input: "IECEE OD-2020-F1\t1.7"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.8b5e27f6ce1f
+- id: iec.debt.716089607084459846
   input: "IECEE OD-2020-F1\t1.8"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.aa0b0e1e407f
+- id: iec.debt.2900366220360747193
   input: "IECEE OD-2020-F2\t2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.4f6f48fa76ab
+- id: iec.debt.887862866680075773
   input: "IECEE OD-2020-F2\t2.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.79ec9dd2cc66
+- id: iec.debt.3809627935766178363
   input: "IECEE OD-2020-F3\t1.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.0c47047681d4
+- id: iec.debt.50094802859739713
   input: "IECEE OD-2020-F3\t1.4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.ab14140e7f79
+- id: iec.debt.4169196438822465266
   input: "IECEE OD-2020-F4\t1.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.b4c880b144ef
+- id: iec.debt.2847487573337836239
   input: "IECEE OD-2020-F5\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.653ff9a9feac
+- id: iec.debt.2950920413010936232
   input: "IECEE OD-2020-F7\t2.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.e291e575faa1
+- id: iec.debt.1127180647715499457
   input: "IECEE OD-2020-F7\t2.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.fb33c7fe1a2c
+- id: iec.debt.602472537531374858
   input: "IECEE OD-2020-F8\t1.4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.59a174b811da
+- id: iec.debt.1056708416740549801
   input: "IECEE OD-2020-F8\t1.5"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.26ab43aa685d
+- id: iec.debt.3287823279995899177
   input: "IECEE OD-2021\t2.7"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.460f27da323b
+- id: iec.debt.1344814544719798432
   input: "IECEE OD-2021\t3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.dd8bda238aa5
+- id: iec.debt.3681471156442177209
   input: "IECEE OD-2024\t1.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.d2c1e6aad093
+- id: iec.debt.4572190183944025145
   input: "IECEE OD-2024-F1\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.004db0e6dbd3
+- id: iec.debt.1946628524583465342
   input: "IECEE OD-2026\t2.7"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.1f04546e301c
+- id: iec.debt.2251701016819044886
   input: "IECEE OD-2026\t2.8"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.30d73f6e0e84
+- id: iec.debt.1953454745308485932
   input: "IECEE OD-2026-F1\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.3a052dd20d3a
+- id: iec.debt.126258048929204624
   input: "IECEE OD-2033\t5.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.60ae49c97877
+- id: iec.debt.992837095628603010
   input: "IECEE OD-2033\t5.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.b61204f7604f
+- id: iec.debt.485609807353014846
   input: "IECEE OD-2034\t5.6"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.c09d47347355
+- id: iec.debt.2323295775099539007
   input: "IECEE OD-2034\t5.7"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.4fbd8621154d
+- id: iec.debt.1750545144510182089
   input: "IECEE OD-2034-F1\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.d285470b395c
+- id: iec.debt.2450341237313460116
   input: "IECEE OD-2037\t4.4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.bd094c4b5ffb
+- id: iec.debt.3658768847135361163
   input: "IECEE OD-2037-F1\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.28ac4c44829e
+- id: iec.debt.4204111939307159878
   input: "IECEE OD-2037-F2\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.01dde40b6e4c
+- id: iec.debt.2046938996190084277
   input: "IECEE OD-2037-F3\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.2484fc103b74
+- id: iec.debt.1779918073843738262
   input: "IECEE OD-2037-F3\t1.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.55568fa57911
+- id: iec.debt.802199987535272818
   input: "IECEE OD-2037-F4\t1.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.88a60b709587
+- id: iec.debt.650998159455157354
   input: "IECEE OD-2037-F5\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.1f4b3f6a474f
+- id: iec.debt.3456820087598697337
   input: "IECEE OD-2039\t2.4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.efa79d2642a0
+- id: iec.debt.4189540832240978148
   input: "IECEE OD-2043\t2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.623952a1f2a8
+- id: iec.debt.3771180361989735181
   input: "IECEE OD-2044\t2.5"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.d7e226cf905c
+- id: iec.debt.2619917933342233045
   input: "IECEE OD-2044-1\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.2a0116c75d73
+- id: iec.debt.3470142686507985478
   input: "IECEE OD-2045\t3.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.40ced8be7416
+- id: iec.debt.3550711427407507829
   input: "IECEE OD-2048\t1.13"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.0ab1075d075e
+- id: iec.debt.2791511714579189887
   input: "IECEE OD-2048\t1.14"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.35306e01e107
+- id: iec.debt.431420977383078321
   input: "IECEE OD-2048-F1\t1.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.21a9dd2dcb03
+- id: iec.debt.2031800587518214449
   input: "IECEE OD-2048-F2-2\t1.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.222a70f40631
+- id: iec.debt.4417892583563242229
   input: "IECEE OD-2048-F3-2\t1.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.67eb7524cc41
+- id: iec.debt.3687307795548793845
   input: "IECEE OD-2055\t2.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.1e473a842832
+- id: iec.debt.1899818910566999847
   input: "IECEE OD-2056\t2.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.17d01b4c21fa
+- id: iec.debt.2521874298988486402
   input: "IECEE OD-2059\t3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.9c1552d6ee0e
+- id: iec.debt.420291628503933793
   input: "IECEE OD-2061\t2.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.5c2792eb6a53
+- id: iec.debt.1932917821987095828
   input: "IECEE OD-2061\t2.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.73b08179a6c5
+- id: iec.debt.4304611229857951438
   input: "IECEE OD-2064\t2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.8c5dec01bc7b
+- id: iec.debt.1878892071000016980
   input: "IECEE OD-2067\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.371a599cd3cf
+- id: iec.debt.1749917434441897695
   input: "IECEE OD-5001\t3.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.a1c699f1ad39
+- id: iec.debt.2928482780654328522
   input: "IECEE OD-5001\t4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.c97945c5845a
+- id: iec.debt.2078986704606385387
   input: "IECEE OD-5001-F1\t2.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.b8bb5f00f3e1
+- id: iec.debt.62575378375905916
   input: "IECEE OD-5001-F1\t2.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.948ca279ee19
+- id: iec.debt.1845716583909540888
   input: "IECEE OD-5002\t4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.196fa3b435e7
+- id: iec.debt.4559744474580032913
   input: "IECEE OD-5002-F1\t2.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.10ef878dff00
+- id: iec.debt.1012962572705625915
   input: "IECEE OD-5002-F6\t2.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.40c3843d44dc
+- id: iec.debt.3620148239728110973
   input: "IECEE OD-5002-F7\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.acef100f3b51
+- id: iec.debt.664345686322395971
   input: "IECEE OD-5002-F8\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.7c4722e745ab
+- id: iec.debt.1399716472035075140
   input: "IECEE OD-5003\t2.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.82dba461d8f5
+- id: iec.debt.1643898665377287489
   input: "IECEE OD-5003-F1\t1.4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.8c1630795639
+- id: iec.debt.1922093578923232128
   input: "IECEE OD-5004\t4"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.7bf73a055b4b
+- id: iec.debt.4095994774199169008
   input: "IECEE OD-5004\t4.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.abbcf5624b54
+- id: iec.debt.2107459770932208914
   input: "IECEE OD-5010\t1.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.81b7b325b556
+- id: iec.debt.3076996556325220126
   input: "IECEE OD-5011\t2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.601a069842bf
+- id: iec.debt.3597891410424746510
   input: "IECEE OD-5012\t1.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.5c0fc9864e6a
+- id: iec.debt.1616990431280793778
   input: "IECEE OD-5013\t1.3"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.68020b194693
+- id: iec.debt.1412294142107685357
   input: "IECEE OD-5013\t2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.457542f86feb
+- id: iec.debt.1428722402209963316
   input: "IECEE OD-5014\t1.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.f6356b665d4a
+- id: iec.debt.2668991338700547033
   input: "IECEE OD-5015\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.221b9ffb5170
+- id: iec.debt.1141125331449952060
   input: "IECEE OD-6007\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.e1f2c6b91c00
+- id: iec.debt.2097947847537732648
   input: "IECEE OD-6007-F1\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.d787905e0d56
+- id: iec.debt.3006242865781674158
   input: "IECEE OD-6110\t2.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.99f92b8d9abe
+- id: iec.debt.3930014479803799456
   input: "IECEE OD-6110-F1\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.1103e61ecb35
+- id: iec.debt.1586013570421552089
   input: "IECEE OD-6120\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.b32fc794bd3d
+- id: iec.debt.2540216209824887241
   input: "IECEE OD-6120\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.0da0b8080814
+- id: iec.debt.220038354770941524
   input: "IECEE OD-6130\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.b7b30fd4a65e
+- id: iec.debt.976152280550080836
   input: "IECEE OD-6130\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.3707647d240a
+- id: iec.debt.4601332887826722074
   input: "IECEE OD-6140\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.55254e1eb562
+- id: iec.debt.4002748243022139038
   input: "IECEE OD-6150\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.04e878007f1c
+- id: iec.debt.2939312800022002574
   input: "IECEE OD-6150-F1\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.79f766680d88
+- id: iec.debt.1794578650390751
   input: "IECEE OD-6220\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.825e5f7be326
+- id: iec.debt.541317752691920155
   input: "IECEE OD-6220\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.c874b15f16d9
+- id: iec.debt.4178777619315006791
   input: "IECEE OD-6230\t1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.0e832a227c7f
+- id: iec.debt.2448164351058623066
   input: "IECEE OD-G-2003\t2.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.3f97b00f0387
+- id: iec.debt.3131445888506715057
   input: "IECEE OD-G-2041\t2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.56be655bdca6
+- id: iec.debt.561623009533672904
   input: "IECEE OD-G-2058\t1.2"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.e5c844b5dc41
+- id: iec.debt.1044292131006506139
   input: "IECEE OD-G-2060\t1.1"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''CISPR'', ''DIR'', ''VIM'', ''SYMBOL'',
+    ''Handbook'', ''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
     [\x41-\x5a]] at line 1 char 9.'
-- id: iec.debt.620163f1b769
-  input: IECEE AD 001:2024-06(en)
+- id: iec.debt.1703479294124967676
+  input: "!IECEE OD-2004:2024-06(en)!IECEE OD 2004:2024-06(en)"
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
-    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'',
-    ''('', '' '', ''(all parts)''] at line 1 char 10.'
-- id: iec.debt.d9aea3566bc2
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4304416787528977441
+  input: "!IECEE AD-001:2024-06(en)!IECEE AD 001:2024-06(en)"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.110134938193674776
+  input: "!IECEE OD-2020-F1:2025!IECEE OD 2020-F1:2025"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.4377267732672061467
+  input: "!IECEE OD-2010!IECEE OD 2010"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.2035991980488112932
+  input: "!IECEE OD-2010:2023-06(en)!IECEE OD 2010:2023-06(en)"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''PREDTR'', ''PRECD'', ''PREPNW'', ''prePNW'', ''PWI'', ''PNW'',
+    ''IECQ OD'', ''IECQ CS'', ''IEC CAB'', ''IEC CA'', ''IEC ACEE'', ''IEC WT'', ''IECRE'',
+    ''CISPR'', ''IECEE'', ''IECEx'', ''IECQ'', ''IEC'
+- id: iec.debt.1123904230597926586
   input: IEC CAB-P01:2023-04, Ed. 2.0
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.96e11b131d19
+- id: iec.debt.1801245712643716379
   input: IEC CAB-P01:2023-04, Ed. 2.0 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.fe58a261261b
+- id: iec.debt.2253503655809344597
   input: IEC CAB-P02:2021-07, Ed. 1.1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.732f6a6c5947
+- id: iec.debt.3915423702379685204
   input: IEC CAB-P02:2021-07, Ed. 1.1 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.38abb80fce57
+- id: iec.debt.2234027915566615900
   input: IEC CAB-G01:2025-02, Ed. 2.1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.e4d592e2c361
+- id: iec.debt.779915553300521440
   input: IEC CAB-G01:2025-02, Ed. 2.1 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.3d05be40a717
+- id: iec.debt.1793586184402089067
   input: IEC CAB-G02:2022-09, Ed. 1.1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.21ab6afa3f2a
+- id: iec.debt.2708832103598179562
   input: IEC CAB-G02:2022-09, Ed. 1.1 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.ddc08ca600a8
+- id: iec.debt.838011355688717896
   input: IEC CABPUB01:2022-09, Ed. 1.1 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 30.'
-- id: iec.debt.8636d8c58908
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 30.'
+- id: iec.debt.2753048442346021512
   input: IEC CAB-PM01:2022-09, Ed. 2.1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.99e59943d5e3
+- id: iec.debt.3795958743232106463
   input: IEC CAB-PM01:2022-09, Ed. 2.1 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.03f6dd304324
+- id: iec.debt.2079623353824110717
   input: IEC CAB Vademecum:2022-09, Ed. 2.1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x41-\x5a]] at line 1 char 10.'
-- id: iec.debt.388a6babb1df
+- id: iec.debt.2648504217875248606
   input: IEC CAB Vademecum:2022-09, Ed. 2.1 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x41-\x5a]] at line 1 char 10.'
-- id: iec.debt.b6384915152f
+- id: iec.debt.4451673930221947654
   input: IEC CAB-RMG01:2022-09, Ed. 1.1
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.d995f7e0a9d5
+- id: iec.debt.207403355096535040
   input: IEC CAB-RMG01:2022-09, Ed. 1.1 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', '' '', ''FPDAM'', ''PDAM'', ''FDAM'', ''DAM'', ''Technology
     and Market Outlook Paper'', ''Technology Report'', ''Trend Report'', ''White Paper'',
     ''ANW Guide'', ''PRF Guide'', ''PWI Gu'
-- id: iec.debt.8ad5fc5c64d2
+- id: iec.debt.3108029196008747641
   input: IEC CA 01:2025-10, Ed. 5.0 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 27.'
-- id: iec.debt.763d9c470185
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 27.'
+- id: iec.debt.1063814881024325327
   input: IECEE 01-S:2025-03, Ed. 5.1 Redline Version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 28.'
-- id: iec.debt.850dfadd20bf
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 28.'
+- id: iec.debt.2904099398340249165
   input: IECEx 01-S:2022-05, Ed. 2.2 Redline Version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 28.'
-- id: iec.debt.af516d8f9189
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 28.'
+- id: iec.debt.72882788455331464
   input: IECQ 01-S:2024-03, Ed. 3.0 Redline Version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 27.'
-- id: iec.debt.bec31cf50150
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 27.'
+- id: iec.debt.389966218156458343
   input: IECRE 01-S:2025-02, Ed. 5.1 Redline version
   expect:
     error:
-      code: unclassified
+      code: parse_failed
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''('', ''/'', ''(all parts)'']
-    at line 1 char 28.'
-- id: iec.debt.89c853428c42
-  input: IEC 60050-802/COR1/FRAGC1 ED1
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], ''(all parts)''] at line 1 char 26.'
+    expected one of [''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''('', ''/'',
+    ''(all parts)''] at line 1 char 28.'

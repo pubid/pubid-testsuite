@@ -1,5 +1,5 @@
 ---
-- id: bsi_pfs.published_document.0698
+- id: bsi_pfs.published_document.0001
   identifier:
     _type: pubid:bsi:published-document
     number: '0017'
@@ -29,7 +29,7 @@
     human: PD 0017:2001
     urn: urn:bsi:bs:0017:2001:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0699
+- id: bsi_pfs.published_document.0002
   identifier:
     _type: pubid:bsi:published-document
     number: '2777'
@@ -59,7 +59,7 @@
     human: PD 2777:1977
     urn: urn:bsi:bs:2777:1977:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0700
+- id: bsi_pfs.published_document.0003
   identifier:
     _type: pubid:bsi:published-document
     number: '4845'
@@ -89,7 +89,98 @@
     human: PD 4845:1977
     urn: urn:bsi:bs:4845:1977:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0702
+- id: bsi_pfs.published_document.0004
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '5500'
+        year: '2006'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '5500'
+      year: '2006'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      base:
+        _type: pubid:bsi:published-document
+        number: '5500'
+        year: '2006'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+      year: '2008'
+  representations:
+    human: PD 5500:2006+A3:2008
+    urn: urn:bsi:bs:5500:2006:pd:stage.published:amd:3:2008
+  style: v3
+- id: bsi_pfs.published_document.0005
   identifier:
     _type: pubid:bsi:published-document
     number: '5686'
@@ -119,7 +210,7 @@
     human: PD 5686:1978
     urn: urn:bsi:bs:5686:1978:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0703
+- id: bsi_pfs.published_document.0006
   identifier:
     _type: pubid:bsi:published-document
     number: '572'
@@ -149,7 +240,7 @@
     human: PD 572:1946
     urn: urn:bsi:bs:572:1946:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0704
+- id: bsi_pfs.published_document.0007
   identifier:
     _type: pubid:bsi:published-document
     number: '5730'
@@ -178,7 +269,7 @@
     human: PD 5730
     urn: urn:bsi:bs:5730:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0705
+- id: bsi_pfs.published_document.0008
   identifier:
     _type: pubid:bsi:published-document
     number: '5952'
@@ -208,7 +299,7 @@
     human: PD 5952:1966
     urn: urn:bsi:bs:5952:1966:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0706
+- id: bsi_pfs.published_document.0009
   identifier:
     _type: pubid:bsi:published-document
     number: '6007'
@@ -238,7 +329,7 @@
     human: PD 6007:1967
     urn: urn:bsi:bs:6007:1967:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0707
+- id: bsi_pfs.published_document.0010
   identifier:
     _type: pubid:bsi:published-document
     number: '6112'
@@ -268,7 +359,7 @@
     human: PD 6112:1967
     urn: urn:bsi:bs:6112:1967:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0708
+- id: bsi_pfs.published_document.0011
   identifier:
     _type: pubid:bsi:published-document
     number: '6166'
@@ -297,7 +388,7 @@
     human: PD 6166
     urn: urn:bsi:bs:6166:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0709
+- id: bsi_pfs.published_document.0012
   identifier:
     _type: pubid:bsi:published-document
     number: '6290'
@@ -327,7 +418,7 @@
     human: PD 6290:1967
     urn: urn:bsi:bs:6290:1967:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0710
+- id: bsi_pfs.published_document.0013
   identifier:
     _type: pubid:bsi:published-document
     number: '6423'
@@ -357,7 +448,7 @@
     human: PD 6423:1968
     urn: urn:bsi:bs:6423:1968:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0711
+- id: bsi_pfs.published_document.0014
   identifier:
     _type: pubid:bsi:published-document
     number: '6430'
@@ -387,7 +478,7 @@
     human: PD 6430:1969
     urn: urn:bsi:bs:6430:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0712
+- id: bsi_pfs.published_document.0015
   identifier:
     _type: pubid:bsi:published-document
     number: '6431'
@@ -417,7 +508,7 @@
     human: PD 6431:1969
     urn: urn:bsi:bs:6431:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0713
+- id: bsi_pfs.published_document.0016
   identifier:
     _type: pubid:bsi:published-document
     number: '6432'
@@ -448,7 +539,7 @@
     human: PD 6432-2:1969
     urn: urn:bsi:bs:6432:-2:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0714
+- id: bsi_pfs.published_document.0017
   identifier:
     _type: pubid:bsi:published-document
     number: '6433'
@@ -478,7 +569,7 @@
     human: PD 6433:1969
     urn: urn:bsi:bs:6433:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0715
+- id: bsi_pfs.published_document.0018
   identifier:
     _type: pubid:bsi:published-document
     number: '6434'
@@ -508,7 +599,7 @@
     human: PD 6434:1969
     urn: urn:bsi:bs:6434:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0716
+- id: bsi_pfs.published_document.0019
   identifier:
     _type: pubid:bsi:published-document
     number: '6437'
@@ -538,7 +629,7 @@
     human: PD 6437:1969
     urn: urn:bsi:bs:6437:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0717
+- id: bsi_pfs.published_document.0020
   identifier:
     _type: pubid:bsi:published-document
     number: '6438'
@@ -568,7 +659,7 @@
     human: PD 6438:1969
     urn: urn:bsi:bs:6438:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0718
+- id: bsi_pfs.published_document.0021
   identifier:
     _type: pubid:bsi:published-document
     number: '6439'
@@ -598,7 +689,7 @@
     human: PD 6439:1969
     urn: urn:bsi:bs:6439:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0719
+- id: bsi_pfs.published_document.0022
   identifier:
     _type: pubid:bsi:published-document
     number: '6446'
@@ -628,7 +719,7 @@
     human: PD 6446:1970
     urn: urn:bsi:bs:6446:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0720
+- id: bsi_pfs.published_document.0023
   identifier:
     _type: pubid:bsi:published-document
     number: '6451'
@@ -658,7 +749,7 @@
     human: PD 6451:1970
     urn: urn:bsi:bs:6451:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0721
+- id: bsi_pfs.published_document.0024
   identifier:
     _type: pubid:bsi:published-document
     number: '6453'
@@ -688,7 +779,7 @@
     human: PD 6453:1970
     urn: urn:bsi:bs:6453:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0722
+- id: bsi_pfs.published_document.0025
   identifier:
     _type: pubid:bsi:published-document
     number: '6455'
@@ -718,7 +809,7 @@
     human: PD 6455:1970
     urn: urn:bsi:bs:6455:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0723
+- id: bsi_pfs.published_document.0026
   identifier:
     _type: pubid:bsi:published-document
     number: '6457'
@@ -748,7 +839,7 @@
     human: PD 6457:1970
     urn: urn:bsi:bs:6457:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0724
+- id: bsi_pfs.published_document.0027
   identifier:
     _type: pubid:bsi:published-document
     number: '6459'
@@ -778,7 +869,7 @@
     human: PD 6459:1971
     urn: urn:bsi:bs:6459:1971:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0725
+- id: bsi_pfs.published_document.0028
   identifier:
     _type: pubid:bsi:published-document
     number: '6461'
@@ -809,7 +900,7 @@
     human: PD 6461-2:1980
     urn: urn:bsi:bs:6461:-2:1980:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0726
+- id: bsi_pfs.published_document.0029
   identifier:
     _type: pubid:bsi:published-document
     number: '6462'
@@ -839,7 +930,7 @@
     human: PD 6462:1972
     urn: urn:bsi:bs:6462:1972:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0727
+- id: bsi_pfs.published_document.0030
   identifier:
     _type: pubid:bsi:published-document
     number: '6467'
@@ -869,7 +960,7 @@
     human: PD 6467:1972
     urn: urn:bsi:bs:6467:1972:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0728
+- id: bsi_pfs.published_document.0031
   identifier:
     _type: pubid:bsi:published-document
     number: '6470'
@@ -899,7 +990,7 @@
     human: PD 6470:1981
     urn: urn:bsi:bs:6470:1981:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0729
+- id: bsi_pfs.published_document.0032
   identifier:
     _type: pubid:bsi:published-document
     number: '6472'
@@ -929,7 +1020,7 @@
     human: PD 6472:1974
     urn: urn:bsi:bs:6472:1974:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0730
+- id: bsi_pfs.published_document.0033
   identifier:
     _type: pubid:bsi:published-document
     number: '6474'
@@ -959,7 +1050,7 @@
     human: PD 6474:1976
     urn: urn:bsi:bs:6474:1976:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0731
+- id: bsi_pfs.published_document.0034
   identifier:
     _type: pubid:bsi:published-document
     number: '6476'
@@ -989,7 +1080,7 @@
     human: PD 6476:1976
     urn: urn:bsi:bs:6476:1976:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0732
+- id: bsi_pfs.published_document.0035
   identifier:
     _type: pubid:bsi:published-document
     number: '6481'
@@ -1019,7 +1110,7 @@
     human: PD 6481:1977
     urn: urn:bsi:bs:6481:1977:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0733
+- id: bsi_pfs.published_document.0036
   identifier:
     _type: pubid:bsi:published-document
     number: 6481C
@@ -1049,7 +1140,7 @@
     human: PD 6481C:1977
     urn: urn:bsi:bs:6481C:1977:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0734
+- id: bsi_pfs.published_document.0037
   identifier:
     _type: pubid:bsi:published-document
     number: '6482'
@@ -1079,7 +1170,7 @@
     human: PD 6482:1983
     urn: urn:bsi:bs:6482:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0735
+- id: bsi_pfs.published_document.0038
   identifier:
     _type: pubid:bsi:published-document
     number: '6483'
@@ -1109,7 +1200,7 @@
     human: PD 6483:1978
     urn: urn:bsi:bs:6483:1978:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0736
+- id: bsi_pfs.published_document.0039
   identifier:
     _type: pubid:bsi:published-document
     number: '6484'
@@ -1139,7 +1230,7 @@
     human: PD 6484:1979
     urn: urn:bsi:bs:6484:1979:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0737
+- id: bsi_pfs.published_document.0040
   identifier:
     _type: pubid:bsi:published-document
     number: '6487'
@@ -1169,7 +1260,7 @@
     human: PD 6487:1979
     urn: urn:bsi:bs:6487:1979:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0738
+- id: bsi_pfs.published_document.0041
   identifier:
     _type: pubid:bsi:published-document
     number: '6488'
@@ -1199,7 +1290,7 @@
     human: PD 6488:1979
     urn: urn:bsi:bs:6488:1979:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0739
+- id: bsi_pfs.published_document.0042
   identifier:
     _type: pubid:bsi:published-document
     number: '6489'
@@ -1229,7 +1320,7 @@
     human: PD 6489:1980
     urn: urn:bsi:bs:6489:1980:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0740
+- id: bsi_pfs.published_document.0043
   identifier:
     _type: pubid:bsi:published-document
     number: '6490'
@@ -1259,7 +1350,7 @@
     human: PD 6490:1980
     urn: urn:bsi:bs:6490:1980:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0741
+- id: bsi_pfs.published_document.0044
   identifier:
     _type: pubid:bsi:published-document
     number: '6494'
@@ -1289,7 +1380,7 @@
     human: PD 6494:1980
     urn: urn:bsi:bs:6494:1980:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0742
+- id: bsi_pfs.published_document.0045
   identifier:
     _type: pubid:bsi:published-document
     number: '6495'
@@ -1319,7 +1410,7 @@
     human: PD 6495:1983
     urn: urn:bsi:bs:6495:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0743
+- id: bsi_pfs.published_document.0046
   identifier:
     _type: pubid:bsi:published-document
     number: '6496'
@@ -1349,7 +1440,7 @@
     human: PD 6496:1981
     urn: urn:bsi:bs:6496:1981:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0744
+- id: bsi_pfs.published_document.0047
   identifier:
     _type: pubid:bsi:published-document
     number: '6497'
@@ -1379,7 +1470,7 @@
     human: PD 6497:1982
     urn: urn:bsi:bs:6497:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0745
+- id: bsi_pfs.published_document.0048
   identifier:
     _type: pubid:bsi:published-document
     number: '6498'
@@ -1409,7 +1500,7 @@
     human: PD 6498:1981
     urn: urn:bsi:bs:6498:1981:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0746
+- id: bsi_pfs.published_document.0049
   identifier:
     _type: pubid:bsi:published-document
     number: '6499'
@@ -1439,7 +1530,7 @@
     human: PD 6499:1981
     urn: urn:bsi:bs:6499:1981:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0747
+- id: bsi_pfs.published_document.0050
   identifier:
     _type: pubid:bsi:published-document
     number: '6500'
@@ -1469,7 +1560,7 @@
     human: PD 6500:1984
     urn: urn:bsi:bs:6500:1984:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0748
+- id: bsi_pfs.published_document.0051
   identifier:
     _type: pubid:bsi:published-document
     number: '6500'
@@ -1499,7 +1590,7 @@
     human: PD 6500:1986
     urn: urn:bsi:bs:6500:1986:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0749
+- id: bsi_pfs.published_document.0052
   identifier:
     _type: pubid:bsi:published-document
     number: '6501'
@@ -1530,7 +1621,7 @@
     human: PD 6501-1:1982
     urn: urn:bsi:bs:6501:-1:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0750
+- id: bsi_pfs.published_document.0053
   identifier:
     _type: pubid:bsi:published-document
     number: '6501'
@@ -1561,7 +1652,7 @@
     human: PD 6501-2:1984
     urn: urn:bsi:bs:6501:-2:1984:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0751
+- id: bsi_pfs.published_document.0054
   identifier:
     _type: pubid:bsi:published-document
     number: '6502'
@@ -1591,7 +1682,7 @@
     human: PD 6502:1982
     urn: urn:bsi:bs:6502:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0752
+- id: bsi_pfs.published_document.0055
   identifier:
     _type: pubid:bsi:published-document
     number: '6503'
@@ -1621,7 +1712,7 @@
     human: PD 6503:1982
     urn: urn:bsi:bs:6503:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0753
+- id: bsi_pfs.published_document.0056
   identifier:
     _type: pubid:bsi:published-document
     number: '6504'
@@ -1651,7 +1742,7 @@
     human: PD 6504:1983
     urn: urn:bsi:bs:6504:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0754
+- id: bsi_pfs.published_document.0057
   identifier:
     _type: pubid:bsi:published-document
     number: '6505'
@@ -1681,7 +1772,7 @@
     human: PD 6505:1982
     urn: urn:bsi:bs:6505:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0755
+- id: bsi_pfs.published_document.0058
   identifier:
     _type: pubid:bsi:published-document
     number: '6506'
@@ -1711,7 +1802,7 @@
     human: PD 6506:1982
     urn: urn:bsi:bs:6506:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0756
+- id: bsi_pfs.published_document.0059
   identifier:
     _type: pubid:bsi:published-document
     number: '6507'
@@ -1741,7 +1832,7 @@
     human: PD 6507:1982
     urn: urn:bsi:bs:6507:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0757
+- id: bsi_pfs.published_document.0060
   identifier:
     _type: pubid:bsi:published-document
     number: '6510'
@@ -1771,7 +1862,7 @@
     human: PD 6510:1983
     urn: urn:bsi:bs:6510:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0758
+- id: bsi_pfs.published_document.0061
   identifier:
     _type: pubid:bsi:published-document
     number: '6534'
@@ -1801,7 +1892,7 @@
     human: PD 6534:1993
     urn: urn:bsi:bs:6534:1993:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0759
+- id: bsi_pfs.published_document.0062
   identifier:
     _type: pubid:bsi:published-document
     number: '6539'
@@ -1831,7 +1922,7 @@
     human: PD 6539:1994
     urn: urn:bsi:bs:6539:1994:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0760
+- id: bsi_pfs.published_document.0063
   identifier:
     _type: pubid:bsi:published-document
     number: '6560'
@@ -1861,7 +1952,7 @@
     human: PD 6560:1992
     urn: urn:bsi:bs:6560:1992:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0761
+- id: bsi_pfs.published_document.0064
   identifier:
     _type: pubid:bsi:published-document
     number: '6561'
@@ -1891,7 +1982,7 @@
     human: PD 6561:1992
     urn: urn:bsi:bs:6561:1992:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0762
+- id: bsi_pfs.published_document.0065
   identifier:
     _type: pubid:bsi:published-document
     number: '6566'
@@ -1921,7 +2012,7 @@
     human: PD 6566:1992
     urn: urn:bsi:bs:6566:1992:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0763
+- id: bsi_pfs.published_document.0066
   identifier:
     _type: pubid:bsi:published-document
     number: '6567'
@@ -1951,7 +2042,7 @@
     human: PD 6567:1992
     urn: urn:bsi:bs:6567:1992:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0764
+- id: bsi_pfs.published_document.0067
   identifier:
     _type: pubid:bsi:published-document
     number: '6610'
@@ -1981,7 +2072,7 @@
     human: PD 6610:1997
     urn: urn:bsi:bs:6610:1997:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0765
+- id: bsi_pfs.published_document.0068
   identifier:
     _type: pubid:bsi:published-document
     number: '6634'
@@ -2012,7 +2103,7 @@
     human: PD 6634-6:1999
     urn: urn:bsi:bs:6634:-6:1999:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0766
+- id: bsi_pfs.published_document.0069
   identifier:
     _type: pubid:bsi:published-document
     number: '6662'
@@ -2042,7 +2133,7 @@
     human: PD 6662:2000
     urn: urn:bsi:bs:6662:2000:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0767
+- id: bsi_pfs.published_document.0070
   identifier:
     _type: pubid:bsi:published-document
     number: '7300'
@@ -2072,7 +2163,7 @@
     human: PD 7300:1979
     urn: urn:bsi:bs:7300:1979:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0768
+- id: bsi_pfs.published_document.0071
   identifier:
     _type: pubid:bsi:published-document
     number: '7304'
@@ -2102,7 +2193,7 @@
     human: PD 7304:1982
     urn: urn:bsi:bs:7304:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0769
+- id: bsi_pfs.published_document.0072
   identifier:
     _type: pubid:bsi:published-document
     number: '7305'
@@ -2132,7 +2223,7 @@
     human: PD 7305:1983
     urn: urn:bsi:bs:7305:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0770
+- id: bsi_pfs.published_document.0073
   identifier:
     _type: pubid:bsi:published-document
     number: '7777'
@@ -2162,7 +2253,7 @@
     human: PD 7777:2000
     urn: urn:bsi:bs:7777:2000:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0771
+- id: bsi_pfs.published_document.0074
   identifier:
     _type: pubid:bsi:published-document
     number: '7974'
@@ -2193,7 +2284,195 @@
     human: PD 7974-4:2003
     urn: urn:bsi:bs:7974:-4:2003:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0774
+- id: bsi_pfs.published_document.0075
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '8010'
+        part: '1'
+        year: '2015'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '8010'
+      part: '1'
+      year: '2015'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:published-document
+        number: '8010'
+        part: '1'
+        year: '2015'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+      year: '2016'
+  representations:
+    human: PD 8010-1:2015+A1:2016
+    urn: urn:bsi:bs:8010:-1:2015:pd:stage.published:amd:1:2016
+  style: v3
+- id: bsi_pfs.published_document.0076
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '8010'
+        part: '2'
+        year: '2015'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '8010'
+      part: '2'
+      year: '2015'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:published-document
+        number: '8010'
+        part: '2'
+        year: '2015'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+      year: '2016'
+  representations:
+    human: PD 8010-2:2015+A1:2016
+    urn: urn:bsi:bs:8010:-2:2015:pd:stage.published:amd:1:2016
+  style: v3
+- id: bsi_pfs.published_document.0077
   identifier:
     _type: pubid:bsi:published-document
     number: '970'
@@ -2222,4 +2501,1095 @@
   representations:
     human: PD 970:2005
     urn: urn:bsi:bs:970:2005:pd:stage.published
+  style: v3
+- id: bsi_pfs.published_document.0078
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      publisher: CEN
+      adopted:
+        _type: pubid:iso:technical-report
+        number: '52019'
+        part: '2'
+        year: '2017'
+  representations:
+    human: PD CEN ISO/TR 52019-2:2017
+    urn: urn:bsi:pd:52019:-2:2017
+  style: v3
+- id: bsi_pfs.published_document.0079
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-report
+      number: '16931'
+      part: '6'
+      year: '2017'
+      publisher: CEN
+  representations:
+    human: PD CEN/TR 16931-6:2017
+    urn: urn:bsi:pd:16931:-6:2017
+  style: v3
+- id: bsi_pfs.published_document.0080
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-report
+      number: '16953'
+      year: '2017'
+      publisher: CEN
+  representations:
+    human: PD CEN/TR 16953:2017
+    urn: urn:bsi:pd:16953:2017
+  style: v3
+- id: bsi_pfs.published_document.0081
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '15531'
+      part: '7'
+      year: '2025'
+      publisher: CEN
+  representations:
+    human: PD CEN/TS 15531-7:2025
+    urn: urn:bsi:pd:15531:-7:2025
+  style: v3
+- id: bsi_pfs.published_document.0082
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '16614'
+      part: '6'
+      year: '2024'
+      publisher: CEN
+  representations:
+    human: PD CEN/TS 16614-6:2024
+    urn: urn:bsi:pd:16614:-6:2024
+  style: v3
+- id: bsi_pfs.published_document.0083
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '16731'
+      year: '2014'
+      publisher: CEN
+  representations:
+    human: PD CEN/TS 16731:2014
+    urn: urn:bsi:pd:16731:2014
+  style: v3
+- id: bsi_pfs.published_document.0084
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '16931'
+      part: 3-3
+      year: '2017'
+      publisher: CEN
+  representations:
+    human: PD CEN/TS 16931-3-3:2017
+    urn: urn:bsi:pd:16931:-3-3:2017
+  style: v3
+- id: bsi_pfs.published_document.0085
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '16931'
+      part: 3-4
+      year: '2017'
+      publisher: CEN
+  representations:
+    human: PD CEN/TS 16931-3-4:2017
+    urn: urn:bsi:pd:16931:-3-4:2017
+  style: v3
+- id: bsi_pfs.published_document.0086
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      publisher: CLC
+      adopted:
+        _type: pubid:iec:technical-specification
+        number: '62271'
+        part: '314'
+        year: '2025'
+  representations:
+    human: PD CLC IEC TS 62271-314:2025
+    urn: urn:bsi:pd:62271:-314:2025
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD CLC IEC/TS 62271-314:2025
+    style: v3
+- id: bsi_pfs.published_document.0087
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-report
+      number: '50480'
+      year: '2011'
+      publisher: CLC
+  representations:
+    human: PD CLC/TR 50480:2011
+    urn: urn:bsi:pd:50480:2011
+  style: v3
+- id: bsi_pfs.published_document.0088
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '50539'
+      part: '12'
+      year: '2013'
+      publisher: CLC
+  representations:
+    human: PD CLC/TS 50539-12:2013
+    urn: urn:bsi:pd:50539:-12:2013
+  style: v3
+- id: bsi_pfs.published_document.0089
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '50625'
+      part: 3-5
+      year: '2017'
+      publisher: CLC
+  representations:
+    human: PD CLC/TS 50625-3-5:2017
+    urn: urn:bsi:pd:50625:-3-5:2017
+  style: v3
+- id: bsi_pfs.published_document.0090
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '51643'
+      part: '32'
+      year: '2020'
+      publisher: CLC
+  representations:
+    human: PD CLC/TS 51643-32:2020
+    urn: urn:bsi:pd:51643:-32:2020
+  style: v3
+- id: bsi_pfs.published_document.0091
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '10313'
+      year: '2000'
+  representations:
+    human: PD CR 10313:2000
+    urn: urn:bsi:pd:10313:2000
+  style: v3
+- id: bsi_pfs.published_document.0092
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '12660'
+      year: '1999'
+  representations:
+    human: PD CR 12660:1999
+    urn: urn:bsi:pd:12660:1999
+  style: v3
+- id: bsi_pfs.published_document.0093
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '12953'
+      part: '14'
+      year: '2002'
+  representations:
+    human: PD CR 12953-14:2002
+    urn: urn:bsi:pd:12953:-14:2002
+  style: v3
+- id: bsi_pfs.published_document.0094
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13425'
+      year: '1999'
+  representations:
+    human: PD CR 13425:1999
+    urn: urn:bsi:pd:13425:1999
+  style: v3
+- id: bsi_pfs.published_document.0095
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13426'
+      year: '1999'
+  representations:
+    human: PD CR 13426:1999
+    urn: urn:bsi:pd:13426:1999
+  style: v3
+- id: bsi_pfs.published_document.0096
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13436'
+      year: '1999'
+  representations:
+    human: PD CR 13436:1999
+    urn: urn:bsi:pd:13436:1999
+  style: v3
+- id: bsi_pfs.published_document.0097
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13445'
+      part: '7'
+      year: '2002'
+  representations:
+    human: PD CR 13445-7:2002
+    urn: urn:bsi:pd:13445:-7:2002
+  style: v3
+- id: bsi_pfs.published_document.0098
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13455'
+      year: '1999'
+  representations:
+    human: PD CR 13455:1999
+    urn: urn:bsi:pd:13455:1999
+  style: v3
+- id: bsi_pfs.published_document.0099
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13456'
+      year: '1999'
+  representations:
+    human: PD CR 13456:1999
+    urn: urn:bsi:pd:13456:1999
+  style: v3
+- id: bsi_pfs.published_document.0100
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13576'
+      year: '1999'
+  representations:
+    human: PD CR 13576:1999
+    urn: urn:bsi:pd:13576:1999
+  style: v3
+- id: bsi_pfs.published_document.0101
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13686'
+      year: '2001'
+  representations:
+    human: PD CR 13686:2001
+    urn: urn:bsi:pd:13686:2001
+  style: v3
+- id: bsi_pfs.published_document.0102
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13694'
+      year: '1999'
+  representations:
+    human: PD CR 13694:1999
+    urn: urn:bsi:pd:13694:1999
+  style: v3
+- id: bsi_pfs.published_document.0103
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13695'
+      part: '1'
+      year: '2000'
+  representations:
+    human: PD CR 13695-1:2000
+    urn: urn:bsi:pd:13695:-1:2000
+  style: v3
+- id: bsi_pfs.published_document.0104
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13933'
+      year: '2000'
+  representations:
+    human: PD CR 13933:2000
+    urn: urn:bsi:pd:13933:2000
+  style: v3
+- id: bsi_pfs.published_document.0105
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '13935'
+      year: '2000'
+  representations:
+    human: PD CR 13935:2000
+    urn: urn:bsi:pd:13935:2000
+  style: v3
+- id: bsi_pfs.published_document.0106
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '14269'
+      year: '2001'
+  representations:
+    human: PD CR 14269:2001
+    urn: urn:bsi:pd:14269:2001
+  style: v3
+- id: bsi_pfs.published_document.0107
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '14311'
+      year: '2002'
+  representations:
+    human: PD CR 14311:2002
+    urn: urn:bsi:pd:14311:2002
+  style: v3
+- id: bsi_pfs.published_document.0108
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '14376'
+      year: '2002'
+  representations:
+    human: PD CR 14376:2002
+    urn: urn:bsi:pd:14376:2002
+  style: v3
+- id: bsi_pfs.published_document.0109
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '14378'
+      year: '2002'
+  representations:
+    human: PD CR 14378:2002
+    urn: urn:bsi:pd:14378:2002
+  style: v3
+- id: bsi_pfs.published_document.0110
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '1750'
+      year: '1999'
+  representations:
+    human: PD CR 1750:1999
+    urn: urn:bsi:pd:1750:1999
+  style: v3
+- id: bsi_pfs.published_document.0111
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '1752'
+      year: '1999'
+  representations:
+    human: PD CR 1752:1999
+    urn: urn:bsi:pd:1752:1999
+  style: v3
+- id: bsi_pfs.published_document.0112
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:cen-report
+      number: '954'
+      part: '100'
+      year: '1999'
+  representations:
+    human: PD CR 954-100:1999
+    urn: urn:bsi:pd:954:-100:1999
+  style: v3
+- id: bsi_pfs.published_document.0113
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      publisher: CR
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13434'
+        year: '1999'
+  representations:
+    human: PD CR ISO 13434:1999
+    urn: urn:bsi:pd:13434:1999
+  style: v3
+- id: bsi_pfs.published_document.0114
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:european-specification
+      number: '59008'
+      part: '1'
+      year: '2000'
+  representations:
+    human: PD ES 59008-1:2000
+    urn: urn:bsi:pd:59008:-1:2000
+  style: v3
+- id: bsi_pfs.published_document.0115
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:european-specification
+      number: '59008'
+      part: 6-1
+      year: '1999'
+  representations:
+    human: PD ES 59008-6-1:1999
+    urn: urn:bsi:pd:59008:-6-1:1999
+  style: v3
+- id: bsi_pfs.published_document.0116
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:guide
+      number: '115'
+      year: '2021'
+  representations:
+    human: PD IEC GUIDE 115:2021
+    urn: urn:bsi:pd:115:2021
+  style: v3
+- id: bsi_pfs.published_document.0117
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '62883'
+      year: '2014'
+  representations:
+    human: PD IEC PAS 62883:2014
+    urn: urn:bsi:pd:62883:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/PAS 62883:2014
+    style: v3
+- id: bsi_pfs.published_document.0118
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '63256'
+      year: '2020'
+  representations:
+    human: PD IEC PAS 63256:2020
+    urn: urn:bsi:pd:63256:2020
+  style: v3
+- id: bsi_pfs.published_document.0119
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '60695'
+      part: '7'
+      subpart: '3'
+      year: '1998'
+  representations:
+    human: PD IEC TR 60695-7-3:1998
+    urn: urn:bsi:pd:60695:-7:-3:1998
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TR 60695-7-3:1998
+    style: v3
+- id: bsi_pfs.published_document.0120
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '61911'
+      year: '1999'
+  representations:
+    human: PD IEC TR 61911:1999
+    urn: urn:bsi:pd:61911:1999
+  style: v3
+- id: bsi_pfs.published_document.0121
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '62907'
+      year: '2014'
+  representations:
+    human: PD IEC TR 62907:2014
+    urn: urn:bsi:pd:62907:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TR 62907:2014
+    style: v3
+- id: bsi_pfs.published_document.0122
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '63051'
+      year: '2017'
+  representations:
+    human: PD IEC TR 63051:2017
+    urn: urn:bsi:pd:63051:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TR 63051:2017
+    style: v3
+- id: bsi_pfs.published_document.0123
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '63097'
+      year: '2017'
+  representations:
+    human: PD IEC TR 63097:2017
+    urn: urn:bsi:pd:63097:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TR 63097:2017
+    style: v3
+- id: bsi_pfs.published_document.0124
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '63400'
+      year: '2025'
+  representations:
+    human: PD IEC TR 63400:2025
+    urn: urn:bsi:pd:63400:2025
+  style: v3
+- id: bsi_pfs.published_document.0125
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '60318'
+      part: '7'
+      year: '2017'
+  representations:
+    human: PD IEC TS 60318-7:2017
+    urn: urn:bsi:pd:60318:-7:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TS 60318-7:2017
+    style: v3
+- id: bsi_pfs.published_document.0126
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '60479'
+      part: '2'
+      year: '2017'
+  representations:
+    human: PD IEC TS 60479-2:2017
+    urn: urn:bsi:pd:60479:-2:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TS 60479-2:2017
+    style: v3
+- id: bsi_pfs.published_document.0127
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62257'
+      part: '7'
+      year: '2017'
+  representations:
+    human: PD IEC TS 62257-7:2017
+    urn: urn:bsi:pd:62257:-7:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TS 62257-7:2017
+    style: v3
+- id: bsi_pfs.published_document.0128
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62462'
+      year: '2017'
+  representations:
+    human: PD IEC TS 62462:2017
+    urn: urn:bsi:pd:62462:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TS 62462:2017
+    style: v3
+- id: bsi_pfs.published_document.0129
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62607'
+      part: '6'
+      subpart: '27'
+      year: '2025'
+  representations:
+    human: PD IEC TS 62607-6-27:2025
+    urn: urn:bsi:pd:62607:-6:-27:2025
+  style: v3
+- id: bsi_pfs.published_document.0130
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62862'
+      part: '1'
+      subpart: '2'
+      year: '2017'
+  representations:
+    human: PD IEC TS 62862-1-2:2017
+    urn: urn:bsi:pd:62862:-1:-2:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TS 62862-1-2:2017
+    style: v3
+- id: bsi_pfs.published_document.0131
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62862'
+      part: '1'
+      subpart: '3'
+      year: '2017'
+  representations:
+    human: PD IEC TS 62862-1-3:2017
+    urn: urn:bsi:pd:62862:-1:-3:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD IEC/TS 62862-1-3:2017
+    style: v3
+- id: bsi_pfs.published_document.0132
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:international-standard
+      publisher: IEC WT
+      number: '01'
+      year: '2001'
+  representations:
+    human: PD IEC WT 01:2001
+    urn: urn:bsi:pd:01:2001
+  style: v3
+- id: bsi_pfs.published_document.0133
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-international-standard
+        publisher:
+          body: PD
+        base:
+          _type: pubid:iso:guide
+          number: '30'
+          year: '1993'
+    identifiers:
+    - _type: pubid:bsi:adopted-international-standard
+      publisher:
+        body: PD
+      base:
+        _type: pubid:iso:guide
+        number: '30'
+        year: '1993'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-international-standard
+        publisher:
+          body: PD
+        base:
+          _type: pubid:iso:guide
+          number: '30'
+          year: '1993'
+      year: '2008'
+  representations:
+    human: PD ISO Guide 30:1993+A1:2008
+    urn: urn:bsi:pd:30:1993:amd:1:2008
+  style: v3
+- id: bsi_pfs.published_document.0134
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:guide
+      number: '28'
+      year: '2004'
+      copublishers:
+      - IEC
+  representations:
+    human: PD ISO/IEC Guide 28:2004
+    urn: urn:bsi:pd:28:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD ISO/IEC GUIDE 28:2004
+    style: v3
+- id: bsi_pfs.published_document.0135
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:guide
+      number: '68'
+      year: '2002'
+      copublishers:
+      - IEC
+  representations:
+    human: PD ISO/IEC Guide 68:2002
+    urn: urn:bsi:pd:68:2002
+  style: v3
+- id: bsi_pfs.published_document.0136
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:guide
+      number: '71'
+      year: '2001'
+      copublishers:
+      - IEC
+  representations:
+    human: PD ISO/IEC Guide 71:2001
+    urn: urn:bsi:pd:71:2001
+  style: v3
+- id: bsi_pfs.published_document.0137
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:guide
+      number: '73'
+      year: '2002'
+      copublishers:
+      - IEC
+  representations:
+    human: PD ISO/IEC Guide 73:2002
+    urn: urn:bsi:pd:73:2002
+  style: v3
+- id: bsi_pfs.published_document.0138
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:guide
+      number: '75'
+      year: '2006'
+      copublishers:
+      - IEC
+  representations:
+    human: PD ISO/IEC Guide 75:2006
+    urn: urn:bsi:pd:75:2006
+  style: v3
+- id: bsi_pfs.published_document.0139
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-report
+      number: '11801'
+      part: '9902'
+      year: '2017'
+      copublishers:
+      - IEC
+  representations:
+    human: PD ISO/IEC TR 11801-9902:2017
+    urn: urn:bsi:pd:11801:-9902:2017
+  style: v3
+- id: bsi_pfs.published_document.0140
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-report
+      number: '22446'
+      year: '2017'
+      copublishers:
+      - IEC
+  representations:
+    human: PD ISO/IEC TR 22446:2017
+    urn: urn:bsi:pd:22446:2017
+  style: v3
+- id: bsi_pfs.published_document.0141
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:pas
+      number: '23735'
+      year: '2025'
+  representations:
+    human: PD ISO/PAS 23735:2025
+    urn: urn:bsi:pd:23735:2025
+  style: v3
+- id: bsi_pfs.published_document.0142
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:pas
+      number: '24305'
+      year: '2025'
+  representations:
+    human: PD ISO/PAS 24305:2025
+    urn: urn:bsi:pd:24305:2025
+  style: v3
+- id: bsi_pfs.published_document.0143
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-report
+      number: '10200'
+      year: '1990'
+  representations:
+    human: PD ISO/TR 10200:1990
+    urn: urn:bsi:pd:10200:1990
+  style: v3
+- id: bsi_pfs.published_document.0144
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-report
+      number: '10358'
+      year: '2021'
+  representations:
+    human: PD ISO/TR 10358:2021
+    urn: urn:bsi:pd:10358:2021
+  style: v3
+- id: bsi_pfs.published_document.0145
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-report
+      number: '24679'
+      part: '6'
+      year: '2017'
+  representations:
+    human: PD ISO/TR 24679-6:2017
+    urn: urn:bsi:pd:24679:-6:2017
+  style: v3
+- id: bsi_pfs.published_document.0146
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-report
+      number: '27929'
+      year: '2025'
+  representations:
+    human: PD ISO/TR 27929:2025
+    urn: urn:bsi:pd:27929:2025
+  style: v3
+- id: bsi_pfs.published_document.0147
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-report
+      number: '80001'
+      part: '2'
+      subpart: '7'
+      year: '2015'
+  representations:
+    human: PD ISO/TR 80001-2-7:2015
+    urn: urn:bsi:pd:80001:-2:-7:2015
+  style: v3
+- id: bsi_pfs.published_document.0148
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-report
+      number: '9210'
+      year: '2017'
+  representations:
+    human: PD ISO/TR 9210:2017
+    urn: urn:bsi:pd:9210:2017
+  style: v3
+- id: bsi_pfs.published_document.0149
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-specification
+      number: '11686'
+      year: '2017'
+  representations:
+    human: PD ISO/TS 11686:2017
+    urn: urn:bsi:pd:11686:2017
+  style: v3
+- id: bsi_pfs.published_document.0150
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-specification
+      number: '22028'
+      part: '5'
+      year: '2023'
+  representations:
+    human: PD ISO/TS 22028-5:2023
+    urn: urn:bsi:pd:22028:-5:2023
+  style: v3
+- id: bsi_pfs.published_document.0151
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-specification
+      number: '22163'
+      year: '2017'
+  representations:
+    human: PD ISO/TS 22163:2017
+    urn: urn:bsi:pd:22163:2017
   style: v3

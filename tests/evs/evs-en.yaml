@@ -1,0 +1,780 @@
+---
+- id: evs.evs-en.0001
+  identifier:
+    _type: pubid:evs:estonian-standard
+    number: '807'
+    separator: " "
+    supplements:
+    - separator: "+"
+      kind: A
+      number: '1'
+    - separator: "+"
+      kind: A
+      number: '2'
+      year: '2022'
+    year: '2016'
+  representations:
+    human: EVS 807:2016+A1+A2:2022
+    urn: urn:evs:807:2016:plus:amd:1:plus:amd:2:2022
+  style: v3
+- id: evs.evs-en.0002
+  identifier:
+    _type: pubid:evs:estonian-standard
+    number: '811'
+    separator: " "
+    language: et-en
+    year: '2018'
+  representations:
+    human: EVS 811:2018 et-en
+    urn: urn:evs:811:2018:et-en
+  style: v3
+- id: evs.evs-en.0003
+  identifier:
+    _type: pubid:evs:estonian-standard
+    number: '906'
+    separator: " "
+    year: '2026'
+  representations:
+    human: EVS 906:2026
+    urn: urn:evs:906:2026
+  style: v3
+- id: evs.evs-en.0004
+  identifier:
+    _type: pubid:evs:estonian-standard
+    number: '921'
+    separator: " "
+    year: '2019'
+  representations:
+    human: EVS 921:2019
+    urn: urn:evs:921:2019
+  style: v3
+- id: evs.evs-en.0005
+  identifier:
+    _type: pubid:evs:estonian-standard
+    number: '945'
+    separator: " "
+    year: '2023'
+  representations:
+    human: EVS 945:2023
+    urn: urn:evs:945:2023
+  style: v3
+- id: evs.evs-en.0006
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '8'
+      base:
+        _type: pubid:cencenelec:consolidated-identifier
+        relations:
+        - type: consolidates
+          targets:
+          - _type: pubid:cencenelec:european-norm
+            number: '13480'
+            part: '2'
+            year: '2017'
+        identifiers:
+        - _type: pubid:cencenelec:european-norm
+          number: '13480'
+          part: '2'
+          year: '2017'
+        - _type: pubid:cencenelec:amendment
+          number: '1'
+        - _type: pubid:cencenelec:amendment
+          number: '2'
+        - _type: pubid:cencenelec:amendment
+          number: '3'
+        - _type: pubid:cencenelec:amendment
+          number: '7'
+          year: '2020'
+      year: '2021'
+  representations:
+    human: EVS-EN 13480-2:2017+A1+A2+A3+A7:2020/A8:2021
+    urn: urn:evs:en:13480-2:2017:plus:amd:1:plus:amd:2:plus:amd:3:plus:amd:7:2020:amd:8:2021
+  style: v3
+- id: evs.evs-en.0007
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '16798'
+      part: '1'
+      year: '2019'
+  representations:
+    human: EVS-EN 16798-1:2019
+    urn: urn:evs:en:16798-1:2019
+  style: v3
+- id: evs.evs-en.0008
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18216'
+      year: '2026'
+  representations:
+    human: EVS-EN 18216:2026
+    urn: urn:evs:en:18216:2026
+  style: v3
+- id: evs.evs-en.0009
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18216'
+      year: '2026'
+    language: et
+  representations:
+    human: EVS-EN 18216:2026 et
+    urn: urn:evs:en:18216:2026:et
+  style: v3
+- id: evs.evs-en.0010
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18219'
+      year: '2026'
+  representations:
+    human: EVS-EN 18219:2026
+    urn: urn:evs:en:18219:2026
+  style: v3
+- id: evs.evs-en.0011
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18220'
+      year: '2026'
+  representations:
+    human: EVS-EN 18220:2026
+    urn: urn:evs:en:18220:2026
+  style: v3
+- id: evs.evs-en.0012
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18221'
+      year: '2026'
+  representations:
+    human: EVS-EN 18221:2026
+    urn: urn:evs:en:18221:2026
+  style: v3
+- id: evs.evs-en.0013
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18222'
+      year: '2026'
+  representations:
+    human: EVS-EN 18222:2026
+    urn: urn:evs:en:18222:2026
+  style: v3
+- id: evs.evs-en.0014
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18223'
+      year: '2026'
+  representations:
+    human: EVS-EN 18223:2026
+    urn: urn:evs:en:18223:2026
+  style: v3
+- id: evs.evs-en.0015
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1992'
+      part: 1-2
+      year: '2005'
+    supplements:
+    - separator: "+"
+      kind: NA
+    - separator: "+"
+      kind: A
+      number: '1'
+      year: '2019'
+  representations:
+    human: EVS-EN 1992-1-2:2005+NA+A1:2019
+    urn: urn:evs:en:1992-1-2:2005:na:plus:amd:1:2019
+  style: v3
+- id: evs.evs-en.0016
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1993'
+      part: 1-1
+      year: '2005'
+    supplements:
+    - separator: "+"
+      kind: NA
+  representations:
+    human: EVS-EN 1993-1-1:2005+NA
+    urn: urn:evs:en:1993-1-1:2005:na
+  style: v3
+- id: evs.evs-en.0017
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1993'
+      part: 1-1
+      year: '2005'
+    supplements:
+    - separator: "+"
+      kind: NA
+      year: '2010'
+  representations:
+    human: EVS-EN 1993-1-1:2005+NA:2010
+    urn: urn:evs:en:1993-1-1:2005:na:2010
+  style: v3
+- id: evs.evs-en.0018
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1993'
+      part: 1-1
+      year: '2005'
+    language: et
+    supplements:
+    - separator: "+"
+      kind: NA
+      year: '2010'
+  representations:
+    human: EVS-EN 1993-1-1:2005+NA:2010 et
+    urn: urn:evs:en:1993-1-1:2005:na:2010:et
+  style: v3
+- id: evs.evs-en.0019
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1993'
+      part: 1-1
+      year: '2005'
+    supplements:
+    - separator: "/"
+      kind: NA
+  representations:
+    human: EVS-EN 1993-1-1:2005/NA
+    urn: urn:evs:en:1993-1-1:2005:na
+  style: v3
+- id: evs.evs-en.0020
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '1993'
+          part: 1-4
+          year: '2006'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '1993'
+        part: 1-4
+        year: '2006'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+    supplements:
+    - separator: "+"
+      kind: NA
+    - separator: "+"
+      kind: A
+      number: '2'
+      year: '2021'
+  representations:
+    human: EVS-EN 1993-1-4:2006+A1+NA+A2:2021
+    urn: urn:evs:en:1993-1-4:2006:plus:amd:1:na:plus:amd:2:2021
+  style: v3
+- id: evs.evs-en.0021
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: 301 406
+      part: '1'
+      year: '2026'
+      version: " V3.2.1"
+  representations:
+    human: EVS-EN 301 406-1 V3.2.1:2026
+    urn: urn:evs:en:301 406-1:2026
+  style: v3
+- id: evs.evs-en.0022
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: 302 326
+      part: '2'
+      year: '2026'
+      version: " V2.2.1"
+  representations:
+    human: EVS-EN 302 326-2 V2.2.1:2026
+    urn: urn:evs:en:302 326-2:2026
+  style: v3
+- id: evs.evs-en.0023
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '50581'
+      year: '2012'
+    supplements:
+    - separator: " "
+      kind: AC
+      year: '2015'
+  representations:
+    human: EVS-EN 50581:2012 AC:2015
+    urn: urn:evs:en:50581:2012:cor:2015
+  style: v3
+- id: evs.evs-en.0024
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '50581'
+          year: '2012'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '50581'
+        year: '2012'
+      - _type: pubid:cencenelec:corrigendum
+        year: '2015'
+  representations:
+    human: EVS-EN 50581:2012+AC:2015
+    urn: urn:evs:en:50581:2012:plus:cor:2015
+  style: v3
+- id: evs.evs-en.0025
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '50581'
+      year: '2012'
+    supplements:
+    - separator: "+"
+      kind: COR
+      year: '2015'
+  representations:
+    human: EVS-EN 50581:2012+COR:2015
+    urn: urn:evs:en:50581:2012:plus:cor:2015
+  style: v3
+- id: evs.evs-en.0026
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '50581'
+      year: '2012'
+    supplements:
+    - separator: "/"
+      kind: COR
+      year: '2015'
+  representations:
+    human: EVS-EN 50581:2012/COR:2015
+    urn: urn:evs:en:50581:2012:cor:2015
+  style: v3
+- id: evs.evs-en.0027
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '71'
+      part: '1'
+      year: '2011'
+    supplements:
+    - separator: " "
+      kind: AMD
+      number: '1'
+      year: '2014'
+  representations:
+    human: EVS-EN 71-1:2011 AMD1:2014
+    urn: urn:evs:en:71-1:2011:amd:1:2014
+  style: v3
+- id: evs.evs-en.0028
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '71'
+          part: '1'
+          year: '2011'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '71'
+        part: '1'
+        year: '2011'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2014'
+  representations:
+    human: EVS-EN 71-1:2011+A1:2014
+    urn: urn:evs:en:71-1:2011:plus:amd:1:2014
+  style: v3
+- id: evs.evs-en.0029
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '71'
+        part: '1'
+        year: '2011'
+      year: '2014'
+  representations:
+    human: EVS-EN 71-1:2011/A1:2014
+    urn: urn:evs:en:71-1:2011:amd:1:2014
+  style: v3
+- id: evs.evs-en.0030
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '61000'
+        part: '4'
+        subpart: '30'
+        year: '2026'
+  representations:
+    human: EVS-EN IEC 61000-4-30:2026
+    urn: urn:evs:en:iec:61000-4-30:2026
+  style: v3
+- id: evs.evs-en.0031
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:corrigendum
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '13485'
+          year: '2016'
+      year: '2018'
+  representations:
+    human: EVS-EN ISO 13485:2016/AC:2018
+    urn: urn:evs:en:iso:13485:2016:cor:2018
+  style: v3
+- id: evs.evs-en.0032
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14001'
+        year: '2026'
+  representations:
+    human: EVS-EN ISO 14001:2026
+    urn: urn:evs:en:iso:14001:2026
+  style: v3
+- id: evs.evs-en.0033
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '9001'
+          year: '2015'
+      year: '2024'
+  representations:
+    human: EVS-EN ISO 9001:2015/A1:2024
+    urn: urn:evs:en:iso:9001:2015:amd:1:2024
+  style: v3
+- id: evs.evs-en.0034
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '27017'
+        year: '2026'
+        copublishers:
+        - IEC
+  representations:
+    human: EVS-EN ISO/IEC 27017:2026
+    urn: urn:evs:en:iso-iec:27017:2026
+  style: v3
+- id: evs.evs-en.0035
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '27701'
+        year: '2025'
+        copublishers:
+        - IEC
+  representations:
+    human: EVS-EN ISO/IEC 27701:2025
+    urn: urn:evs:en:iso-iec:27701:2025
+  style: v3
+- id: evs.evs-en.0036
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '120'
+      year: '2003'
+      sheet: '1'
+  representations:
+    human: EVS-HD 120 S1:2003
+    urn: urn:evs:hd:120:sheet:1:2003
+  style: v3
+- id: evs.evs-en.0037
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '138'
+      year: '2003'
+      sheet: '2'
+  representations:
+    human: EVS-HD 138 S2:2003
+    urn: urn:evs:hd:138:sheet:2:2003
+  style: v3
+- id: evs.evs-en.0038
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '21'
+      part: '11'
+      year: '2001'
+      sheet: '1'
+      part_separator: "."
+  representations:
+    human: EVS-HD 21.11 S1:2001
+    urn: urn:evs:hd:21-11:sheet:1:2001
+  style: v3
+- id: evs.evs-en.0039
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:harmonization-document
+        number: '21'
+        part: '11'
+        year: '2001'
+        sheet: '1'
+        part_separator: "."
+      year: '2003'
+  representations:
+    human: EVS-HD 21.11 S1:2001/A1:2003
+    urn: urn:evs:hd:21-11:sheet:1:2001:amd:1:2003
+  style: v3
+- id: evs.evs-en.0040
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:harmonization-document
+          number: '60364'
+          part: 4-42
+          year: '2011'
+      identifiers:
+      - _type: pubid:cencenelec:harmonization-document
+        number: '60364'
+        part: 4-42
+        year: '2011'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+      - _type: pubid:cencenelec:amendment
+        number: '11'
+        year: '2021'
+  representations:
+    human: EVS-HD 60364-4-42:2011+A1+A11:2021
+    urn: urn:evs:hd:60364-4-42:2011:plus:amd:1:plus:amd:11:2021
+  style: v3
+- id: evs.evs-en.0041
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '60050'
+    part: '131'
+    supplements:
+    - separator: "+"
+      kind: A
+      number: '1'
+    - separator: "+"
+      kind: A
+      number: '2'
+    - separator: "+"
+      kind: A
+      number: '3'
+      year: '2021'
+    intl_org: IEC
+    year: '2013'
+  representations:
+    human: EVS-IEC 60050-131:2013+A1+A2+A3:2021
+    urn: urn:evs:iec:60050-131:2013:plus:amd:1:plus:amd:2:plus:amd:3:2021
+  style: v3
+- id: evs.evs-en.0042
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '62368'
+    part: '1'
+    intl_org: IEC
+    year: '2020'
+  representations:
+    human: EVS-IEC 62368-1:2020
+    urn: urn:evs:iec:62368-1:2020
+  style: v3
+- id: evs.evs-en.0043
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '28000'
+    intl_org: ISO
+    year: '2022'
+  representations:
+    human: EVS-ISO 28000:2022
+    urn: urn:evs:iso:28000:2022
+  style: v3
+- id: evs.evs-en.0044
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '28000'
+    supplements:
+    - separator: "+"
+      kind: A
+      number: '1'
+      year: '2024'
+    intl_org: ISO
+    year: '2022'
+  representations:
+    human: EVS-ISO 28000:2022+A1:2024
+    urn: urn:evs:iso:28000:2022:plus:amd:1:2024
+  style: v3
+- id: evs.evs-en.0045
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '28000'
+    supplements:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2024'
+    intl_org: ISO
+    year: '2022'
+  representations:
+    human: EVS-ISO 28000:2022/A1:2024
+    urn: urn:evs:iso:28000:2022:amd:1:2024
+  style: v3
+- id: evs.evs-en.0046
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '30301'
+    supplements:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2024'
+    intl_org: ISO
+    year: '2019'
+  representations:
+    human: EVS-ISO 30301:2019/A1:2024
+    urn: urn:evs:iso:30301:2019:amd:1:2024
+  style: v3
+- id: evs.evs-en.0047
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '37001'
+    intl_org: ISO
+    year: '2018'
+  representations:
+    human: EVS-ISO 37001:2018
+    urn: urn:evs:iso:37001:2018
+  style: v3
+- id: evs.evs-en.0048
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '9001'
+    intl_org: ISO
+    year: '2015'
+  representations:
+    human: EVS-ISO 9001:2015
+    urn: urn:evs:iso:9001:2015
+  style: v3
+- id: evs.evs-en.0049
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '20000'
+    part: '1'
+    intl_org: ISO/IEC
+    year: '2013'
+  representations:
+    human: EVS-ISO/IEC 20000-1:2013
+    urn: urn:evs:iso-iec:20000-1:2013
+  style: v3
+- id: evs.evs-en.0050
+  identifier:
+    _type: pubid:evs:estonian-standard
+    number: '1'
+    year: '2019'
+    evs_type: TR
+  representations:
+    human: EVS-TR 1:2019
+    urn: urn:evs:tr:1:2019
+  style: v3
+- id: evs.evs-en.0051
+  identifier:
+    _type: pubid:evs:estonian-standard
+    number: '1'
+    year: '2019'
+    evs_type: TS
+  representations:
+    human: EVS-TS 1:2019
+    urn: urn:evs:ts:1:2019
+  style: v3
+- id: evs.evs-en.0052
+  identifier:
+    _type: pubid:evs:estonian-standard
+    number: '1'
+    separator: "/"
+    year: '2025'
+    evs_type: TS
+  representations:
+    human: EVS/TS 1:2025
+    urn: urn:evs:ts:1:2025
+  style: v3
+- id: evs.evs-en.0053
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '100'
+      year: '2026'
+    draft_prefix: true
+  representations:
+    human: prEVS-EN 100:2026
+    urn: urn:evs:pr:en:100:2026
+  style: v3
