@@ -4060,21 +4060,21 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 15.'
+    expected one of [''ED'', ''ed.''] at line 1 char 16.'
 - id: bsi_pfs.debt.e9bf9b4d48b8
   input: BS EN 60695-8-2:2017 ExComm (Fire)
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 18.'
+    expected one of [''ED'', ''ed.''] at line 1 char 19.'
 - id: bsi_pfs.debt.9a471d1f7684
   input: BS EN 671-1:2012 ExComm (Fire)
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 14.'
+    expected one of [''ED'', ''ed.''] at line 1 char 15.'
 - id: bsi_pfs.debt.8ef717272deb
   input: BS 7499:2013 ExComm (Fire)
   expect:
@@ -4097,7 +4097,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 14.'
+    expected one of [''ED'', ''ed.''] at line 1 char 15.'
 - id: bsi_pfs.debt.3a9f503c3144
   input: BS EN IEC 60079-19:2019 ExComm
   expect:
@@ -4120,7 +4120,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 13.'
+    expected one of [''ED'', ''ed.''] at line 1 char 14.'
 - id: bsi_pfs.debt.881c8f6b26a6
   input: BS 5655-1:Explanatory Supplement:1981
   expect:
@@ -7899,41 +7899,30 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' FRAG''] at line 1 char 15.'
-- id: bsi_pfs.debt.68f9b3664351
-  input: BS EN 2591-B2:1994
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], ''-''] at line 1 char 9.'
-- id: bsi_pfs.debt.354700ee7dfd
-  input: BS EN 2591-D1:1992
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], ''-''] at line 1 char 9.'
 - id: bsi_pfs.debt.a1220ea91a01
   input: BS EN 55011 Fragments 2-7
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39]] at line 1 char 10.'
+    expected one of [[\x30-\x39], ''kuni'', ''to'', ''ED'', ''ed.'', '':''] at line
+    1 char 10.'
 - id: bsi_pfs.debt.1add2740c74d
   input: BS EN 55011 Fragments 2, 6-7
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39]] at line 1 char 10.'
+    expected one of [[\x30-\x39], ''kuni'', ''to'', ''ED'', ''ed.'', '':''] at line
+    1 char 10.'
 - id: bsi_pfs.debt.2fbcc3111ff9
   input: BS EN 55011 Fragments 4-5
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39]] at line 1 char 10.'
+    expected one of [[\x30-\x39], ''kuni'', ''to'', ''ED'', ''ed.'', '':''] at line
+    1 char 10.'
 - id: bsi_pfs.debt.c3ad2695734d
   input: BS EN 55016-1-4 AMD2
   expect:
@@ -8038,7 +8027,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''A'', ''AC''] at line 1 char 12.'
+    expected one of [''A'', [\x30-\x39], ''AC''] at line 1 char 12.'
 - id: bsi_pfs.debt.8236a7886d09
   input: BS EN 60670-22 AMD1
   expect:
@@ -8223,8 +8212,8 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], ''-'', ''.'', '' AMD'', '':'', ''+'', ''/'', ''
-    S'', '' V'', '' ED''] at line 1 char 14.'
+    expected one of [''kuni'', ''to'', ''ED'', ''ed.'', '':'', [\x30-\x39]] at line
+    1 char 15.'
 - id: bsi_pfs.debt.79da7aa14537
   input: BS 2A 241:2005+A2:2011
   expect:
@@ -9143,21 +9132,21 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 15.'
+    expected one of [''ED'', ''ed.''] at line 1 char 16.'
 - id: bsi_pfs.debt.e9bf9b4d48b8
   input: BS EN 60695-8-2:2017 ExComm (Fire)
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 18.'
+    expected one of [''ED'', ''ed.''] at line 1 char 19.'
 - id: bsi_pfs.debt.9a471d1f7684
   input: BS EN 671-1:2012 ExComm (Fire)
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 14.'
+    expected one of [''ED'', ''ed.''] at line 1 char 15.'
 - id: bsi_pfs.debt.8ef717272deb
   input: BS 7499:2013 ExComm (Fire)
   expect:
@@ -9171,7 +9160,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 18.'
+    expected one of [''ED'', ''ed.''] at line 1 char 19.'
 - id: bsi_pfs.debt.327954f82a87
   input: BS ISO 7240-8:2014 ExComm (Fire)
   expect:
@@ -9187,7 +9176,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 14.'
+    expected one of [''ED'', ''ed.''] at line 1 char 15.'
 - id: bsi_pfs.debt.3a9f503c3144
   input: BS EN IEC 60079-19:2019 ExComm
   expect:
@@ -9210,7 +9199,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 13.'
+    expected one of [''ED'', ''ed.''] at line 1 char 14.'
 - id: bsi_pfs.debt.881c8f6b26a6
   input: BS 5655-1:Explanatory Supplement:1981
   expect:
@@ -9618,14 +9607,14 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''A'', ''AC''] at line 1 char 13.'
+    expected one of [''A'', [\x30-\x39], ''AC''] at line 1 char 13.'
 - id: bsi_pfs.debt.cf2bb9ab81e4
   input: BS EN 100114-1/Issue 1:1994
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''A'', ''AC''] at line 1 char 13.'
+    expected one of [''A'', [\x30-\x39], ''AC''] at line 1 char 13.'
 - id: bsi_pfs.debt.1f0b37a547c7
   input: BS 2782-1:Method 131B:1983
   expect:
@@ -9922,7 +9911,7 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], ''ISO'', ''IEC'', ''CISPR'', ''Guide'', ''GUIDE'',
-    ''TR'', ''TS''] at line 1 char 4.'
+    ''TR'', ''TS'', ''ED'', ''ed.''] at line 1 char 4.'
 - id: bsi_pfs.debt.03c0a98ed777
   input: PD CISPR/TR 16-3:2003
   expect:
@@ -10739,35 +10728,35 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 14.'
+    expected one of [''ED'', ''ed.''] at line 1 char 15.'
 - id: bsi_pfs.debt.3612ad58c4cf
   input: BS EN 14983:2024 - TC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 14.'
+    expected one of [''ED'', ''ed.''] at line 1 char 15.'
 - id: bsi_pfs.debt.3f2187d323c5
   input: BS EN 1570-1:2024 - TC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 15.'
+    expected one of [''ED'', ''ed.''] at line 1 char 16.'
 - id: bsi_pfs.debt.63dc82801e8c
   input: BS EN 16307-5:2023 - TC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 16.'
+    expected one of [''ED'', ''ed.''] at line 1 char 17.'
 - id: bsi_pfs.debt.60347a66a776
   input: BS EN 50655-1:2023 - TC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 16.'
+    expected one of [''ED'', ''ed.''] at line 1 char 17.'
 - id: bsi_pfs.debt.fdaf972d7011
   input: BS EN IEC 61300-2-1:2023 - TC
   expect:
@@ -10865,7 +10854,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 18.'
+    expected one of [''ED'', ''ed.''] at line 1 char 19.'
 - id: bsi_pfs.debt.aebe2bb90628
   input: BS HD 60364-8-2:2011+A11:2019 - TC
   expect:
@@ -10912,7 +10901,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 20.'
+    expected one of [''ED'', ''ed.''] at line 1 char 21.'
 - id: bsi_pfs.debt.ba2ccdd3df04
   input: PD IEC GUIDE 115:2023 - TC
   expect:
