@@ -1,0 +1,8 @@
+---
+- id: evs.debt.1550942594586235818
+  input: "!EVS-EN TS 16798-1:2019!EVS-EN 16798-1:2019"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''pr'', ''EVS''] at line 1 char 1.'

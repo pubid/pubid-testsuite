@@ -1,16 +1,26 @@
 ---
 - id: sae.neg.sae.0001
+  input: SAE - Fail
+  expect:
+    error:
+      code: parse_failed
+- id: sae.neg.sae.0002
+  input: The grammar's negative forms (pubid-grammar grammars/sae.parg test block).
+  expect:
+    error:
+      code: parse_failed
+- id: sae.neg.sae.0003
   input: nonsense
   expect:
     error:
-      code: unclassified
-- id: sae.neg.sae.0002
+      code: parse_failed
+- id: sae.neg.sae.0004
   input: SAE J3016_2021
   expect:
     error:
-      code: unclassified
-- id: sae.neg.sae.0003
+      code: parse_failed
+- id: sae.neg.sae.0005
   input: SAE XYZ1
   expect:
     error:
-      code: unclassified
+      code: parse_failed

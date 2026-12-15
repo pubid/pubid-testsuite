@@ -1,0 +1,29 @@
+---
+- id: sae.debt.445643239368691554
+  input: "!SAE J 3016!SAE J3016"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAE''] at line 1 char 1.'
+- id: sae.debt.1368990667922019929
+  input: "!SAE AMSQQA250/4B!SAE AMS-QQ-A-250/4B"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAE''] at line 1 char 1.'
+- id: sae.debt.1581228945220091806
+  input: "!SAE EIA649_1A!SAE EIA-649-1A"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAE''] at line 1 char 1.'
+- id: sae.debt.3303908457236251757
+  input: "!SAE AMSSTD595!SAE AMS-STD-595"
+  expect:
+    error:
+      code: parse_failed
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAE''] at line 1 char 1.'

@@ -1,5 +1,5 @@
 ---
-- id: bsi.value_added_publication.0559
+- id: bsi.value_added_publication.0001
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '7722'
@@ -16,7 +16,7 @@
   non_normalized_aliases:
   - spelling: PP 7722:2006 BOOK
     style: v3
-- id: bsi.value_added_publication.0562
+- id: bsi.value_added_publication.0002
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '7870'
@@ -31,7 +31,7 @@
     human: BS 7870-2:2022 - TC
     urn: urn:bsi:bs:7870:-2:2022
   style: v3
-- id: bsi.value_added_publication.0568
+- id: bsi.value_added_publication.0003
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '8501'
@@ -45,7 +45,7 @@
     human: BS 8501:2002 PDF
     urn: urn:bsi:bs:8501:2002
   style: v3
-- id: bsi.value_added_publication.0611
+- id: bsi.value_added_publication.0004
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '103'
@@ -60,7 +60,7 @@
     human: BS A 103:2025 - TC
     urn: urn:bsi:bs:103:2025
   style: v3
-- id: bsi.value_added_publication.0612
+- id: bsi.value_added_publication.0005
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '104'
@@ -75,7 +75,7 @@
     human: BS A 104:2025 - TC
     urn: urn:bsi:bs:104:2025
   style: v3
-- id: bsi.value_added_publication.0613
+- id: bsi.value_added_publication.0006
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '108'
@@ -89,4 +89,36 @@
   representations:
     human: BS A 108:2023 - TC
     urn: urn:bsi:bs:108:2023
+  style: v3
+- id: bsi.value_added_publication.0007
+  identifier:
+    _type: pubid:bsi:published-document
+    number: '6079'
+    part: '4'
+    year: '2006'
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    stage:
+      name: Published Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: PD
+    typed_stage:
+      name: Published Document
+      code: pubpd
+      type_code: pd
+      stage_code: published
+      abbr:
+      - PD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    translation_lang: Book
+  representations:
+    human: PD 6079-4:2006 (Book)
+    urn: urn:bsi:bs:6079:-4:2006:book:pd:stage.published
   style: v3
