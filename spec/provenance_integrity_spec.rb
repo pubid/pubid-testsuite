@@ -12,6 +12,13 @@ RSpec.describe "provenance manifest" do
     expect(manifest["generator"]["exporter_sha256"]).to match(/\A[0-9a-f]{64}\z/)
   end
 
+  it "records the oracle environment the corpus-check gate installs" do
+    oracle = manifest["oracle"]
+    expect(oracle["commit"]).to match(/\A[0-9a-f]{40}\z/)
+    expect(oracle["parsanol_version"]).to match(/\A\d+(\.\d+)+\z/)
+    expect(oracle["lutaml_version"]).to match(/\A\d+(\.\d+)+\z/)
+  end
+
   it "hashes every generated payload with sha256 + bytes" do
     expect(manifest["payloads"]).not_to be_empty
     manifest["payloads"].each do |p|

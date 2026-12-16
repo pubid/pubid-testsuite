@@ -78,6 +78,7 @@ require "yaml"
 require "fileutils"
 require "open3"
 require_relative "fixture_source"
+require_relative "oracle_lockfile"
 
 module RoundFreeze
   module_function
@@ -384,8 +385,7 @@ module RoundFreeze
     lock = File.join(gem_dir, "Gemfile.lock")
     return "unknown" unless File.exist?(lock)
 
-    File.readlines(lock).find { |l| l.match?(/\A {4}parsanol \(([^)]+)\)/) }
-        &.match(/\(([^)]+)\)/)&.[](1) || "unknown"
+    OracleLockfile.resolved_version(File.readlines(lock), "parsanol") || "unknown"
   rescue StandardError
     "unknown"
   end
