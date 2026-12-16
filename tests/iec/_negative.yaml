@@ -6,9 +6,7 @@
       code: unclassified
 - id: iec.neg.corrigendum.0001
   input: IEC 60050-802/COR1/FRAGC1 ED1
-  expect:
-    error:
-      code: unclassified
+  notes: fail fixture unexpectedly parsed - reclassify
 - id: iec.neg.international_standard.0001
   input: ISO//IEC// 14763-6 ED1
   expect:

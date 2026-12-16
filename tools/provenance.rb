@@ -11,6 +11,7 @@
 require "yaml"
 require "digest"
 require "open3"
+require_relative "oracle_lockfile"
 
 REPO = File.expand_path("..", __dir__)
 GEM_DIR = ENV.fetch("PUBID_PATH", File.expand_path("../pubid", REPO))
@@ -59,28 +60,13 @@ end
 
 # Engine provenance, read textually so the tool stays gem-free: the
 # versions the oracle bundle RESOLVED (the engine and the serializer are
-# identity — a corpus frozen under one parsanol/lutaml-model pair does not
+# identity — a corpus frozen under one parsanol/lutaml pair does not
 # reproduce under another, so the gate reinstalls exactly these), and the
 # grammar artifact checksums a sibling pubid-grammar checkout carries (the
-# wasm consumers run these exact bytes).
-#
-# The lookup reads the lockfile's GEM/GIT spec entries (four-space indent,
-# "parsanol (1.5.1.0)") — never a dependency line ("      parsanol
-# (~> 1.5.0)" inside a sibling's spec), which is a constraint, not the
-# resolved version.
-def resolved_version(lines, name)
-  lines.find { |l| l.match?(/\A {4}#{Regexp.escape(name)} \(([^)]+)\)/) }&.match(/\(([^)]+)\)/)&.[](1)
-end
-
+# wasm consumers run these exact bytes). tools/oracle_lockfile.rb reads
+# the lockfile's resolved spec entries, without the platform suffix.
 def oracle_versions(gem_dir)
-  lock = File.join(gem_dir, "Gemfile.lock")
-  return {} unless File.exist?(lock)
-
-  lines = File.readlines(lock)
-  %w[parsanol lutaml-model].to_h do |name|
-    version = resolved_version(lines, name)
-    ["#{name.tr('-', '_')}_version", version]
-  end.compact
+  OracleLockfile.versions(File.join(gem_dir, "Gemfile.lock"))
 rescue StandardError
   {}
 end

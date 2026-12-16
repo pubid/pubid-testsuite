@@ -7,7 +7,7 @@ name: corpus-check
 # schemas/corpora).
 #
 # tests/provenance.yaml is the SSOT of that environment: the oracle gem
-# commit, the RESOLVED parsanol and lutaml-model versions the freeze
+# commit, the RESOLVED parsanol and lutaml versions the freeze
 # bundle installed (the engine and the serializer are identity — a corpus
 # frozen under one pair does not reproduce under another), and the freeze
 # Ruby version and platform (the same gem set regenerates differently on
@@ -33,6 +33,14 @@ name: corpus-check
 # - The oracle commit's lib/pubid/version.rb names the PREVIOUS release
 #   (main lags one patch by design): reading it pinned pubid 2.0.64 for
 #   the 2.0.65 oracle. The version comes from the release tag instead.
+# - An untagged oracle (pubid a7f70199, 2026-12-14): the gem 2.0.74 was
+#   cut two commits later, so no release tag pointed at the oracle. A
+#   round freezes at a release tag, never at a bare commit.
+# - The serializer moved from lutaml-model to lutaml 0.12 (pubid's
+#   gemspec), so provenance lost lutaml_model_version; and a native
+#   parsanol lock entry carried its platform ("1.8.7.1-aarch64-linux"),
+#   which Bundler rejects after "=". tools/oracle_lockfile.rb records
+#   lutaml_version and the plain version.
 
 on:
   workflow_dispatch: {}
@@ -46,7 +54,7 @@ jobs:
     outputs:
       commit: ${{ steps.oracle.outputs.commit }}
       parsanol: ${{ steps.oracle.outputs.parsanol }}
-      lutaml_model: ${{ steps.oracle.outputs.lutaml_model }}
+      lutaml: ${{ steps.oracle.outputs.lutaml }}
       ruby: ${{ steps.oracle.outputs.ruby }}
       os: ${{ steps.oracle.outputs.os }}
       gem: ${{ steps.version.outputs.gem }}
@@ -70,13 +78,13 @@ jobs:
             end
             commit = need.call("oracle.commit", oracle["commit"])
             parsanol = need.call("oracle.parsanol_version", oracle["parsanol_version"])
-            lutaml = need.call("oracle.lutaml_model_version", oracle["lutaml_model_version"])
+            lutaml = need.call("oracle.lutaml_version", oracle["lutaml_version"])
             ruby = need.call("ruby.version", freeze["version"])
             platform = need.call("ruby.platform", freeze["platform"])
             os = platform.include?("darwin") ? "macos-latest" : "ubuntu-latest"
             puts "commit=#{commit}"
             puts "parsanol=#{parsanol}"
-            puts "lutaml_model=#{lutaml}"
+            puts "lutaml=#{lutaml}"
             puts "ruby=#{ruby}"
             puts "os=#{os}"
           ' | tee -a "$GITHUB_OUTPUT"
@@ -114,7 +122,7 @@ jobs:
             echo
             echo "gem \"pubid\", \"= ${{ needs.resolve.outputs.gem }}\""
             echo "gem \"parsanol\", \"= ${{ needs.resolve.outputs.parsanol }}\""
-            echo "gem \"lutaml-model\", \"= ${{ needs.resolve.outputs.lutaml_model }}\""
+            echo "gem \"lutaml\", \"= ${{ needs.resolve.outputs.lutaml }}\""
             echo 'gem "json_schemer"'
           } > oracle-env/Gemfile
           cd oracle-env

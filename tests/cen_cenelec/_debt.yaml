@@ -21,36 +21,36 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39], ''-'', ''.'', '' AMD'', '':'', ''+'', ''/'', ''
-    S'', '' V'', '' ED''] at line 1 char 14.'
+    expected one of [''kuni'', ''to'', ''ED'', ''ed.'', '':'', [\x30-\x39]] at line
+    1 char 15.'
 - id: cen_cenelec.debt.8da03366d8c5
   input: HD 60364-8-1:2019 - TC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 18.'
+    expected one of [''ED'', ''ed.''] at line 1 char 19.'
 - id: cen_cenelec.debt.8da03366d8c5
   input: HD 60364-8-1:2019 - TC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+'', ''/'', '' ED''] at line 1 char 18.'
+    expected one of [''ED'', ''ed.''] at line 1 char 19.'
 - id: cen_cenelec.debt.0c9218772e92
   input: HD 60364-8-2:2011+A11:2019 - TC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of ['' FRAG'', ''+'', ''/'', '' ED''] at line 1 char 27.'
+    expected one of [''ED'', ''ed.''] at line 1 char 28.'
 - id: cen_cenelec.debt.0c9218772e92
   input: HD 60364-8-2:2011+A11:2019 - TC
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of ['' FRAG'', ''+'', ''/'', '' ED''] at line 1 char 27.'
+    expected one of [''ED'', ''ed.''] at line 1 char 28.'
 - id: cen_cenelec.debt.faa85d950bd9
   input: HD 60269-2 AMD2
   expect:
@@ -71,7 +71,8 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39]] at line 1 char 12.'
+    expected one of [[\x30-\x39], ''kuni'', ''to'', ''ED'', ''ed.'', '':''] at line
+    1 char 12.'
 - id: cen_cenelec.debt.03270907bf82
   input: EN 285:2015/FprA1
   expect:
@@ -85,4 +86,5 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [[\x30-\x39]] at line 1 char 10.'
+    expected one of [[\x30-\x39], ''kuni'', ''to'', ''ED'', ''ed.'', '':''] at line
+    1 char 10.'
