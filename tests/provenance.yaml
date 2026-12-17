@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 4fbeef5757bfbbc075bd83d62a0376da8f29baf1
+  commit: 8d5cd27693a5028c80855acd6d758373a7a35636
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.11.0
@@ -96,13 +96,10 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: b4227e88d6f0d61b3356b392366d3b577c451dfa
+  commit: 0af193b8c55270c32b22b4503f66d584dacafac2
   clean: false
   dirty_paths:
-  - README.md
   - tests/provenance.yaml
-  - reference-docs/nema/
-  - tests/nema/
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
