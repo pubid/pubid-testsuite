@@ -1,4 +1,25 @@
 ---
+- id: cen_pfs.debt.03270907bf82
+  input: EN 285:2015/FprA1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''AC'', ''A''] at line 1 char 13.'
+- id: cen_pfs.debt.41aa34bdb6f5
+  input: EN 55013:2013/FprAB:2015
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''AC'', ''A''] at line 1 char 15.'
+- id: cen_pfs.debt.2b2654017e96
+  input: EN 55013:2013 FprAB
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''/'', ''+''] at line 1 char 14.'
 - id: cen_pfs.debt.242d25cddad1
   input: HD 384.7.711 S1:2003
   expect:
@@ -31,6 +52,27 @@
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], '' '', ''-'', '' V'', '':'', ''/'', ''+''] at line
     1 char 7.'
+- id: cen_pfs.debt.f875a8ee722f
+  input: CLC/TS 50131-2-8:2012 IS1:2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''/'', ''+''] at line 1 char 22.'
+- id: cen_pfs.debt.c3597a9c2172
+  input: CLC/TS 50131-2-8:2012/IS1:2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''AC'', ''A''] at line 1 char 23.'
+- id: cen_pfs.debt.e471d0f88d58
+  input: CLC/TS 50131-2-8:2012 IS1-2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''/'', ''+''] at line 1 char 22.'
 - id: cen_pfs.debt.b6d2d72e2a87
   input: CLC GUIDE 1
   expect:
@@ -219,3 +261,38 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 10.'
+- id: cen_pfs.debt.f875a8ee722f
+  input: CLC/TS 50131-2-8:2012 IS1:2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''/'', ''+''] at line 1 char 22.'
+- id: cen_pfs.debt.c3597a9c2172
+  input: CLC/TS 50131-2-8:2012/IS1:2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''AC'', ''A''] at line 1 char 23.'
+- id: cen_pfs.debt.e471d0f88d58
+  input: CLC/TS 50131-2-8:2012 IS1-2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''/'', ''+''] at line 1 char 22.'
+- id: cen_pfs.debt.41aa34bdb6f5
+  input: EN 55013:2013/FprAB:2015
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''AC'', ''A''] at line 1 char 15.'
+- id: cen_pfs.debt.2b2654017e96
+  input: EN 55013:2013 FprAB
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''/'', ''+''] at line 1 char 14.'
