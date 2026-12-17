@@ -96,29 +96,19 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: b95706e1f84e22ab03684ef6ad00963cb268c7f5
+  commit: dde674f8d44286b98bc9ffd273611db8a09f5caf
   clean: false
   dirty_paths:
-  - README.md
-  - reference-docs/cen_cenelec/SUMMARY.txt
-  - reference-docs/cen_cenelec/identifiers/fail/unknown.txt
-  - reference-docs/cen_cenelec/identifiers/full/cen.txt
-  - reference-docs/cen_cenelec/identifiers/pass/cen.txt
-  - reference-docs/cen_cenelec/identifiers/pass/european_norm.txt
-  - reference-docs/cen_cenelec/identifiers/pass/technical_report.txt
-  - reference-docs/cen_cenelec/identifiers/pass/technical_specification.txt
-  - tests/cen_cenelec/_debt.yaml
-  - tests/cen_cenelec/_negative.yaml
-  - tests/cen_cenelec/adopted_european_norm.yaml
-  - tests/cen_cenelec/amendment.yaml
-  - tests/cen_cenelec/cen_report.yaml
-  - tests/cen_cenelec/cen_workshop_agreement.yaml
-  - tests/cen_cenelec/consolidated_identifier.yaml
-  - tests/cen_cenelec/corrigendum.yaml
-  - tests/cen_cenelec/european_norm.yaml
-  - tests/cen_cenelec/european_prestandard.yaml
-  - tests/cen_cenelec/european_specification.yaml
-  - tests/cen_cenelec/fragment.yaml
+  - reference-docs/cen_pfs/SUMMARY.txt
+  - reference-docs/cen_pfs/identifiers/fail/unknown.txt
+  - reference-docs/cen_pfs/identifiers/full/cen.txt
+  - reference-docs/cen_pfs/identifiers/pass/cen.txt
+  - reference-docs/cen_pfs/identifiers/pass/european_norm.txt
+  - reference-docs/cen_pfs/identifiers/pass/technical_report.txt
+  - reference-docs/cen_pfs/identifiers/pass/technical_specification.txt
+  - tests/cen_pfs/_debt.yaml
+  - tests/cen_pfs/_negative.yaml
+  - tests/provenance.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
@@ -127,7 +117,7 @@ counts:
   payloads: 437
   cases: 128561
   aliases: 11804
-  negatives: 571
+  negatives: 570
 payloads:
 - path: adobe/_normalization.yaml
   sha256: 6c781ba0c6ca52f23abb96b01ecdcee22924b3940d311a7463860c4a14149b95
@@ -481,11 +471,11 @@ payloads:
   sha256: 030b024c5a18c4a69e58da473189c74eb576dc4858272c24bcf168995b0dd1c7
   bytes: 2292
 - path: cen_pfs/_debt.yaml
-  sha256: 73dd95eb7237c2e0b4989696d0eb463a6f65708abb40b5b2f4d2dcee26392224
-  bytes: 8147
+  sha256: a55ca5fdbef28ea5ccd155174f0f46731d54971f1eeb133c5b04caf08c536b68
+  bytes: 10943
 - path: cen_pfs/_negative.yaml
-  sha256: aca98e34c43d0f3d77ea64d677d97e2603dff22ae844624964e8bf231e09e0d7
-  bytes: 1056
+  sha256: 5fe48e293a4cef037450173901a3311e47410399bdd9c085fb4d65a01934f7a8
+  bytes: 952
 - path: cen_pfs/_normalization.yaml
   sha256: 59e2961a79dcbb6db2502965518ee888ab475fbd6fc41afdb00d61680d53447a
   bytes: 571
