@@ -8,13 +8,13 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 9c3597b4467160bef736d2ef138d265b0792d9c4
+  commit: 4fbeef5757bfbbc075bd83d62a0376da8f29baf1
   clean: true
   dirty_paths: []
-  parsanol_version: 1.8.9.0
-  lutaml_version: 0.12.11
+  parsanol_version: 1.8.11.0
+  lutaml_version: 0.12.13
   grammar:
-    commit: 835c8a1ab2b2205e2fb47c479fa0846a2f672c7d
+    commit: '088af0011f9fc3c74049cc6ce5eb647280e4a700'
     artifact_sha256:
       adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
       aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
@@ -34,10 +34,10 @@ oracle:
       calconnect_pfs: c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7
       calconnect_units: c0168f42b635dc193e00e49fe0b0d695ff086fc68dd3e2a1c4fd5e06a59c612a
       ccsds: b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a
-      cen_cenelec: 9374f7485af29a5545482e6920f115b39ff561f3a20b3a8d17ebb02758311630
+      cen_cenelec: dbd03897f56d29f42632300dde0523b0468ef8013d65eff6c86380b629e074d9
       cen_cenelec_units: 6f2c1582bf098655fbbc2dd200b35728df4fd8e77d528342c2eadf58d289bebf
       cen_pfs: 4604d76dd2dbc2323f168cff937851563e113898b40047790d3458727976099d
-      cie: 3344da5b4b3b4cc99b084b984a838aea018c7e84875bd4e8507629d6055bd4f8
+      cie: ab2beeb486ae317aafbf3e224d14208bc73efeccefc3463f112969ef926e3e84
       cie_units: 990b5ceaba9fb4d0685d9236baea92430054bc097df3b1a4276369323670cc21
       csa: 619118be2348776b4e148f6632743a28753a41c28fa321cbe5accd8debf712b8
       csa_units: 02512ed323baf859d32a260c541af57e7d28fadaa92107d90d06e0bdc1e20026
@@ -48,7 +48,7 @@ oracle:
       etsi: b0b4d7409cfbfd2112504ddd694272627cb554b32341c5c3bbfa151485e6d8fe
       etsi_pfs: 6c75bc61d61a3909fcea629a4dee3a65b24d9221cb985d02d34ed9f87e91e47a
       eu: 451aebe27c5f41859237adc45681cc98ab9e570cb63b989dadfb8053b7ec870d
-      evs: 1fc38ee83d5c8332b9537ab32dd9fca3a9b90235bf39d635165871ba8e956474
+      evs: f85e9b1496cca980e4fb11cbdafad1ef3b6b12c5d05a85284a841c64086b6b9a
       gb: 7724e6e1454eb7a680780e286a085049e85c1ef021ff5a35af16266c613d9b5f
       gb_units: b33eff00c69c84872ab0cac0d739a95d713fe5b4db773cfdea39ea8391273a98
       gost: 830f339aa340cb2bf02687bc3d50a07a9f2946012f4f26aa7231080993b4ae50
@@ -66,7 +66,7 @@ oracle:
       iho_units: b2ffabbaea36a844ec4af794ec55710eb9bcfac419c8371d4ba916bbe6724960
       ire: c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f
       isbn: 689da0c5fef122b99f1b5d6c02339e46c9443590b9ec9b6ce81ff1b9300e73a0
-      iso: 640f50175ae37b523489d1177cd5d72d50df683c32ee9ffbae3bba80da5a656e
+      iso: 7b214a5b381a92e01ad43d89a0a47c4e156fee1165a0053c43f59d2462bac346
       iso_units: 94396000c8fda78ad1116ccba6198d80f4cac352db7b3eddfe695fbda4fcd04c
       itu: aee73ef0599b2b01139df8418b25aa7082b708e92a94c1b22d616ca4f5d9c62c
       itu_units: fb31aa0adf9ced9100407118c32d8d645bfc6a4d346ad216ccefcd6251db7f05
@@ -74,6 +74,7 @@ oracle:
       jcgm_units: afe43cef71cef90e4b78c032ab6d4a4089f942962424b7cf06443b57f5b527fd
       jis: e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591
       jis_units: 6f5b736747fb9dfb9bb2e30f037478d090342afa5328af5aedd4cfffbed93e35
+      nema: 36e718cbe8c307912c8c5cdfdb0fecec82c5a6a2afc3032344e7f49368e2d516
       nesc: a5e97216ce732f27ed44a60e2430a47316c53ebecbcd0ff52615d400819d433a
       niso: 41a18c7acffc107fb56e35844cfb2661491e7f93c59f017584edbf75984f952e
       nist: 53c283e8ce5ea8bce0d138c63f9088f7f92db33100de2c30b12dbbf979799052
@@ -95,33 +96,38 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 6392af1e10001524939f6d57183576885249a53e
+  commit: b95706e1f84e22ab03684ef6ad00963cb268c7f5
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/nist/identifiers/pass/handbook.txt
-  - tests/nist/_normalization.yaml
-  - tests/nist/federal_information_processing_standards.yaml
-  - tests/nist/grant_contractor_report.yaml
-  - tests/nist/handbook.yaml
-  - tests/nist/identifier.yaml
-  - tests/nist/interagency_report.yaml
-  - tests/nist/monograph.yaml
-  - tests/nist/ncstar.yaml
-  - tests/nist/nsrds.yaml
-  - tests/nist/owmwp.yaml
-  - tests/nist/special_publication.yaml
-  - tests/nist/technical_note.yaml
-  - tests/provenance.yaml
+  - reference-docs/cen_cenelec/SUMMARY.txt
+  - reference-docs/cen_cenelec/identifiers/fail/unknown.txt
+  - reference-docs/cen_cenelec/identifiers/full/cen.txt
+  - reference-docs/cen_cenelec/identifiers/pass/cen.txt
+  - reference-docs/cen_cenelec/identifiers/pass/european_norm.txt
+  - reference-docs/cen_cenelec/identifiers/pass/technical_report.txt
+  - reference-docs/cen_cenelec/identifiers/pass/technical_specification.txt
+  - tests/cen_cenelec/_debt.yaml
+  - tests/cen_cenelec/_negative.yaml
+  - tests/cen_cenelec/adopted_european_norm.yaml
+  - tests/cen_cenelec/amendment.yaml
+  - tests/cen_cenelec/cen_report.yaml
+  - tests/cen_cenelec/cen_workshop_agreement.yaml
+  - tests/cen_cenelec/consolidated_identifier.yaml
+  - tests/cen_cenelec/corrigendum.yaml
+  - tests/cen_cenelec/european_norm.yaml
+  - tests/cen_cenelec/european_prestandard.yaml
+  - tests/cen_cenelec/european_specification.yaml
+  - tests/cen_cenelec/fragment.yaml
 ruby:
-  version: 3.4.10
-  platform: aarch64-linux
+  version: 4.0.7
+  platform: arm64-darwin23
 counts:
   flavors: 52
   payloads: 437
-  cases: 128555
+  cases: 128561
   aliases: 11804
-  negatives: 572
+  negatives: 571
 payloads:
 - path: adobe/_normalization.yaml
   sha256: 6c781ba0c6ca52f23abb96b01ecdcee22924b3940d311a7463860c4a14149b95
@@ -424,56 +430,56 @@ payloads:
   sha256: 2bd5f86db90ae2565f2e374faa0ec83c5ca1515886c6dc3ab2f4d2c44955f12b
   bytes: 13212
 - path: cen_cenelec/_debt.yaml
-  sha256: c2d27350fc3399ed94584fc3b9316bc49cbdf0a2a695d8756f9b675c51010497
-  bytes: 3347
+  sha256: 5b3647cfe358700204f71ed8d6e4b4692512030915a3992f37b7fa28e36c5cc0
+  bytes: 3272
 - path: cen_cenelec/_negative.yaml
-  sha256: aa0ceac1c40f1046f3c1cdce67c99404df5f27aeef0782b04be03a9887a5cdb2
-  bytes: 1096
+  sha256: 73d00c55de056ec4f1e258377e4da030ee42e26e381edbe1b240e7bd61e43e28
+  bytes: 988
 - path: cen_cenelec/_normalization.yaml
   sha256: 59e2961a79dcbb6db2502965518ee888ab475fbd6fc41afdb00d61680d53447a
   bytes: 571
 - path: cen_cenelec/adopted_european_norm.yaml
-  sha256: 358222bd8323cf39dcb3b7b60d7097065abb3e27ab479e2ab28d85299feb1220
+  sha256: 336166d21bd69de4431aa61ce2167ae9d8b16a9c71626b3a88ef22a3451f659a
   bytes: 5687
 - path: cen_cenelec/amendment.yaml
-  sha256: bae0306da1d6d9293ecaf9a1535ceb1c497d64177a94ff699a23cec76c2ee546
+  sha256: b3f21703bea205227f03169e5245ee15bda8455135181adc54d611d724f988da
   bytes: 4963
 - path: cen_cenelec/cen_report.yaml
-  sha256: 4293cd8cf3349fcead5b33298ae0968a83e330cb9f02915b91d854d69f41d2ab
+  sha256: 06f4028021726101aa672bceb5203382b7628ef0ea1876159093088017cace95
   bytes: 4733
 - path: cen_cenelec/cen_workshop_agreement.yaml
-  sha256: d768e1a466960d920e70d33b5cb58851e5377af61c1931f89a7ba38e037ccb2c
+  sha256: ea9cb8a9e5cbdfc0541dfdf89b6f7eb9e798c8f9a3f491db6840e645169324f0
   bytes: 262
 - path: cen_cenelec/consolidated_identifier.yaml
-  sha256: 0ad9b881b550fb04f13b937d69b8a787c23708e446478bfe031af9fb92b1cfa7
+  sha256: ab765b85bf97c3fc19e9ec181a5fe4e61b0b2149870f549a8968079b579782c0
   bytes: 10673
 - path: cen_cenelec/corrigendum.yaml
-  sha256: beb79e791d07e06957305c6293c4dbc0e39a3fef5c9c9250d65b436883802c62
+  sha256: 5bbfeefda5485b977568ae371805732a82ed0b412239835e507adbace52b1bcf
   bytes: 5033
 - path: cen_cenelec/european_norm.yaml
-  sha256: ce693ee1d14e77699179d1dd12020cfaadf864f804258fe17c79a5431a0f1d41
-  bytes: 15040
+  sha256: 017c46f3dafa5633b3747e02764dd4c6f34e89f1cd4fd894deafe64a3cbe0a26
+  bytes: 16051
 - path: cen_cenelec/european_prestandard.yaml
-  sha256: fd466ebd7585590ba72be40c4f399c515572c605e6929e8d3e3bae475e878d9d
+  sha256: 5cf8b9acf8dee131f682817a476147d7b0db2d5e41eab378474ba7964ebc9982
   bytes: 1741
 - path: cen_cenelec/european_specification.yaml
-  sha256: a16bf003ea29580c7fdcfaa05e98fe63dc4dcaa56df93041095145f4a8e37be1
+  sha256: 0dff3948b6452525bac13eeb2c992d2157a29741e7ab72ed4f7760c3c5e9951f
   bytes: 514
 - path: cen_cenelec/fragment.yaml
-  sha256: d4df6b2867072f07f5eafdc1373890be507dab1d411dd74f22c474ee265bfecc
+  sha256: 9956dcc5a43f54bd84a0742a85e0d65549ac2f453ee89d75043f594942ea8af3
   bytes: 426
 - path: cen_cenelec/guide.yaml
   sha256: c33884dc028dc4f63098b948a7e6a3e32704d1ea00c1276383e20de2956ae01f
   bytes: 2686
 - path: cen_cenelec/harmonization_document.yaml
-  sha256: 7e53001ceaebb2ebd82baf75f6b8bce968d8f007403fcf0e20567279f08c165b
+  sha256: ce44ba370009a3c6db020bdcd4bfa8a1d5c636e72f96cac9747d41eaad9df537
   bytes: 1916
 - path: cen_cenelec/technical_report.yaml
   sha256: d7f73dea933acf66c1c7b9db46f04c8b6b7746de14e918e004716da2f9ac2b5e
   bytes: 1875
 - path: cen_cenelec/technical_specification.yaml
-  sha256: 7e14414db57836767e9a8ee657d3d89cbd885e41a3c4178a8d5b9b9b9445a094
-  bytes: 1057
+  sha256: 030b024c5a18c4a69e58da473189c74eb576dc4858272c24bcf168995b0dd1c7
+  bytes: 2292
 - path: cen_pfs/_debt.yaml
   sha256: 73dd95eb7237c2e0b4989696d0eb463a6f65708abb40b5b2f4d2dcee26392224
   bytes: 8147
