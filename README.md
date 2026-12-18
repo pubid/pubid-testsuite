@@ -97,5 +97,5 @@ CLEAN flavors hard-gate; DIRTY flavors report as the known defect ledger
 
 ## By the numbers
 
-<!-- counts:flavors=53 --> flavors · <!-- counts:cases=128568 --> cases.
+<!-- counts:flavors=53 --> flavors · <!-- counts:cases=128577 --> cases.
 The structure validator recomputes these and fails on drift.
