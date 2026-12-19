@@ -956,7 +956,7 @@
     human: BS EN 573-3:2009
     urn: urn:bsi:bs:573:-3:2009
   style: v3
-- id: bsi_pfs.adopted_european_norm.0415
+- id: bsi_pfs.adopted_european_norm.0416
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -968,7 +968,7 @@
     human: BS EN 60068-2-1:1993
     urn: urn:bsi:bs:60068:-2-1:1993
   style: v3
-- id: bsi_pfs.adopted_european_norm.0416
+- id: bsi_pfs.adopted_european_norm.0417
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -980,7 +980,7 @@
     human: BS EN 60068-2-31:1993
     urn: urn:bsi:bs:60068:-2-31:1993
   style: v3
-- id: bsi_pfs.adopted_european_norm.0417
+- id: bsi_pfs.adopted_european_norm.0418
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -992,7 +992,7 @@
     human: BS EN 60068-2-39:1999
     urn: urn:bsi:bs:60068:-2-39:1999
   style: v3
-- id: bsi_pfs.adopted_european_norm.0418
+- id: bsi_pfs.adopted_european_norm.0419
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1004,7 +1004,7 @@
     human: BS EN 60068-2-45:1993
     urn: urn:bsi:bs:60068:-2-45:1993
   style: v3
-- id: bsi_pfs.adopted_european_norm.0419
+- id: bsi_pfs.adopted_european_norm.0420
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1016,7 +1016,7 @@
     human: BS EN 60068-2-47:1993
     urn: urn:bsi:bs:60068:-2-47:1993
   style: v3
-- id: bsi_pfs.adopted_european_norm.0420
+- id: bsi_pfs.adopted_european_norm.0421
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1028,7 +1028,7 @@
     human: BS EN 60249-1:1993
     urn: urn:bsi:bs:60249:-1:1993
   style: v3
-- id: bsi_pfs.adopted_european_norm.0421
+- id: bsi_pfs.adopted_european_norm.0422
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1040,7 +1040,7 @@
     human: BS EN 60255-1-00:1997
     urn: urn:bsi:bs:60255:-1-00:1997
   style: v3
-- id: bsi_pfs.adopted_european_norm.0422
+- id: bsi_pfs.adopted_european_norm.0423
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1052,7 +1052,7 @@
     human: BS EN 60335-2-103:2003
     urn: urn:bsi:bs:60335:-2-103:2003
   style: v3
-- id: bsi_pfs.adopted_european_norm.0423
+- id: bsi_pfs.adopted_european_norm.0424
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1064,7 +1064,49 @@
     human: BS EN 60477-2:1999
     urn: urn:bsi:bs:60477:-2:1999
   style: v3
-- id: bsi_pfs.adopted_european_norm.0424
+- id: bsi_pfs.adopted_european_norm.0425
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60477'
+        year: '1999'
+      implicit_adoption: true
+  representations:
+    human: BS EN 60477:1999
+    urn: urn:bsi:bs:60477:1999
+  style: v3
+- id: bsi_pfs.adopted_european_norm.0426
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60523'
+        year: '1993'
+      implicit_adoption: true
+  representations:
+    human: BS EN 60523:1993
+    urn: urn:bsi:bs:60523:1993
+  style: v3
+- id: bsi_pfs.adopted_european_norm.0427
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60524'
+        year: '1993'
+      implicit_adoption: true
+  representations:
+    human: BS EN 60524:1993
+    urn: urn:bsi:bs:60524:1993
+  style: v3
+- id: bsi_pfs.adopted_european_norm.0428
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1076,7 +1118,7 @@
     human: BS EN 60534-2-1:1993
     urn: urn:bsi:bs:60534:-2-1:1993
   style: v3
-- id: bsi_pfs.adopted_european_norm.0425
+- id: bsi_pfs.adopted_european_norm.0429
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1088,7 +1130,35 @@
     human: BS EN 60534-2-2:1993
     urn: urn:bsi:bs:60534:-2-2:1993
   style: v3
-- id: bsi_pfs.adopted_european_norm.0426
+- id: bsi_pfs.adopted_european_norm.0430
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60564'
+        year: '1993'
+      implicit_adoption: true
+  representations:
+    human: BS EN 60564:1993
+    urn: urn:bsi:bs:60564:1993
+  style: v3
+- id: bsi_pfs.adopted_european_norm.0431
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60618'
+        year: '1999'
+      implicit_adoption: true
+  representations:
+    human: BS EN 60618:1999
+    urn: urn:bsi:bs:60618:1999
+  style: v3
+- id: bsi_pfs.adopted_european_norm.0432
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1100,7 +1170,7 @@
     human: BS EN 60626-2:2009
     urn: urn:bsi:bs:60626:-2:2009
   style: v3
-- id: bsi_pfs.adopted_european_norm.0427
+- id: bsi_pfs.adopted_european_norm.0433
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1112,7 +1182,21 @@
     human: BS EN 60641-3-1:1994
     urn: urn:bsi:bs:60641:-3-1:1994
   style: v3
-- id: bsi_pfs.adopted_european_norm.0428
+- id: bsi_pfs.adopted_european_norm.0434
+  identifier:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60644'
+        year: '1993'
+      implicit_adoption: true
+  representations:
+    human: BS EN 60644:1993
+    urn: urn:bsi:bs:60644:1993
+  style: v3
+- id: bsi_pfs.adopted_european_norm.0435
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1124,7 +1208,7 @@
     human: BS EN 60654-2:1998
     urn: urn:bsi:bs:60654:-2:1998
   style: v3
-- id: bsi_pfs.adopted_european_norm.0434
+- id: bsi_pfs.adopted_european_norm.0441
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1136,7 +1220,7 @@
     human: BS EN 61439-2:2009
     urn: urn:bsi:bs:61439:-2:2009
   style: v3
-- id: bsi_pfs.adopted_european_norm.0435
+- id: bsi_pfs.adopted_european_norm.0442
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1148,7 +1232,7 @@
     human: BS EN 61672-1:2003
     urn: urn:bsi:bs:61672:-1:2003
   style: v3
-- id: bsi_pfs.adopted_european_norm.0436
+- id: bsi_pfs.adopted_european_norm.0443
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1159,7 +1243,7 @@
     human: BS EN 61753-022-13
     urn: urn:bsi:bs:61753:-022-13
   style: v3
-- id: bsi_pfs.adopted_european_norm.0438
+- id: bsi_pfs.adopted_european_norm.0445
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1171,7 +1255,7 @@
     human: BS EN 61937-11:2010
     urn: urn:bsi:bs:61937:-11:2010
   style: v3
-- id: bsi_pfs.adopted_european_norm.0439
+- id: bsi_pfs.adopted_european_norm.0446
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1183,7 +1267,7 @@
     human: BS EN 61937-6:2002
     urn: urn:bsi:bs:61937:-6:2002
   style: v3
-- id: bsi_pfs.adopted_european_norm.0441
+- id: bsi_pfs.adopted_european_norm.0448
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1195,7 +1279,7 @@
     human: BS EN 62305-2:2012
     urn: urn:bsi:bs:62305:-2:2012
   style: v3
-- id: bsi_pfs.adopted_european_norm.0442
+- id: bsi_pfs.adopted_european_norm.0449
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1207,7 +1291,7 @@
     human: BS EN 62321-5:2014
     urn: urn:bsi:bs:62321:-5:2014
   style: v3
-- id: bsi_pfs.adopted_european_norm.0443
+- id: bsi_pfs.adopted_european_norm.0450
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1218,7 +1302,7 @@
     human: BS EN 682:2002
     urn: urn:bsi:bs:682:2002
   style: v3
-- id: bsi_pfs.adopted_european_norm.0446
+- id: bsi_pfs.adopted_european_norm.0453
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1230,7 +1314,7 @@
     human: BS EN 998-2:2016
     urn: urn:bsi:bs:998:-2:2016
   style: v3
-- id: bsi_pfs.adopted_european_norm.0448
+- id: bsi_pfs.adopted_european_norm.0454
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1244,71 +1328,7 @@
     human: BS EN IEC 60079-0:2018
     urn: urn:bsi:bs:60079:-0:2018
   style: v3
-- id: bsi_pfs.adopted_european_norm.0449
-  identifier:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iec:international-standard
-        number: '60477'
-        year: '1999'
-  representations:
-    human: BS EN IEC 60477:1999
-    urn: urn:bsi:bs:60477:1999
-  style: v3
-  non_normalized_aliases:
-  - spelling: BS EN 60477:1999
-    style: v3
-- id: bsi_pfs.adopted_european_norm.0450
-  identifier:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iec:international-standard
-        number: '60523'
-        year: '1993'
-  representations:
-    human: BS EN IEC 60523:1993
-    urn: urn:bsi:bs:60523:1993
-  style: v3
-  non_normalized_aliases:
-  - spelling: BS EN 60523:1993
-    style: v3
-- id: bsi_pfs.adopted_european_norm.0451
-  identifier:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iec:international-standard
-        number: '60524'
-        year: '1993'
-  representations:
-    human: BS EN IEC 60524:1993
-    urn: urn:bsi:bs:60524:1993
-  style: v3
-  non_normalized_aliases:
-  - spelling: BS EN 60524:1993
-    style: v3
-- id: bsi_pfs.adopted_european_norm.0452
-  identifier:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iec:international-standard
-        number: '60564'
-        year: '1993'
-  representations:
-    human: BS EN IEC 60564:1993
-    urn: urn:bsi:bs:60564:1993
-  style: v3
-  non_normalized_aliases:
-  - spelling: BS EN 60564:1993
-    style: v3
-- id: bsi_pfs.adopted_european_norm.0453
+- id: bsi_pfs.adopted_european_norm.0455
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1324,7 +1344,7 @@
     human: BS EN IEC 60601-1/FRAG1
     urn: urn:bsi:bs:60601:-1
   style: v3
-- id: bsi_pfs.adopted_european_norm.0454
+- id: bsi_pfs.adopted_european_norm.0456
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1340,7 +1360,7 @@
     human: BS EN IEC 60601-1/FRAG11
     urn: urn:bsi:bs:60601:-1
   style: v3
-- id: bsi_pfs.adopted_european_norm.0455
+- id: bsi_pfs.adopted_european_norm.0457
   identifier:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1356,38 +1376,6 @@
     human: BS EN IEC 60601-1/FRAG2
     urn: urn:bsi:bs:60601:-1
   style: v3
-- id: bsi_pfs.adopted_european_norm.0456
-  identifier:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iec:international-standard
-        number: '60618'
-        year: '1999'
-  representations:
-    human: BS EN IEC 60618:1999
-    urn: urn:bsi:bs:60618:1999
-  style: v3
-  non_normalized_aliases:
-  - spelling: BS EN 60618:1999
-    style: v3
-- id: bsi_pfs.adopted_european_norm.0457
-  identifier:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iec:international-standard
-        number: '60644'
-        year: '1993'
-  representations:
-    human: BS EN IEC 60644:1993
-    urn: urn:bsi:bs:60644:1993
-  style: v3
-  non_normalized_aliases:
-  - spelling: BS EN 60644:1993
-    style: v3
 - id: bsi_pfs.adopted_european_norm.0458
   identifier:
     _type: pubid:bsi:adopted-european-norm
