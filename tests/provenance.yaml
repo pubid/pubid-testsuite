@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: fc9ac6c3d891f0c26b1beb40777876bf3453725b
+  commit: bdbe08dde930756b6459d938afb6d0544be3bbbf
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.14.1
@@ -96,29 +96,9 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: bf7474bc2fde2f2938bfc7e7900a58509ab6c627
-  clean: false
-  dirty_paths:
-  - README.md
-  - reference-docs/bsi/identifiers/pass/adopted_european_norm.txt
-  - reference-docs/bsi/identifiers/pass/consolidated_identifier.txt
-  - reference-docs/bsi_pfs/identifiers/pass/adopted_european_norm.txt
-  - reference-docs/bsi_pfs/identifiers/pass/consolidated_identifier.txt
-  - reference-docs/cen_cenelec/identifiers/full/cen.txt
-  - reference-docs/cen_cenelec/identifiers/pass/adopted_european_norm.txt
-  - reference-docs/cen_pfs/identifiers/full/cen.txt
-  - reference-docs/cen_pfs/identifiers/pass/adopted_european_norm.txt
-  - tests/bsi/_debt.yaml
-  - tests/bsi/_normalization.yaml
-  - tests/bsi/adopted_european_norm.yaml
-  - tests/bsi/consolidated_identifier.yaml
-  - tests/bsi/expert_commentary.yaml
-  - tests/bsi_pfs/_debt.yaml
-  - tests/bsi_pfs/_normalization.yaml
-  - tests/bsi_pfs/adopted_european_norm.yaml
-  - tests/bsi_pfs/consolidated_identifier.yaml
-  - tests/cen_cenelec/adopted_european_norm.yaml
-  - tests/cen_cenelec/amendment.yaml
+  commit: 4d88076528bd15416e6c10eef936ab764cd1319d
+  clean: true
+  dirty_paths: []
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
