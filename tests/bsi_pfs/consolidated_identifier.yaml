@@ -671,7 +671,46 @@
     human: BS EN 55016-1-5:2004+A1:2012
     urn: urn:bsi:bs:55016:-1-5:2004:amd:1:2012
   style: v3
-- id: bsi_pfs.consolidated_identifier.0429
+- id: bsi_pfs.consolidated_identifier.0415
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '60065'
+            year: '2014'
+          implicit_adoption: true
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '60065'
+          year: '2014'
+        implicit_adoption: true
+    - _type: pubid:bsi:amendment
+      number: '11'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '60065'
+            year: '2014'
+          implicit_adoption: true
+      year: '2017'
+  representations:
+    human: BS EN 60065:2014+A11:2017
+    urn: urn:bsi:bs:60065:2014:amd:11:2017
+  style: v3
+- id: bsi_pfs.consolidated_identifier.0436
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -704,7 +743,7 @@
     human: BS EN 60670-21:2007+A11:2023
     urn: urn:bsi:bs:60670:-21:2007:amd:11:2023
   style: v3
-- id: bsi_pfs.consolidated_identifier.0430
+- id: bsi_pfs.consolidated_identifier.0437
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -737,7 +776,7 @@
     human: BS EN 60702-1:2002+A1:2015
     urn: urn:bsi:bs:60702:-1:2002:amd:1:2015
   style: v3
-- id: bsi_pfs.consolidated_identifier.0431
+- id: bsi_pfs.consolidated_identifier.0438
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -770,7 +809,7 @@
     human: BS EN 60702-2:2002+A1:2015
     urn: urn:bsi:bs:60702:-2:2002:amd:1:2015
   style: v3
-- id: bsi_pfs.consolidated_identifier.0432
+- id: bsi_pfs.consolidated_identifier.0439
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -803,7 +842,7 @@
     human: BS EN 60730-2-19:2002+A2:2008
     urn: urn:bsi:bs:60730:-2-19:2002:amd:2:2008
   style: v3
-- id: bsi_pfs.consolidated_identifier.0433
+- id: bsi_pfs.consolidated_identifier.0440
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -836,7 +875,7 @@
     human: BS EN 60898-1:2019+A11:2024
     urn: urn:bsi:bs:60898:-1:2019:amd:11:2024
   style: v3
-- id: bsi_pfs.consolidated_identifier.0437
+- id: bsi_pfs.consolidated_identifier.0444
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -866,7 +905,7 @@
     human: BS EN 618:2002+A1:2010
     urn: urn:bsi:bs:618:2002:amd:1:2010
   style: v3
-- id: bsi_pfs.consolidated_identifier.0440
+- id: bsi_pfs.consolidated_identifier.0447
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -899,7 +938,7 @@
     human: BS EN 61937-6:2006+A1:2014
     urn: urn:bsi:bs:61937:-6:2006:amd:1:2014
   style: v3
-- id: bsi_pfs.consolidated_identifier.0444
+- id: bsi_pfs.consolidated_identifier.0451
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -932,7 +971,7 @@
     human: BS EN 81-70:2021+A1:2022
     urn: urn:bsi:bs:81:-70:2021:amd:1:2022
   style: v3
-- id: bsi_pfs.consolidated_identifier.0445
+- id: bsi_pfs.consolidated_identifier.0452
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -962,45 +1001,6 @@
     human: BS EN 836:1997+A4:2011
     urn: urn:bsi:bs:836:1997:amd:4:2011
   style: v3
-- id: bsi_pfs.consolidated_identifier.0447
-  identifier:
-    _type: pubid:bsi:consolidated-identifier
-    relations:
-    - type: consolidates
-      targets:
-      - _type: pubid:bsi:adopted-european-norm
-        base:
-          _type: pubid:cencenelec:adopted-european-norm
-          adopted:
-            _type: pubid:iec:international-standard
-            number: '60065'
-            year: '2014'
-    identifiers:
-    - _type: pubid:bsi:adopted-european-norm
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iec:international-standard
-          number: '60065'
-          year: '2014'
-    - _type: pubid:bsi:amendment
-      number: '11'
-      base:
-        _type: pubid:bsi:adopted-european-norm
-        base:
-          _type: pubid:cencenelec:adopted-european-norm
-          adopted:
-            _type: pubid:iec:international-standard
-            number: '60065'
-            year: '2014'
-      year: '2017'
-  representations:
-    human: BS EN IEC 60065:2014+A11:2017
-    urn: urn:bsi:bs:60065:2014:amd:11:2017
-  style: v3
-  non_normalized_aliases:
-  - spelling: BS EN 60065:2014+A11:2017
-    style: v3
 - id: bsi_pfs.consolidated_identifier.0463
   identifier:
     _type: pubid:bsi:consolidated-identifier
