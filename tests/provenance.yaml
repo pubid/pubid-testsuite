@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: e8aac2d9e64544e3962bf10521bce4a1189ec78f
+  commit: 0134c8d6d3a5c4b2b22341181c4fcef5b5af7ba2
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.14.1
@@ -96,29 +96,9 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 6891e0b2e9ef506dddefb826961753b900cafb8b
-  clean: false
-  dirty_paths:
-  - README.md
-  - reference-docs/iec/SUMMARY.txt
-  - reference-docs/iec/identifiers/full/complete.txt
-  - reference-docs/iec/identifiers/pass/amendment.txt
-  - reference-docs/iec/identifiers/pass/corrigendum.txt
-  - reference-docs/iec/identifiers/pass/fragment_identifier.txt
-  - reference-docs/iec/identifiers/pass/international_standard.txt
-  - reference-docs/iec/identifiers/pass/vap_identifier.txt
-  - tests/iec/_normalization.yaml
-  - tests/iec/amendment.yaml
-  - tests/iec/corrigendum.yaml
-  - tests/iec/fragment_identifier.yaml
-  - tests/iec/guide.yaml
-  - tests/iec/international_standard.yaml
-  - tests/iec/interpretation_sheet.yaml
-  - tests/iec/operational_document.yaml
-  - tests/iec/publicly_available_specification.yaml
-  - tests/iec/sheet_identifier.yaml
-  - tests/iec/societal_technology_trend_report.yaml
-  - tests/iec/systems_reference_document.yaml
+  commit: 6380e74d6b80e4747090088bf09ebf66fb641945
+  clean: true
+  dirty_paths: []
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
