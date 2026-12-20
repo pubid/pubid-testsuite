@@ -3,4 +3,8 @@
 # Maintained by review (move a candidate row's input here to reject it);
 # the flywheel only reads this file.
 schema: pubid-testsuite/flywheel-rejected/1
-rows: []
+rows:
+- input: 'IEC [{digit: "6"}, {digit: "0"}, {digit: "6"}, {digit: "0"}, {digit: "1"},
+    {dash: "-"}, {digit: "1"}]/FRAG[{digit: "1"}] ED4'
+  reason: 'malformed source artifact: a YAML template leaked as the dataset project
+    title; not a designation'

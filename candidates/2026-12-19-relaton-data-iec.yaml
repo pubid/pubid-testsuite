@@ -4,17 +4,6 @@ source: relaton-data-iec
 round: '2026-12-19'
 scan_note: 'scan: full @ 41ba6ae38507'
 rows:
-- input: 'IEC [{digit: "6"}, {digit: "0"}, {digit: "6"}, {digit: "0"}, {digit: "1"},
-    {dash: "-"}, {digit: "1"}]/FRAG[{digit: "1"}] ED4'
-  kind: accept
-  flavor: iec
-  classification: grammar_gap
-  occurrences: 1
-  source: relaton-data-iec
-  source_url: https://github.com/relaton/relaton-data-iec/blob/41ba6ae38507ad3d9715123d3d718418c584cd05/data/projects/iec-[{digit-"6"}-{digit-"0"}-{digit-"6"}-{digit-"0"}-{digit-"1"}-{dash-"-"}-{digit-"1"}]-frag[{digit-"1"}]-ed4.yaml
-  harvested_at: '2026-12-19'
-  dataset_commit: 41ba6ae38507ad3d9715123d3d718418c584cd05
-  dataset_ref: v2
 - input: CISPR 32/FRAG4 ED1
   kind: accept
   flavor: iec
