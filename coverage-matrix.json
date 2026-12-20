@@ -1,15 +1,16 @@
 {
   "format": "pubid-testsuite/coverage-matrix/1",
-  "generated_at": "2026-11-30T05:41:07Z",
+  "generated_at": "2026-12-19T08:09:24Z",
   "generator": "tools/harvest (the attestation flywheel, pubid/pubid-testsuite#131)",
   "corpus": {
-    "flavors": 52,
-    "cases": 128859
+    "flavors": 53,
+    "cases": 131092
   },
   "queue": {
-    "rows": 600,
+    "rows": 1100,
     "by_classification": {
-      "grammar_gap": 600
+      "grammar_gap": 601,
+      "parses_clean": 499
     }
   },
   "sources": [
@@ -17,15 +18,83 @@
       "source": "relaton-data-iec",
       "status": "ok",
       "scan_mode": "full",
-      "pool_unique": 65947,
-      "covered": 7786,
+      "pool_unique": 66122,
+      "covered": 10316,
       "classified": {
-        "parses_clean": 54949,
-        "grammar_gap": 1363,
-        "new_flavor": 1849
+        "parses_clean": 55805,
+        "grammar_gap": 1
       },
-      "proposed": 600,
-      "overflow": 57561
+      "proposed": 500,
+      "overflow": 55306,
+      "extract_errors": 11
+    },
+    {
+      "source": "relaton-data-iso",
+      "status": "ok",
+      "scan_mode": "full",
+      "pool_unique": 200768,
+      "covered": 8236,
+      "classified": {
+        "parses_clean": 192365,
+        "grammar_gap": 21,
+        "new_flavor": 146
+      },
+      "proposed": 0,
+      "overflow": 0,
+      "extract_errors": 22
+    },
+    {
+      "source": "relaton-data-ieee",
+      "status": "ok",
+      "scan_mode": "full",
+      "pool_unique": 43145,
+      "covered": 8926,
+      "classified": {
+        "parses_clean": 4024,
+        "grammar_gap": 12658,
+        "new_flavor": 17537
+      },
+      "proposed": 0,
+      "overflow": 0,
+      "extract_errors": 0
+    },
+    {
+      "source": "relaton-data-itu",
+      "status": "ok",
+      "scan_mode": "full",
+      "pool_unique": 22116,
+      "covered": 1762,
+      "classified": {
+        "parses_clean": 20112,
+        "new_flavor": 242
+      },
+      "proposed": 0,
+      "overflow": 0,
+      "extract_errors": 0
+    },
+    {
+      "source": "relaton-data-iala",
+      "status": "ok",
+      "scan_mode": "full",
+      "pool_unique": 891,
+      "covered": 863,
+      "classified": {
+        "parses_clean": 28
+      },
+      "proposed": 0,
+      "overflow": 0,
+      "extract_errors": 0
+    },
+    {
+      "source": "relaton-data-wmo",
+      "status": "ok",
+      "scan_mode": "full",
+      "pool_unique": 0,
+      "covered": 0,
+      "classified": {},
+      "proposed": 0,
+      "overflow": 0,
+      "extract_errors": 0
     }
   ],
   "flavors": [
@@ -47,11 +116,17 @@
       "canonical": 39,
       "debt": 4,
       "negatives": 4,
-      "harvest_pool": 0,
+      "harvest_pool": 17,
       "proposed": 0,
       "queue": 0,
       "thin": false,
-      "sources": []
+      "sources": [
+        {
+          "source": "relaton-data-ieee",
+          "pool": 17,
+          "proposed": 0
+        }
+      ]
     },
     {
       "flavor": "ansi",
@@ -59,14 +134,14 @@
       "canonical": 196,
       "debt": 0,
       "negatives": 0,
-      "harvest_pool": 6,
+      "harvest_pool": 267,
       "proposed": 0,
       "queue": 0,
-      "thin": false,
+      "thin": true,
       "sources": [
         {
-          "source": "relaton-data-iec",
-          "pool": 6,
+          "source": "relaton-data-ieee",
+          "pool": 267,
           "proposed": 0
         }
       ]
@@ -113,14 +188,14 @@
       "canonical": 727,
       "debt": 0,
       "negatives": 0,
-      "harvest_pool": 5,
+      "harvest_pool": 1,
       "proposed": 0,
       "queue": 0,
       "thin": false,
       "sources": [
         {
-          "source": "relaton-data-iec",
-          "pool": 5,
+          "source": "relaton-data-iso",
+          "pool": 1,
           "proposed": 0
         }
       ]
@@ -131,17 +206,11 @@
       "canonical": 248,
       "debt": 0,
       "negatives": 0,
-      "harvest_pool": 1,
+      "harvest_pool": 0,
       "proposed": 0,
       "queue": 0,
       "thin": false,
-      "sources": [
-        {
-          "source": "relaton-data-iec",
-          "pool": 1,
-          "proposed": 0
-        }
-      ]
+      "sources": []
     },
     {
       "flavor": "bipm",
@@ -157,10 +226,10 @@
     },
     {
       "flavor": "bsi",
-      "cases": 1662,
-      "canonical": 1500,
-      "debt": 84,
-      "negatives": 78,
+      "cases": 1651,
+      "canonical": 1522,
+      "debt": 57,
+      "negatives": 72,
       "harvest_pool": 0,
       "proposed": 0,
       "queue": 0,
@@ -169,10 +238,10 @@
     },
     {
       "flavor": "bsi_pfs",
-      "cases": 2378,
-      "canonical": 843,
-      "debt": 1457,
-      "negatives": 78,
+      "cases": 2363,
+      "canonical": 853,
+      "debt": 1438,
+      "negatives": 72,
       "harvest_pool": 0,
       "proposed": 0,
       "queue": 0,
@@ -185,11 +254,17 @@
       "canonical": 189,
       "debt": 0,
       "negatives": 8,
-      "harvest_pool": 0,
+      "harvest_pool": 1,
       "proposed": 0,
       "queue": 0,
       "thin": false,
-      "sources": []
+      "sources": [
+        {
+          "source": "relaton-data-iso",
+          "pool": 1,
+          "proposed": 0
+        }
+      ]
     },
     {
       "flavor": "calconnect_pfs",
@@ -205,8 +280,8 @@
     },
     {
       "flavor": "ccsds",
-      "cases": 490,
-      "canonical": 490,
+      "cases": 491,
+      "canonical": 491,
       "debt": 0,
       "negatives": 0,
       "harvest_pool": 0,
@@ -217,10 +292,10 @@
     },
     {
       "flavor": "cen_cenelec",
-      "cases": 219,
-      "canonical": 189,
-      "debt": 16,
-      "negatives": 14,
+      "cases": 220,
+      "canonical": 200,
+      "debt": 11,
+      "negatives": 9,
       "harvest_pool": 0,
       "proposed": 0,
       "queue": 0,
@@ -229,10 +304,10 @@
     },
     {
       "flavor": "cen_pfs",
-      "cases": 229,
+      "cases": 239,
       "canonical": 190,
-      "debt": 25,
-      "negatives": 14,
+      "debt": 40,
+      "negatives": 9,
       "harvest_pool": 0,
       "proposed": 0,
       "queue": 0,
@@ -241,15 +316,21 @@
     },
     {
       "flavor": "cie",
-      "cases": 365,
-      "canonical": 365,
+      "cases": 366,
+      "canonical": 366,
       "debt": 0,
       "negatives": 0,
-      "harvest_pool": 0,
+      "harvest_pool": 7,
       "proposed": 0,
       "queue": 0,
       "thin": false,
-      "sources": []
+      "sources": [
+        {
+          "source": "relaton-data-iso",
+          "pool": 7,
+          "proposed": 0
+        }
+      ]
     },
     {
       "flavor": "csa",
@@ -349,8 +430,8 @@
     },
     {
       "flavor": "evs",
-      "cases": 35,
-      "canonical": 35,
+      "cases": 53,
+      "canonical": 53,
       "debt": 0,
       "negatives": 0,
       "harvest_pool": 0,
@@ -389,11 +470,17 @@
       "canonical": 880,
       "debt": 6,
       "negatives": 6,
-      "harvest_pool": 0,
+      "harvest_pool": 28,
       "proposed": 0,
       "queue": 0,
       "thin": false,
-      "sources": []
+      "sources": [
+        {
+          "source": "relaton-data-iala",
+          "pool": 28,
+          "proposed": 0
+        }
+      ]
     },
     {
       "flavor": "iana",
@@ -409,48 +496,74 @@
     },
     {
       "flavor": "idf",
-      "cases": 65,
-      "canonical": 65,
-      "debt": 0,
-      "negatives": 0,
-      "harvest_pool": 0,
+      "cases": 95,
+      "canonical": 77,
+      "debt": 9,
+      "negatives": 9,
+      "harvest_pool": 20,
       "proposed": 0,
       "queue": 0,
       "thin": false,
-      "sources": []
+      "sources": [
+        {
+          "source": "relaton-data-iso",
+          "pool": 20,
+          "proposed": 0
+        }
+      ]
     },
     {
       "flavor": "iec",
-      "cases": 12619,
-      "canonical": 12357,
-      "debt": 130,
-      "negatives": 132,
-      "harvest_pool": 49866,
-      "proposed": 600,
-      "queue": 600,
+      "cases": 15139,
+      "canonical": 14880,
+      "debt": 128,
+      "negatives": 131,
+      "harvest_pool": 85854,
+      "proposed": 500,
+      "queue": 1100,
       "thin": true,
       "sources": [
         {
           "source": "relaton-data-iec",
-          "pool": 49866,
-          "proposed": 600
+          "pool": 49725,
+          "proposed": 500
+        },
+        {
+          "source": "relaton-data-iso",
+          "pool": 36044,
+          "proposed": 0
+        },
+        {
+          "source": "relaton-data-ieee",
+          "pool": 85,
+          "proposed": 0
         }
       ]
     },
     {
       "flavor": "ieee",
-      "cases": 9888,
-      "canonical": 9414,
-      "debt": 137,
-      "negatives": 337,
-      "harvest_pool": 317,
+      "cases": 9553,
+      "canonical": 9358,
+      "debt": 136,
+      "negatives": 59,
+      "harvest_pool": 17188,
       "proposed": 0,
       "queue": 0,
-      "thin": false,
+      "thin": true,
       "sources": [
         {
           "source": "relaton-data-iec",
-          "pool": 317,
+          "pool": 284,
+          "proposed": 0
+        },
+        {
+          "source": "relaton-data-iso",
+          "pool": 760,
+          "proposed": 0
+        },
+        {
+          "source": "relaton-data-ieee",
+          "pool": 16144,
           "proposed": 0
         }
       ]
@@ -497,14 +610,29 @@
       "canonical": 7652,
       "debt": 6,
       "negatives": 3,
-      "harvest_pool": 6117,
+      "harvest_pool": 161731,
       "proposed": 0,
       "queue": 0,
-      "thin": false,
+      "thin": true,
       "sources": [
         {
           "source": "relaton-data-iec",
-          "pool": 6117,
+          "pool": 5797,
+          "proposed": 0
+        },
+        {
+          "source": "relaton-data-iso",
+          "pool": 155553,
+          "proposed": 0
+        },
+        {
+          "source": "relaton-data-ieee",
+          "pool": 54,
+          "proposed": 0
+        },
+        {
+          "source": "relaton-data-itu",
+          "pool": 327,
           "proposed": 0
         }
       ]
@@ -515,11 +643,17 @@
       "canonical": 2756,
       "debt": 0,
       "negatives": 0,
-      "harvest_pool": 0,
+      "harvest_pool": 19785,
       "proposed": 0,
       "queue": 0,
-      "thin": false,
-      "sources": []
+      "thin": true,
+      "sources": [
+        {
+          "source": "relaton-data-itu",
+          "pool": 19785,
+          "proposed": 0
+        }
+      ]
     },
     {
       "flavor": "jcgm",
@@ -546,9 +680,21 @@
       "sources": []
     },
     {
+      "flavor": "nema",
+      "cases": 7,
+      "canonical": 7,
+      "debt": 0,
+      "negatives": 0,
+      "harvest_pool": 0,
+      "proposed": 0,
+      "queue": 0,
+      "thin": false,
+      "sources": []
+    },
+    {
       "flavor": "nist",
-      "cases": 19827,
-      "canonical": 19827,
+      "cases": 19833,
+      "canonical": 19833,
       "debt": 0,
       "negatives": 0,
       "harvest_pool": 0,
@@ -691,6 +837,10 @@
     }
   ],
   "thin_flavors": [
-    "iec"
+    "ansi",
+    "iec",
+    "ieee",
+    "iso",
+    "itu"
   ]
 }
