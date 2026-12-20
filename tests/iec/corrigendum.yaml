@@ -709,7 +709,284 @@
     human: CISPR 25:2016/COR1:2017 ED4
     urn: urn:iec:std:cispr:25:2016::ed-4:::cor:1:2017
   style: v3
-- id: iec.corrigendum.2467
+- id: iec.corrigendum.2360
+  identifier:
+    _type: pubid:iec:corrigendum
+    publisher: CISPR
+    number: '1'
+    year: '2012'
+    base:
+      _type: pubid:iec:international-standard
+      publisher: CISPR
+      number: '32'
+      year: '2012'
+  representations:
+    human: CISPR 32:2012/COR1:2012
+    urn: urn:iec:std:cispr:32:2012:::::cor:1:2012
+  style: v3
+- id: iec.corrigendum.2361
+  identifier:
+    _type: pubid:iec:corrigendum
+    edition: '1'
+    publisher: CISPR
+    number: '1'
+    year: '2012'
+    base:
+      _type: pubid:iec:international-standard
+      publisher: CISPR
+      number: '32'
+      year: '2012'
+  representations:
+    human: CISPR 32:2012/COR1:2012 ED1
+    urn: urn:iec:std:cispr:32:2012::ed-1:::cor:1:2012
+  style: v3
+- id: iec.corrigendum.2362
+  identifier:
+    _type: pubid:iec:corrigendum
+    publisher: CISPR
+    number: '2'
+    year: '2012'
+    base:
+      _type: pubid:iec:international-standard
+      publisher: CISPR
+      number: '32'
+      year: '2012'
+  representations:
+    human: CISPR 32:2012/COR2:2012
+    urn: urn:iec:std:cispr:32:2012:::::cor:2:2012
+  style: v3
+- id: iec.corrigendum.2363
+  identifier:
+    _type: pubid:iec:corrigendum
+    edition: '1'
+    publisher: CISPR
+    number: '2'
+    year: '2012'
+    base:
+      _type: pubid:iec:international-standard
+      publisher: CISPR
+      number: '32'
+      year: '2012'
+  representations:
+    human: CISPR 32:2012/COR2:2012 ED1
+    urn: urn:iec:std:cispr:32:2012::ed-1:::cor:2:2012
+  style: v3
+- id: iec.corrigendum.2370
+  identifier:
+    _type: pubid:iec:corrigendum
+    publisher: CISPR
+    number: '1'
+    year: '2016'
+    base:
+      _type: pubid:iec:international-standard
+      publisher: CISPR
+      number: '32'
+      year: '2015'
+  representations:
+    human: CISPR 32:2015/COR1:2016
+    urn: urn:iec:std:cispr:32:2015:::::cor:1:2016
+  style: v3
+- id: iec.corrigendum.2371
+  identifier:
+    _type: pubid:iec:corrigendum
+    edition: '2'
+    publisher: CISPR
+    number: '1'
+    year: '2016'
+    base:
+      _type: pubid:iec:international-standard
+      publisher: CISPR
+      number: '32'
+      year: '2015'
+  representations:
+    human: CISPR 32:2015/COR1:2016 ED2
+    urn: urn:iec:std:cispr:32:2015::ed-2:::cor:1:2016
+  style: v3
+- id: iec.corrigendum.2512
+  identifier:
+    _type: pubid:iec:corrigendum
+    edition: '1'
+    publisher: CISPR
+    number: '1'
+    base:
+      _type: pubid:iec:technical-report
+      publisher: CISPR
+      number: '16'
+      part: '4'
+      subpart: '5'
+  representations:
+    human: CISPR TR 16-4-5/COR1 ED1
+    urn: 'urn:iec:std:cispr:16-4-5::tr:ed-1:::cor:1:'
+  style: v3
+- id: iec.corrigendum.2644
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '1993'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60027'
+      part: '1'
+      year: '1992'
+  representations:
+    human: IEC 60027-1:1992/COR1:1993
+    urn: urn:iec:std:iec:60027-1:1992:::::cor:1:1993
+  style: v3
+- id: iec.corrigendum.2742
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '1984'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60034'
+      part: '14'
+      year: '1982'
+  representations:
+    human: IEC 60034-14:1982/COR1:1984
+    urn: urn:iec:std:iec:60034-14:1982:::::cor:1:1984
+  style: v3
+- id: iec.corrigendum.2767
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '1992'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60034'
+      part: '16'
+      subpart: '1'
+      year: '1991'
+  representations:
+    human: IEC 60034-16-1:1991/COR1:1992
+    urn: urn:iec:std:iec:60034-16-1:1991:::::cor:1:1992
+  style: v3
+- id: iec.corrigendum.2774
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '1992'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60034'
+      part: '18'
+      subpart: '1'
+      year: '1992'
+  representations:
+    human: IEC 60034-18-1:1992/COR1:1992
+    urn: urn:iec:std:iec:60034-18-1:1992:::::cor:1:1992
+  style: v3
+- id: iec.corrigendum.2812
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2020'
+    base:
+      _type: pubid:iec:amendment
+      number: '1'
+      year: '2019'
+      base:
+        _type: pubid:iec:international-standard
+        number: '60034'
+        part: '18'
+        subpart: '41'
+        year: '2014'
+  representations:
+    human: IEC 60034-18-41:2014/AMD1:2019/COR1:2020
+    urn: urn:iec:std:iec:60034-18-41:2014:::::amd:1:2019::cor:1:2020
+  style: v3
+- id: iec.corrigendum.2813
+  identifier:
+    _type: pubid:iec:corrigendum
+    edition: '1'
+    number: '1'
+    year: '2020'
+    base:
+      _type: pubid:iec:amendment
+      number: '1'
+      year: '2019'
+      base:
+        _type: pubid:iec:international-standard
+        number: '60034'
+        part: '18'
+        subpart: '41'
+        year: '2014'
+  representations:
+    human: IEC 60034-18-41:2014/AMD1:2019/COR1:2020 ED1
+    urn: urn:iec:std:iec:60034-18-41:2014::ed-1:::amd:1:2019::cor:1:2020
+  style: v3
+- id: iec.corrigendum.2838
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '1970'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60034'
+      part: '1'
+      year: '1969'
+  representations:
+    human: IEC 60034-1:1969/COR1:1970
+    urn: urn:iec:std:iec:60034-1:1969:::::cor:1:1970
+  style: v3
+- id: iec.corrigendum.2845
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '1985'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60034'
+      part: '1'
+      year: '1983'
+  representations:
+    human: IEC 60034-1:1983/COR1:1985
+    urn: urn:iec:std:iec:60034-1:1983:::::cor:1:1985
+  style: v3
+- id: iec.corrigendum.2850
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '1994'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60034'
+      part: '1'
+      year: '1994'
+  representations:
+    human: IEC 60034-1:1994/COR1:1994
+    urn: urn:iec:std:iec:60034-1:1994:::::cor:1:1994
+  style: v3
+- id: iec.corrigendum.2900
+  identifier:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2014'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60034'
+      part: '26'
+      year: '2006'
+  representations:
+    human: IEC 60034-26:2006/COR1:2014
+    urn: urn:iec:std:iec:60034-26:2006:::::cor:1:2014
+  style: v3
+- id: iec.corrigendum.2901
+  identifier:
+    _type: pubid:iec:corrigendum
+    edition: '1'
+    number: '1'
+    year: '2014'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60034'
+      part: '26'
+      year: '2006'
+  representations:
+    human: IEC 60034-26:2006/COR1:2014 ED1
+    urn: urn:iec:std:iec:60034-26:2006::ed-1:::cor:1:2014
+  style: v3
+- id: iec.corrigendum.2966
   identifier:
     _type: pubid:iec:corrigendum
     stage: cdcor
@@ -725,7 +1002,7 @@
   non_normalized_aliases:
   - spelling: IEC CDCor 60038-1
     style: v3
-- id: iec.corrigendum.2469
+- id: iec.corrigendum.2968
   identifier:
     _type: pubid:iec:corrigendum
     stage: dcor
@@ -741,7 +1018,7 @@
   non_normalized_aliases:
   - spelling: IEC/DCOR 60038-1
     style: v3
-- id: iec.corrigendum.2472
+- id: iec.corrigendum.2971
   identifier:
     _type: pubid:iec:corrigendum
     stage: fdcor
@@ -757,7 +1034,7 @@
   non_normalized_aliases:
   - spelling: IEC FDCOR 60038-1
     style: v3
-- id: iec.corrigendum.2473
+- id: iec.corrigendum.2972
   identifier:
     _type: pubid:iec:corrigendum
     stage: dcor
@@ -774,7 +1051,7 @@
   non_normalized_aliases:
   - spelling: IEC DCOR 60038-1:2019
     style: v3
-- id: iec.corrigendum.2479
+- id: iec.corrigendum.2978
   identifier:
     _type: pubid:iec:corrigendum
     stage_iteration: '3'
@@ -788,7 +1065,7 @@
     human: IEC 60038-2/DCOR 1.3
     urn: 'urn:iec:std:iec:60038-2::::::cor:1.3:'
   style: v3
-- id: iec.corrigendum.2541
+- id: iec.corrigendum.3040
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -802,7 +1079,7 @@
     human: IEC 60050-113:2011/COR1:2011
     urn: urn:iec:std:iec:60050-113:2011:::::cor:1:2011
   style: v3
-- id: iec.corrigendum.2542
+- id: iec.corrigendum.3041
   identifier:
     _type: pubid:iec:corrigendum
     edition: '1'
@@ -817,7 +1094,7 @@
     human: IEC 60050-113:2011/COR1:2011 ED1
     urn: urn:iec:std:iec:60050-113:2011::ed-1:::cor:1:2011
   style: v3
-- id: iec.corrigendum.2703
+- id: iec.corrigendum.3202
   identifier:
     _type: pubid:iec:corrigendum
     edition: '2'
@@ -832,7 +1109,7 @@
     human: IEC 60050-351:1998/COR1:1999 ED2
     urn: urn:iec:std:iec:60050-351:1998::ed-2:::cor:1:1999
   style: v3
-- id: iec.corrigendum.2970
+- id: iec.corrigendum.3469
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -846,7 +1123,7 @@
     human: IEC 60050-702:1992/COR1:1992
     urn: urn:iec:std:iec:60050-702:1992:::::cor:1:1992
   style: v3
-- id: iec.corrigendum.2971
+- id: iec.corrigendum.3470
   identifier:
     _type: pubid:iec:corrigendum
     number: '2'
@@ -860,7 +1137,7 @@
     human: IEC 60050-702:1992/COR2:1994
     urn: urn:iec:std:iec:60050-702:1992:::::cor:2:1994
   style: v3
-- id: iec.corrigendum.3115
+- id: iec.corrigendum.3614
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -874,7 +1151,7 @@
     human: IEC 60050-731:1991/COR1:1992
     urn: urn:iec:std:iec:60050-731:1991:::::cor:1:1992
   style: v3
-- id: iec.corrigendum.3428
+- id: iec.corrigendum.3927
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -888,7 +1165,7 @@
     human: IEC 60094-2:1994/COR1:1995
     urn: urn:iec:std:iec:60094-2:1994:::::cor:1:1995
   style: v3
-- id: iec.corrigendum.3572
+- id: iec.corrigendum.4071
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -902,7 +1179,7 @@
     human: IEC 60268-17:1990/COR1:1991
     urn: urn:iec:std:iec:60268-17:1990:::::cor:1:1991
   style: v3
-- id: iec.corrigendum.3599
+- id: iec.corrigendum.4098
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -916,7 +1193,7 @@
     human: IEC 60268-7:2010/COR1:2012
     urn: urn:iec:std:iec:60268-7:2010:::::cor:1:2012
   style: v3
-- id: iec.corrigendum.3630
+- id: iec.corrigendum.4129
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -951,7 +1228,7 @@
     human: IEC 60287-1-1:1994+AMD1:1995+AMD2:2001 CSV/COR1:2006
     urn: urn:iec:std:iec:60287-1-1:1994::csv::plus:amd:1:1995:plus:amd:2:2001::cor:1:2006
   style: v3
-- id: iec.corrigendum.3657
+- id: iec.corrigendum.4156
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -965,7 +1242,7 @@
     human: IEC 60315-1:1988/COR1:1997
     urn: urn:iec:std:iec:60315-1:1988:::::cor:1:1997
   style: v3
-- id: iec.corrigendum.3661
+- id: iec.corrigendum.4160
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -979,7 +1256,7 @@
     human: IEC 60315-3:1989/COR1:1994
     urn: urn:iec:std:iec:60315-3:1989:::::cor:1:1994
   style: v3
-- id: iec.corrigendum.3664
+- id: iec.corrigendum.4163
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -993,7 +1270,7 @@
     human: IEC 60315-6:1991/COR1:1997
     urn: urn:iec:std:iec:60315-6:1991:::::cor:1:1997
   style: v3
-- id: iec.corrigendum.3762
+- id: iec.corrigendum.4261
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1023,7 +1300,7 @@
     human: IEC 60335-1:2001+AMD1:2004 CSV/COR1:2005
     urn: urn:iec:std:iec:60335-1:2001::csv::plus:amd:1:2004::cor:1:2005
   style: v3
-- id: iec.corrigendum.3765
+- id: iec.corrigendum.4264
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1053,7 +1330,7 @@
     human: IEC 60335-1:2010+AMD1:2013 CSV/COR1:2014
     urn: urn:iec:std:iec:60335-1:2010::csv::plus:amd:1:2013::cor:1:2014
   style: v3
-- id: iec.corrigendum.3802
+- id: iec.corrigendum.4301
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1085,7 +1362,7 @@
     human: IEC 60335-2-13:2002+AMD1:2004 CSV/COR1:2006
     urn: urn:iec:std:iec:60335-2-13:2002::csv::plus:amd:1:2004::cor:1:2006
   style: v3
-- id: iec.corrigendum.3846
+- id: iec.corrigendum.4345
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1120,7 +1397,7 @@
     human: IEC 60335-2-27:2009+AMD1:2012+AMD2:2015 CSV/COR1:2015
     urn: urn:iec:std:iec:60335-2-27:2009::csv::plus:amd:1:2012:plus:amd:2:2015::cor:1:2015
   style: v3
-- id: iec.corrigendum.3877
+- id: iec.corrigendum.4376
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1152,7 +1429,7 @@
     human: IEC 60335-2-35:2002+AMD1:2006 CSV/COR1:2007
     urn: urn:iec:std:iec:60335-2-35:2002::csv::plus:amd:1:2006::cor:1:2007
   style: v3
-- id: iec.corrigendum.4022
+- id: iec.corrigendum.4521
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1184,7 +1461,7 @@
     human: IEC 60335-2-7:2008+AMD1:2011 CSV/COR1:2012
     urn: urn:iec:std:iec:60335-2-7:2008::csv::plus:amd:1:2011::cor:1:2012
   style: v3
-- id: iec.corrigendum.4078
+- id: iec.corrigendum.4577
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1216,7 +1493,7 @@
     human: IEC 60335-2-9:2008+AMD1:2012 CSV/COR1:2013
     urn: urn:iec:std:iec:60335-2-9:2008::csv::plus:amd:1:2012::cor:1:2013
   style: v3
-- id: iec.corrigendum.4098
+- id: iec.corrigendum.4597
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1248,7 +1525,7 @@
     human: IEC 60364-4-41:2005+AMD1:2017 CSV/COR1:2018
     urn: urn:iec:std:iec:60364-4-41:2005::csv::plus:amd:1:2017::cor:1:2018
   style: v3
-- id: iec.corrigendum.4265
+- id: iec.corrigendum.4764
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1276,7 +1553,7 @@
     human: IEC 60529:1989+AMD1:1999 CSV/COR1:2003
     urn: urn:iec:std:iec:60529:1989::csv::plus:amd:1:1999::cor:1:2003
   style: v3
-- id: iec.corrigendum.4266
+- id: iec.corrigendum.4765
   identifier:
     _type: pubid:iec:corrigendum
     number: '2'
@@ -1304,7 +1581,7 @@
     human: IEC 60529:1989+AMD1:1999 CSV/COR2:2007
     urn: urn:iec:std:iec:60529:1989::csv::plus:amd:1:1999::cor:2:2007
   style: v3
-- id: iec.corrigendum.4267
+- id: iec.corrigendum.4766
   identifier:
     _type: pubid:iec:corrigendum
     number: '3'
@@ -1332,7 +1609,7 @@
     human: IEC 60529:1989+AMD1:1999 CSV/COR3:2009
     urn: urn:iec:std:iec:60529:1989::csv::plus:amd:1:1999::cor:3:2009
   style: v3
-- id: iec.corrigendum.4269
+- id: iec.corrigendum.4768
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1363,7 +1640,7 @@
     human: IEC 60529:1989+AMD1:1999+AMD2:2013 CSV/COR1:2013
     urn: urn:iec:std:iec:60529:1989::csv::plus:amd:1:1999:plus:amd:2:2013::cor:1:2013
   style: v3
-- id: iec.corrigendum.4270
+- id: iec.corrigendum.4769
   identifier:
     _type: pubid:iec:corrigendum
     number: '2'
@@ -1394,7 +1671,7 @@
     human: IEC 60529:1989+AMD1:1999+AMD2:2013 CSV/COR2:2015
     urn: urn:iec:std:iec:60529:1989::csv::plus:amd:1:1999:plus:amd:2:2013::cor:2:2015
   style: v3
-- id: iec.corrigendum.4371
+- id: iec.corrigendum.4870
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1424,7 +1701,7 @@
     human: IEC 60601-1:2005+AMD1:2012 CSV/COR1:2012
     urn: urn:iec:std:iec:60601-1:2005::csv::plus:amd:1:2012::cor:1:2012
   style: v3
-- id: iec.corrigendum.4464
+- id: iec.corrigendum.4963
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1457,7 +1734,7 @@
     human: IEC 60664-1:1992+AMD1:2000+AMD2:2002 CSV/COR1:2002
     urn: urn:iec:std:iec:60664-1:1992::csv::plus:amd:1:2000:plus:amd:2:2002::cor:1:2002
   style: v3
-- id: iec.corrigendum.4522
+- id: iec.corrigendum.5021
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1475,7 +1752,7 @@
     human: IEC 60695-2-1/1:1994/COR1:1995
     urn: urn:iec:std:iec:60695-2-1::::::cor:1:1995
   style: v3
-- id: iec.corrigendum.4570
+- id: iec.corrigendum.5069
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1510,7 +1787,7 @@
     human: IEC 60721-3-3:1994+AMD1:1995+AMD2:1996 CSV/COR1:2008
     urn: urn:iec:std:iec:60721-3-3:1994::csv::plus:amd:1:1995:plus:amd:2:1996::cor:1:2008
   style: v3
-- id: iec.corrigendum.4584
+- id: iec.corrigendum.5083
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1524,7 +1801,7 @@
     human: IEC 60728-113:2018/COR1:2018
     urn: urn:iec:std:iec:60728-113:2018:::::cor:1:2018
   style: v3
-- id: iec.corrigendum.4587
+- id: iec.corrigendum.5086
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1538,7 +1815,7 @@
     human: IEC 60728-11:2016/COR1:2016
     urn: urn:iec:std:iec:60728-11:2016:::::cor:1:2016
   style: v3
-- id: iec.corrigendum.4591
+- id: iec.corrigendum.5090
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1553,7 +1830,7 @@
     human: IEC 60728-13-1:2017/COR1:2017
     urn: urn:iec:std:iec:60728-13-1:2017:::::cor:1:2017
   style: v3
-- id: iec.corrigendum.4594
+- id: iec.corrigendum.5093
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1567,7 +1844,7 @@
     human: IEC 60728-13:2010/COR1:2010
     urn: urn:iec:std:iec:60728-13:2010:::::cor:1:2010
   style: v3
-- id: iec.corrigendum.4640
+- id: iec.corrigendum.5139
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1599,7 +1876,7 @@
     human: IEC 60730-2-8:2018+AMD1:2021 CSV/COR1:2022
     urn: urn:iec:std:iec:60730-2-8:2018::csv::plus:amd:1:2021::cor:1:2022
   style: v3
-- id: iec.corrigendum.4999
+- id: iec.corrigendum.5498
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1632,7 +1909,7 @@
     human: IEC 60947-1:1999+AMD1:2000+AMD2:2001 CSV/COR1:2002
     urn: urn:iec:std:iec:60947-1:1999::csv::plus:amd:1:2000:plus:amd:2:2001::cor:1:2002
   style: v3
-- id: iec.corrigendum.5004
+- id: iec.corrigendum.5503
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1662,7 +1939,7 @@
     human: IEC 60947-2:2016+AMD1:2019 CSV/COR1:2019
     urn: urn:iec:std:iec:60947-2:2016::csv::plus:amd:1:2019::cor:1:2019
   style: v3
-- id: iec.corrigendum.5007
+- id: iec.corrigendum.5506
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1692,7 +1969,7 @@
     human: IEC 60947-3:2008+AMD1:2012 CSV/COR1:2012
     urn: urn:iec:std:iec:60947-3:2008::csv::plus:amd:1:2012::cor:1:2012
   style: v3
-- id: iec.corrigendum.5101
+- id: iec.corrigendum.5600
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1727,7 +2004,7 @@
     human: IEC 61000-3-2:2005+AMD1:2008+AMD2:2009 CSV/COR1:2009
     urn: urn:iec:std:iec:61000-3-2:2005::csv::plus:amd:1:2008:plus:amd:2:2009::cor:1:2009
   style: v3
-- id: iec.corrigendum.5164
+- id: iec.corrigendum.5663
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1757,7 +2034,7 @@
     human: IEC 61009-1:2010+AMD1:2012 CSV/COR1:2012
     urn: urn:iec:std:iec:61009-1:2010::csv::plus:amd:1:2012::cor:1:2012
   style: v3
-- id: iec.corrigendum.5170
+- id: iec.corrigendum.5669
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1787,7 +2064,7 @@
     human: IEC 61010-031:2015+AMD1:2018 CSV/COR1:2018
     urn: urn:iec:std:iec:61010-031:2015::csv::plus:amd:1:2018::cor:1:2018
   style: v3
-- id: iec.corrigendum.5422
+- id: iec.corrigendum.5921
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1802,7 +2079,7 @@
     human: IEC 61158-4-7:2007/COR1:2014
     urn: urn:iec:std:iec:61158-4-7:2007:::::cor:1:2014
   style: v3
-- id: iec.corrigendum.5651
+- id: iec.corrigendum.6150
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1816,7 +2093,7 @@
     human: IEC 61237-3:1995/COR1:1995
     urn: urn:iec:std:iec:61237-3:1995:::::cor:1:1995
   style: v3
-- id: iec.corrigendum.5708
+- id: iec.corrigendum.6207
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1831,7 +2108,7 @@
     human: IEC 61300-2-12:2009/COR1:2011
     urn: urn:iec:std:iec:61300-2-12:2009:::::cor:1:2011
   style: v3
-- id: iec.corrigendum.5717
+- id: iec.corrigendum.6216
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1846,7 +2123,7 @@
     human: IEC 61300-2-19:2012/COR1:2020
     urn: urn:iec:std:iec:61300-2-19:2012:::::cor:1:2020
   style: v3
-- id: iec.corrigendum.5719
+- id: iec.corrigendum.6218
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1861,7 +2138,7 @@
     human: IEC 61300-2-1:2009/COR1:2010
     urn: urn:iec:std:iec:61300-2-1:2009:::::cor:1:2010
   style: v3
-- id: iec.corrigendum.5735
+- id: iec.corrigendum.6234
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1876,7 +2153,7 @@
     human: IEC 61300-2-28:2013/COR1:2013
     urn: urn:iec:std:iec:61300-2-28:2013:::::cor:1:2013
   style: v3
-- id: iec.corrigendum.5760
+- id: iec.corrigendum.6259
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1891,7 +2168,7 @@
     human: IEC 61300-2-46:2019/COR1:2022
     urn: urn:iec:std:iec:61300-2-46:2019:::::cor:1:2022
   style: v3
-- id: iec.corrigendum.5774
+- id: iec.corrigendum.6273
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1906,7 +2183,7 @@
     human: IEC 61300-2-50:2007/COR1:2015
     urn: urn:iec:std:iec:61300-2-50:2007:::::cor:1:2015
   style: v3
-- id: iec.corrigendum.5776
+- id: iec.corrigendum.6275
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1921,7 +2198,7 @@
     human: IEC 61300-2-51:2007/COR1:2015
     urn: urn:iec:std:iec:61300-2-51:2007:::::cor:1:2015
   style: v3
-- id: iec.corrigendum.5843
+- id: iec.corrigendum.6342
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1936,7 +2213,7 @@
     human: IEC 61300-3-50:2013/COR1:2015
     urn: urn:iec:std:iec:61300-3-50:2013:::::cor:1:2015
   style: v3
-- id: iec.corrigendum.5844
+- id: iec.corrigendum.6343
   identifier:
     _type: pubid:iec:corrigendum
     number: '2'
@@ -1951,7 +2228,7 @@
     human: IEC 61300-3-50:2013/COR2:2015
     urn: urn:iec:std:iec:61300-3-50:2013:::::cor:2:2015
   style: v3
-- id: iec.corrigendum.5954
+- id: iec.corrigendum.6453
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -1981,7 +2258,7 @@
     human: IEC 61400-1:2005+AMD1:2010 CSV/COR1:2016
     urn: urn:iec:std:iec:61400-1:2005::csv::plus:amd:1:2010::cor:1:2016
   style: v3
-- id: iec.corrigendum.5976
+- id: iec.corrigendum.6475
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2009,7 +2286,7 @@
     human: IEC 61481:2001+AMD1:2002 CSV/COR1:2002
     urn: urn:iec:std:iec:61481:2001::csv::plus:amd:1:2002::cor:1:2002
   style: v3
-- id: iec.corrigendum.6033
+- id: iec.corrigendum.6532
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2023,7 +2300,7 @@
     human: IEC 61603-1:1997/COR1:1997
     urn: urn:iec:std:iec:61603-1:1997:::::cor:1:1997
   style: v3
-- id: iec.corrigendum.6054
+- id: iec.corrigendum.6553
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2053,7 +2330,7 @@
     human: IEC 61643-1:1998+AMD1:2001 CSV/COR1:2003
     urn: urn:iec:std:iec:61643-1:1998::csv::plus:amd:1:2001::cor:1:2003
   style: v3
-- id: iec.corrigendum.6131
+- id: iec.corrigendum.6630
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2068,7 +2345,7 @@
     human: IEC 61753-084-2:2007/COR1:2008
     urn: urn:iec:std:iec:61753-084-2:2007:::::cor:1:2008
   style: v3
-- id: iec.corrigendum.6167
+- id: iec.corrigendum.6666
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2082,7 +2359,7 @@
     human: IEC 61753-1:2018/COR1:2019
     urn: urn:iec:std:iec:61753-1:2018:::::cor:1:2019
   style: v3
-- id: iec.corrigendum.6176
+- id: iec.corrigendum.6675
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2096,7 +2373,7 @@
     human: IEC 61754-15:2009/COR1:2014
     urn: urn:iec:std:iec:61754-15:2009:::::cor:1:2014
   style: v3
-- id: iec.corrigendum.6252
+- id: iec.corrigendum.6751
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2111,7 +2388,7 @@
     human: IEC 61755-3-1:2006/COR1:2009
     urn: urn:iec:std:iec:61755-3-1:2006:::::cor:1:2009
   style: v3
-- id: iec.corrigendum.6255
+- id: iec.corrigendum.6754
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2126,7 +2403,7 @@
     human: IEC 61755-3-2:2006/COR1:2009
     urn: urn:iec:std:iec:61755-3-2:2006:::::cor:1:2009
   style: v3
-- id: iec.corrigendum.6424
+- id: iec.corrigendum.6923
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2140,7 +2417,7 @@
     human: IEC 61834-10:2001/COR1:2001
     urn: urn:iec:std:iec:61834-10:2001:::::cor:1:2001
   style: v3
-- id: iec.corrigendum.6547
+- id: iec.corrigendum.7046
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2154,7 +2431,7 @@
     human: IEC 61937-4:2003/COR1:2004
     urn: urn:iec:std:iec:61937-4:2003:::::cor:1:2004
   style: v3
-- id: iec.corrigendum.6582
+- id: iec.corrigendum.7081
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2169,7 +2446,7 @@
     human: IEC 61966-2-1:1999/COR1:2014
     urn: urn:iec:std:iec:61966-2-1:1999:::::cor:1:2014
   style: v3
-- id: iec.corrigendum.6585
+- id: iec.corrigendum.7084
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2184,7 +2461,7 @@
     human: IEC 61966-2-2:2003/COR1:2003
     urn: urn:iec:std:iec:61966-2-2:2003:::::cor:1:2003
   style: v3
-- id: iec.corrigendum.6592
+- id: iec.corrigendum.7091
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2199,7 +2476,7 @@
     human: IEC 61966-2-4:2006/COR1:2006
     urn: urn:iec:std:iec:61966-2-4:2006:::::cor:1:2006
   style: v3
-- id: iec.corrigendum.6658
+- id: iec.corrigendum.7157
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2213,7 +2490,7 @@
     human: IEC 62002-1:2008/COR1:2008
     urn: urn:iec:std:iec:62002-1:2008:::::cor:1:2008
   style: v3
-- id: iec.corrigendum.6679
+- id: iec.corrigendum.7178
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2226,7 +2503,7 @@
     human: IEC 62023:2011/COR1:2012
     urn: urn:iec:std:iec:62023:2011:::::cor:1:2012
   style: v3
-- id: iec.corrigendum.6740
+- id: iec.corrigendum.7239
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2257,7 +2534,7 @@
     human: IEC 62061:2005+AMD1:2012+AMD2:2015 CSV/COR1:2015
     urn: urn:iec:std:iec:62061:2005::csv::plus:amd:1:2012:plus:amd:2:2015::cor:1:2015
   style: v3
-- id: iec.corrigendum.7046
+- id: iec.corrigendum.7545
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2271,7 +2548,7 @@
     human: IEC 62439-7:2011/COR1:2015
     urn: urn:iec:std:iec:62439-7:2011:::::cor:1:2015
   style: v3
-- id: iec.corrigendum.7060
+- id: iec.corrigendum.7559
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2286,7 +2563,7 @@
     human: IEC 62443-2-4:2015/COR1:2015
     urn: urn:iec:std:iec:62443-2-4:2015:::::cor:1:2015
   style: v3
-- id: iec.corrigendum.7065
+- id: iec.corrigendum.7564
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2301,7 +2578,7 @@
     human: IEC 62443-3-3:2013/COR1:2014
     urn: urn:iec:std:iec:62443-3-3:2013:::::cor:1:2014
   style: v3
-- id: iec.corrigendum.7093
+- id: iec.corrigendum.7592
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2314,7 +2591,7 @@
     human: IEC 62459:2010/COR1:2015
     urn: urn:iec:std:iec:62459:2010:::::cor:1:2015
   style: v3
-- id: iec.corrigendum.7171
+- id: iec.corrigendum.7670
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2327,7 +2604,7 @@
     human: IEC 62591:2016/COR1:2021
     urn: urn:iec:std:iec:62591:2016:::::cor:1:2021
   style: v3
-- id: iec.corrigendum.7173
+- id: iec.corrigendum.7672
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2340,7 +2617,7 @@
     human: IEC 62601:2015/COR1:2021
     urn: urn:iec:std:iec:62601:2015:::::cor:1:2021
   style: v3
-- id: iec.corrigendum.7242
+- id: iec.corrigendum.7741
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2355,7 +2632,7 @@
     human: IEC 62702-1-1:2016/COR1:2018
     urn: urn:iec:std:iec:62702-1-1:2016:::::cor:1:2018
   style: v3
-- id: iec.corrigendum.7333
+- id: iec.corrigendum.7832
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2368,7 +2645,7 @@
     human: IEC 62881:2018/COR1:2019
     urn: urn:iec:std:iec:62881:2018:::::cor:1:2019
   style: v3
-- id: iec.corrigendum.7354
+- id: iec.corrigendum.7853
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2381,7 +2658,7 @@
     human: IEC 62948:2017/COR1:2021
     urn: urn:iec:std:iec:62948:2017:::::cor:1:2021
   style: v3
-- id: iec.corrigendum.7370
+- id: iec.corrigendum.7869
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2394,7 +2671,7 @@
     human: IEC 63029:2017/COR1:2018
     urn: urn:iec:std:iec:63029:2017:::::cor:1:2018
   style: v3
-- id: iec.corrigendum.7454
+- id: iec.corrigendum.7953
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2408,7 +2685,7 @@
     human: IEC 82045-2:2004/COR1:2014
     urn: urn:iec:std:iec:82045-2:2004:::::cor:1:2014
   style: v3
-- id: iec.corrigendum.7904
+- id: iec.corrigendum.8403
   identifier:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -2421,7 +2698,7 @@
     human: IEC TR 61602:1996/COR1:2008
     urn: urn:iec:std:iec:61602:1996:tr::::cor:1:2008
   style: v3
-- id: iec.corrigendum.11587
+- id: iec.corrigendum.12086
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2441,7 +2718,7 @@
     human: ISO/IEC 10918-1:1994/COR1:2005
     urn: urn:iec:std:iso-iec:10918-1:1994:::::cor:1:2005
   style: v3
-- id: iec.corrigendum.11604
+- id: iec.corrigendum.12103
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2461,7 +2738,7 @@
     human: ISO/IEC 11172-1:1993/COR1:1996
     urn: urn:iec:std:iso-iec:11172-1:1993:::::cor:1:1996
   style: v3
-- id: iec.corrigendum.11605
+- id: iec.corrigendum.12104
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2481,7 +2758,7 @@
     human: ISO/IEC 11172-1:1993/COR2:1999
     urn: urn:iec:std:iso-iec:11172-1:1993:::::cor:2:1999
   style: v3
-- id: iec.corrigendum.11607
+- id: iec.corrigendum.12106
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2501,7 +2778,7 @@
     human: ISO/IEC 11172-2:1993/COR1:1996
     urn: urn:iec:std:iso-iec:11172-2:1993:::::cor:1:1996
   style: v3
-- id: iec.corrigendum.11608
+- id: iec.corrigendum.12107
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2521,7 +2798,7 @@
     human: ISO/IEC 11172-2:1993/COR2:1999
     urn: urn:iec:std:iso-iec:11172-2:1993:::::cor:2:1999
   style: v3
-- id: iec.corrigendum.11609
+- id: iec.corrigendum.12108
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2541,7 +2818,7 @@
     human: ISO/IEC 11172-2:1993/COR3:2003
     urn: urn:iec:std:iso-iec:11172-2:1993:::::cor:3:2003
   style: v3
-- id: iec.corrigendum.11610
+- id: iec.corrigendum.12109
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2561,7 +2838,7 @@
     human: ISO/IEC 11172-2:1993/COR4:2006
     urn: urn:iec:std:iso-iec:11172-2:1993:::::cor:4:2006
   style: v3
-- id: iec.corrigendum.11612
+- id: iec.corrigendum.12111
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2581,7 +2858,7 @@
     human: ISO/IEC 11172-3:1993/COR1:1996
     urn: urn:iec:std:iso-iec:11172-3:1993:::::cor:1:1996
   style: v3
-- id: iec.corrigendum.11614
+- id: iec.corrigendum.12113
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2601,7 +2878,7 @@
     human: ISO/IEC 11172-4:1995/COR1:2007
     urn: urn:iec:std:iso-iec:11172-4:1995:::::cor:1:2007
   style: v3
-- id: iec.corrigendum.11624
+- id: iec.corrigendum.12123
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2620,7 +2897,7 @@
     human: ISO/IEC 11544:1993/COR1:1995
     urn: urn:iec:std:iso-iec:11544:1993:::::cor:1:1995
   style: v3
-- id: iec.corrigendum.11625
+- id: iec.corrigendum.12124
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2639,7 +2916,7 @@
     human: ISO/IEC 11544:1993/COR2:2001
     urn: urn:iec:std:iso-iec:11544:1993:::::cor:2:2001
   style: v3
-- id: iec.corrigendum.11673
+- id: iec.corrigendum.12172
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2659,7 +2936,7 @@
     human: ISO/IEC 13522-5:1997/COR1:1999
     urn: urn:iec:std:iso-iec:13522-5:1997:::::cor:1:1999
   style: v3
-- id: iec.corrigendum.11688
+- id: iec.corrigendum.12187
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2679,7 +2956,7 @@
     human: ISO/IEC 13818-1:2019/COR1:2020
     urn: urn:iec:std:iso-iec:13818-1:2019:::::cor:1:2020
   style: v3
-- id: iec.corrigendum.11695
+- id: iec.corrigendum.12194
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2706,7 +2983,7 @@
     human: ISO/IEC 13818-4:2004/AMD2:2005/COR1:2007
     urn: urn:iec:std:iso-iec:13818-4:2004:::::amd:2:2005::cor:1:2007
   style: v3
-- id: iec.corrigendum.11696
+- id: iec.corrigendum.12195
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2733,7 +3010,7 @@
     human: ISO/IEC 13818-4:2004/AMD2:2005/COR2:2009
     urn: urn:iec:std:iso-iec:13818-4:2004:::::amd:2:2005::cor:2:2009
   style: v3
-- id: iec.corrigendum.11698
+- id: iec.corrigendum.12197
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2753,7 +3030,7 @@
     human: ISO/IEC 13818-4:2004/COR1:2007
     urn: urn:iec:std:iso-iec:13818-4:2004:::::cor:1:2007
   style: v3
-- id: iec.corrigendum.11699
+- id: iec.corrigendum.12198
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2773,7 +3050,7 @@
     human: ISO/IEC 13818-4:2004/COR2:2011
     urn: urn:iec:std:iso-iec:13818-4:2004:::::cor:2:2011
   style: v3
-- id: iec.corrigendum.11700
+- id: iec.corrigendum.12199
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2793,7 +3070,7 @@
     human: ISO/IEC 13818-4:2004/COR3:2012
     urn: urn:iec:std:iso-iec:13818-4:2004:::::cor:3:2012
   style: v3
-- id: iec.corrigendum.11703
+- id: iec.corrigendum.12202
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2820,7 +3097,7 @@
     human: ISO/IEC 13818-6:1998/AMD1:2000/COR1:2002
     urn: urn:iec:std:iso-iec:13818-6:1998:::::amd:1:2000::cor:1:2002
   style: v3
-- id: iec.corrigendum.11706
+- id: iec.corrigendum.12205
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2840,7 +3117,7 @@
     human: ISO/IEC 13818-6:1998/COR1:1999
     urn: urn:iec:std:iso-iec:13818-6:1998:::::cor:1:1999
   style: v3
-- id: iec.corrigendum.11707
+- id: iec.corrigendum.12206
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2860,7 +3137,7 @@
     human: ISO/IEC 13818-6:1998/COR2:2002
     urn: urn:iec:std:iso-iec:13818-6:1998:::::cor:2:2002
   style: v3
-- id: iec.corrigendum.11710
+- id: iec.corrigendum.12209
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2880,7 +3157,7 @@
     human: ISO/IEC 13818-7:2006/COR1:2009
     urn: urn:iec:std:iso-iec:13818-7:2006:::::cor:1:2009
   style: v3
-- id: iec.corrigendum.11711
+- id: iec.corrigendum.12210
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2900,7 +3177,7 @@
     human: ISO/IEC 13818-7:2006/COR2:2010
     urn: urn:iec:std:iso-iec:13818-7:2006:::::cor:2:2010
   style: v3
-- id: iec.corrigendum.11773
+- id: iec.corrigendum.12272
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2920,7 +3197,7 @@
     human: ISO/IEC 14496-16:2011/COR1:2015
     urn: urn:iec:std:iso-iec:14496-16:2011:::::cor:1:2015
   style: v3
-- id: iec.corrigendum.11777
+- id: iec.corrigendum.12276
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2940,7 +3217,7 @@
     human: ISO/IEC 14496-18:2004/COR1:2007
     urn: urn:iec:std:iso-iec:14496-18:2004:::::cor:1:2007
   style: v3
-- id: iec.corrigendum.11788
+- id: iec.corrigendum.12287
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2960,7 +3237,7 @@
     human: ISO/IEC 14496-20:2008/COR1:2010
     urn: urn:iec:std:iso-iec:14496-20:2008:::::cor:1:2010
   style: v3
-- id: iec.corrigendum.11790
+- id: iec.corrigendum.12289
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -2980,7 +3257,7 @@
     human: ISO/IEC 14496-21:2006/COR1:2007
     urn: urn:iec:std:iso-iec:14496-21:2006:::::cor:1:2007
   style: v3
-- id: iec.corrigendum.11804
+- id: iec.corrigendum.12303
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3000,7 +3277,7 @@
     human: ISO/IEC 14496-26:2010/COR2:2011
     urn: urn:iec:std:iso-iec:14496-26:2010:::::cor:2:2011
   style: v3
-- id: iec.corrigendum.11805
+- id: iec.corrigendum.12304
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3020,7 +3297,7 @@
     human: ISO/IEC 14496-26:2010/COR3:2011
     urn: urn:iec:std:iso-iec:14496-26:2010:::::cor:3:2011
   style: v3
-- id: iec.corrigendum.11806
+- id: iec.corrigendum.12305
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3040,7 +3317,7 @@
     human: ISO/IEC 14496-26:2010/COR4:2011
     urn: urn:iec:std:iso-iec:14496-26:2010:::::cor:4:2011
   style: v3
-- id: iec.corrigendum.11807
+- id: iec.corrigendum.12306
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3060,7 +3337,7 @@
     human: ISO/IEC 14496-26:2010/COR5:2012
     urn: urn:iec:std:iso-iec:14496-26:2010:::::cor:5:2012
   style: v3
-- id: iec.corrigendum.11808
+- id: iec.corrigendum.12307
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3080,7 +3357,7 @@
     human: ISO/IEC 14496-26:2010/COR6:2013
     urn: urn:iec:std:iso-iec:14496-26:2010:::::cor:6:2013
   style: v3
-- id: iec.corrigendum.11809
+- id: iec.corrigendum.12308
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3100,7 +3377,7 @@
     human: ISO/IEC 14496-26:2010/COR7:2013
     urn: urn:iec:std:iso-iec:14496-26:2010:::::cor:7:2013
   style: v3
-- id: iec.corrigendum.11810
+- id: iec.corrigendum.12309
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3120,7 +3397,7 @@
     human: ISO/IEC 14496-26:2010/COR8:2015
     urn: urn:iec:std:iso-iec:14496-26:2010:::::cor:8:2015
   style: v3
-- id: iec.corrigendum.11813
+- id: iec.corrigendum.12312
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3147,7 +3424,7 @@
     human: ISO/IEC 14496-27:2009/AMD2:2011/COR1:2015
     urn: urn:iec:std:iso-iec:14496-27:2009:::::amd:2:2011::cor:1:2015
   style: v3
-- id: iec.corrigendum.11819
+- id: iec.corrigendum.12318
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3167,7 +3444,7 @@
     human: ISO/IEC 14496-28:2012/COR1:2013
     urn: urn:iec:std:iso-iec:14496-28:2012:::::cor:1:2013
   style: v3
-- id: iec.corrigendum.11820
+- id: iec.corrigendum.12319
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3187,7 +3464,7 @@
     human: ISO/IEC 14496-28:2012/COR2:2014
     urn: urn:iec:std:iso-iec:14496-28:2012:::::cor:2:2014
   style: v3
-- id: iec.corrigendum.11827
+- id: iec.corrigendum.12326
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3214,7 +3491,7 @@
     human: ISO/IEC 14496-2:2004/AMD3:2007/COR1:2008
     urn: urn:iec:std:iso-iec:14496-2:2004:::::amd:3:2007::cor:1:2008
   style: v3
-- id: iec.corrigendum.11830
+- id: iec.corrigendum.12329
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3234,7 +3511,7 @@
     human: ISO/IEC 14496-2:2004/COR1:2004
     urn: urn:iec:std:iso-iec:14496-2:2004:::::cor:1:2004
   style: v3
-- id: iec.corrigendum.11831
+- id: iec.corrigendum.12330
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3254,7 +3531,7 @@
     human: ISO/IEC 14496-2:2004/COR2:2007
     urn: urn:iec:std:iso-iec:14496-2:2004:::::cor:2:2007
   style: v3
-- id: iec.corrigendum.11832
+- id: iec.corrigendum.12331
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3274,7 +3551,7 @@
     human: ISO/IEC 14496-2:2004/COR3:2008
     urn: urn:iec:std:iso-iec:14496-2:2004:::::cor:3:2008
   style: v3
-- id: iec.corrigendum.11833
+- id: iec.corrigendum.12332
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3294,7 +3571,7 @@
     human: ISO/IEC 14496-2:2004/COR4:2010
     urn: urn:iec:std:iso-iec:14496-2:2004:::::cor:4:2010
   style: v3
-- id: iec.corrigendum.11834
+- id: iec.corrigendum.12333
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3314,7 +3591,7 @@
     human: ISO/IEC 14496-2:2004/COR5:2013
     urn: urn:iec:std:iso-iec:14496-2:2004:::::cor:5:2013
   style: v3
-- id: iec.corrigendum.11848
+- id: iec.corrigendum.12347
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3341,7 +3618,7 @@
     human: ISO/IEC 14496-4:2004/AMD1:2005/COR1:2005
     urn: urn:iec:std:iso-iec:14496-4:2004:::::amd:1:2005::cor:1:2005
   style: v3
-- id: iec.corrigendum.11849
+- id: iec.corrigendum.12348
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3368,7 +3645,7 @@
     human: ISO/IEC 14496-4:2004/AMD1:2005/COR2:2008
     urn: urn:iec:std:iso-iec:14496-4:2004:::::amd:1:2005::cor:2:2008
   style: v3
-- id: iec.corrigendum.11863
+- id: iec.corrigendum.12362
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3395,7 +3672,7 @@
     human: ISO/IEC 14496-4:2004/AMD38:2010/COR1:2012
     urn: urn:iec:std:iso-iec:14496-4:2004:::::amd:38:2010::cor:1:2012
   style: v3
-- id: iec.corrigendum.11874
+- id: iec.corrigendum.12373
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3422,7 +3699,7 @@
     human: ISO/IEC 14496-4:2004/AMD6:2005/COR1:2007
     urn: urn:iec:std:iso-iec:14496-4:2004:::::amd:6:2005::cor:1:2007
   style: v3
-- id: iec.corrigendum.11877
+- id: iec.corrigendum.12376
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3449,7 +3726,7 @@
     human: ISO/IEC 14496-4:2004/AMD9:2006/COR1:2007
     urn: urn:iec:std:iso-iec:14496-4:2004:::::amd:9:2006::cor:1:2007
   style: v3
-- id: iec.corrigendum.11878
+- id: iec.corrigendum.12377
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3476,7 +3753,7 @@
     human: ISO/IEC 14496-4:2004/AMD9:2006/COR2:2012
     urn: urn:iec:std:iso-iec:14496-4:2004:::::amd:9:2006::cor:2:2012
   style: v3
-- id: iec.corrigendum.11879
+- id: iec.corrigendum.12378
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3496,7 +3773,7 @@
     human: ISO/IEC 14496-4:2004/COR1:2005
     urn: urn:iec:std:iso-iec:14496-4:2004:::::cor:1:2005
   style: v3
-- id: iec.corrigendum.11880
+- id: iec.corrigendum.12379
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3516,7 +3793,7 @@
     human: ISO/IEC 14496-4:2004/COR2:2007
     urn: urn:iec:std:iso-iec:14496-4:2004:::::cor:2:2007
   style: v3
-- id: iec.corrigendum.11881
+- id: iec.corrigendum.12380
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3536,7 +3813,7 @@
     human: ISO/IEC 14496-4:2004/COR4:2008
     urn: urn:iec:std:iso-iec:14496-4:2004:::::cor:4:2008
   style: v3
-- id: iec.corrigendum.11882
+- id: iec.corrigendum.12381
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3556,7 +3833,7 @@
     human: ISO/IEC 14496-4:2004/COR7:2010
     urn: urn:iec:std:iso-iec:14496-4:2004:::::cor:7:2010
   style: v3
-- id: iec.corrigendum.11885
+- id: iec.corrigendum.12384
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3583,7 +3860,7 @@
     human: ISO/IEC 14496-5:2001/AMD10:2007/COR1:2008
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:10:2007::cor:1:2008
   style: v3
-- id: iec.corrigendum.11886
+- id: iec.corrigendum.12385
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3610,7 +3887,7 @@
     human: ISO/IEC 14496-5:2001/AMD10:2007/COR2:2008
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:10:2007::cor:2:2008
   style: v3
-- id: iec.corrigendum.11887
+- id: iec.corrigendum.12386
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3637,7 +3914,7 @@
     human: ISO/IEC 14496-5:2001/AMD10:2007/COR3:2009
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:10:2007::cor:3:2009
   style: v3
-- id: iec.corrigendum.11888
+- id: iec.corrigendum.12387
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3664,7 +3941,7 @@
     human: ISO/IEC 14496-5:2001/AMD10:2007/COR4:2010
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:10:2007::cor:4:2010
   style: v3
-- id: iec.corrigendum.11889
+- id: iec.corrigendum.12388
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3691,7 +3968,7 @@
     human: ISO/IEC 14496-5:2001/AMD10:2007/COR5:2011
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:10:2007::cor:5:2011
   style: v3
-- id: iec.corrigendum.11890
+- id: iec.corrigendum.12389
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3718,7 +3995,7 @@
     human: ISO/IEC 14496-5:2001/AMD10:2007/COR6:2012
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:10:2007::cor:6:2012
   style: v3
-- id: iec.corrigendum.11895
+- id: iec.corrigendum.12394
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3745,7 +4022,7 @@
     human: ISO/IEC 14496-5:2001/AMD14:2009/COR1:2010
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:14:2009::cor:1:2010
   style: v3
-- id: iec.corrigendum.11902
+- id: iec.corrigendum.12401
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3772,7 +4049,7 @@
     human: ISO/IEC 14496-5:2001/AMD1:2002/COR1:2008
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:1:2002::cor:1:2008
   style: v3
-- id: iec.corrigendum.11908
+- id: iec.corrigendum.12407
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3799,7 +4076,7 @@
     human: ISO/IEC 14496-5:2001/AMD24:2009/COR1:2012
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:24:2009::cor:1:2012
   style: v3
-- id: iec.corrigendum.11909
+- id: iec.corrigendum.12408
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3826,7 +4103,7 @@
     human: ISO/IEC 14496-5:2001/AMD24:2009/COR2:2013
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:24:2009::cor:2:2013
   style: v3
-- id: iec.corrigendum.11910
+- id: iec.corrigendum.12409
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3853,7 +4130,7 @@
     human: ISO/IEC 14496-5:2001/AMD24:2009/COR3:2017
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:24:2009::cor:3:2017
   style: v3
-- id: iec.corrigendum.11914
+- id: iec.corrigendum.12413
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3880,7 +4157,7 @@
     human: ISO/IEC 14496-5:2001/AMD27:2011/COR1:2015
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:27:2011::cor:1:2015
   style: v3
-- id: iec.corrigendum.11934
+- id: iec.corrigendum.12433
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3907,7 +4184,7 @@
     human: ISO/IEC 14496-5:2001/AMD5:2004/COR1:2011
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:5:2004::cor:1:2011
   style: v3
-- id: iec.corrigendum.11936
+- id: iec.corrigendum.12435
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3934,7 +4211,7 @@
     human: ISO/IEC 14496-5:2001/AMD6:2005/COR1:2006
     urn: urn:iec:std:iso-iec:14496-5:2001:::::amd:6:2005::cor:1:2006
   style: v3
-- id: iec.corrigendum.12039
+- id: iec.corrigendum.12538
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3954,7 +4231,7 @@
     human: ISO/IEC 15444-9:2005/COR1:2007
     urn: urn:iec:std:iso-iec:15444-9:2005:::::cor:1:2007
   style: v3
-- id: iec.corrigendum.12040
+- id: iec.corrigendum.12539
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3974,7 +4251,7 @@
     human: ISO/IEC 15444-9:2005/COR2:2008
     urn: urn:iec:std:iso-iec:15444-9:2005:::::cor:2:2008
   style: v3
-- id: iec.corrigendum.12041
+- id: iec.corrigendum.12540
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -3994,7 +4271,7 @@
     human: ISO/IEC 15444-9:2005/COR3:2011
     urn: urn:iec:std:iso-iec:15444-9:2005:::::cor:3:2011
   style: v3
-- id: iec.corrigendum.12074
+- id: iec.corrigendum.12573
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4014,7 +4291,7 @@
     human: ISO/IEC 15938-10:2005/COR1:2007
     urn: urn:iec:std:iso-iec:15938-10:2005:::::cor:1:2007
   style: v3
-- id: iec.corrigendum.12083
+- id: iec.corrigendum.12582
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4041,7 +4318,7 @@
     human: ISO/IEC 15938-1:2002/AMD1:2005/COR1:2005
     urn: urn:iec:std:iso-iec:15938-1:2002:::::amd:1:2005::cor:1:2005
   style: v3
-- id: iec.corrigendum.12085
+- id: iec.corrigendum.12584
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4061,7 +4338,7 @@
     human: ISO/IEC 15938-1:2002/COR1:2004
     urn: urn:iec:std:iso-iec:15938-1:2002:::::cor:1:2004
   style: v3
-- id: iec.corrigendum.12086
+- id: iec.corrigendum.12585
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4081,7 +4358,7 @@
     human: ISO/IEC 15938-1:2002/COR2:2005
     urn: urn:iec:std:iso-iec:15938-1:2002:::::cor:2:2005
   style: v3
-- id: iec.corrigendum.12090
+- id: iec.corrigendum.12589
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4108,7 +4385,7 @@
     human: ISO/IEC 15938-3:2002/AMD1:2004/COR1:2005
     urn: urn:iec:std:iso-iec:15938-3:2002:::::amd:1:2004::cor:1:2005
   style: v3
-- id: iec.corrigendum.12091
+- id: iec.corrigendum.12590
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4135,7 +4412,7 @@
     human: ISO/IEC 15938-3:2002/AMD1:2004/COR2:2007
     urn: urn:iec:std:iso-iec:15938-3:2002:::::amd:1:2004::cor:2:2007
   style: v3
-- id: iec.corrigendum.12093
+- id: iec.corrigendum.12592
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4162,7 +4439,7 @@
     human: ISO/IEC 15938-3:2002/AMD2:2006/COR1:2007
     urn: urn:iec:std:iso-iec:15938-3:2002:::::amd:2:2006::cor:1:2007
   style: v3
-- id: iec.corrigendum.12096
+- id: iec.corrigendum.12595
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4182,7 +4459,7 @@
     human: ISO/IEC 15938-3:2002/COR1:2004
     urn: urn:iec:std:iso-iec:15938-3:2002:::::cor:1:2004
   style: v3
-- id: iec.corrigendum.12106
+- id: iec.corrigendum.12605
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4202,7 +4479,7 @@
     human: ISO/IEC 15938-5:2003/COR1:2004
     urn: urn:iec:std:iso-iec:15938-5:2003:::::cor:1:2004
   style: v3
-- id: iec.corrigendum.12322
+- id: iec.corrigendum.12821
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4222,7 +4499,7 @@
     human: ISO/IEC 21000-15:2006/COR1:2008
     urn: urn:iec:std:iso-iec:21000-15:2006:::::cor:1:2008
   style: v3
-- id: iec.corrigendum.12343
+- id: iec.corrigendum.12842
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4242,7 +4519,7 @@
     human: ISO/IEC 21000-4:2006/COR1:2012
     urn: urn:iec:std:iso-iec:21000-4:2006:::::cor:1:2012
   style: v3
-- id: iec.corrigendum.12350
+- id: iec.corrigendum.12849
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4262,7 +4539,7 @@
     human: ISO/IEC 21000-6:2004/COR1:2005
     urn: urn:iec:std:iso-iec:21000-6:2004:::::cor:1:2005
   style: v3
-- id: iec.corrigendum.12351
+- id: iec.corrigendum.12850
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4282,7 +4559,7 @@
     human: ISO/IEC 21000-6:2004/COR2:2007
     urn: urn:iec:std:iso-iec:21000-6:2004:::::cor:2:2007
   style: v3
-- id: iec.corrigendum.12354
+- id: iec.corrigendum.12853
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4302,7 +4579,7 @@
     human: ISO/IEC 21000-7:2007/COR1:2008
     urn: urn:iec:std:iso-iec:21000-7:2007:::::cor:1:2008
   style: v3
-- id: iec.corrigendum.12386
+- id: iec.corrigendum.12885
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4322,7 +4599,7 @@
     human: ISO/IEC 23000-10:2012/COR2:2014
     urn: urn:iec:std:iso-iec:23000-10:2012:::::cor:2:2014
   style: v3
-- id: iec.corrigendum.12426
+- id: iec.corrigendum.12925
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4349,7 +4626,7 @@
     human: ISO/IEC 23000-9:2008/AMD1:2010/COR1:2011
     urn: urn:iec:std:iso-iec:23000-9:2008:::::amd:1:2010::cor:1:2011
   style: v3
-- id: iec.corrigendum.12427
+- id: iec.corrigendum.12926
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4376,7 +4653,7 @@
     human: ISO/IEC 23000-9:2008/AMD1:2010/COR2:2012
     urn: urn:iec:std:iso-iec:23000-9:2008:::::amd:1:2010::cor:2:2012
   style: v3
-- id: iec.corrigendum.12429
+- id: iec.corrigendum.12928
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4396,7 +4673,7 @@
     human: ISO/IEC 23000-9:2008/COR1:2008
     urn: urn:iec:std:iso-iec:23000-9:2008:::::cor:1:2008
   style: v3
-- id: iec.corrigendum.12445
+- id: iec.corrigendum.12944
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4416,7 +4693,7 @@
     human: ISO/IEC 23001-1:2006/COR1:2007
     urn: urn:iec:std:iso-iec:23001-1:2006:::::cor:1:2007
   style: v3
-- id: iec.corrigendum.12446
+- id: iec.corrigendum.12945
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4436,7 +4713,7 @@
     human: ISO/IEC 23001-1:2006/COR2:2007
     urn: urn:iec:std:iso-iec:23001-1:2006:::::cor:2:2007
   style: v3
-- id: iec.corrigendum.12464
+- id: iec.corrigendum.12963
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4463,7 +4740,7 @@
     human: ISO/IEC 23002-1:2006/AMD1:2008/COR1:2013
     urn: urn:iec:std:iso-iec:23002-1:2006:::::amd:1:2008::cor:1:2013
   style: v3
-- id: iec.corrigendum.12475
+- id: iec.corrigendum.12974
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4490,7 +4767,7 @@
     human: ISO/IEC 23003-1:2007/AMD1:2008/COR1:2011
     urn: urn:iec:std:iso-iec:23003-1:2007:::::amd:1:2008::cor:1:2011
   style: v3
-- id: iec.corrigendum.12476
+- id: iec.corrigendum.12975
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4517,7 +4794,7 @@
     human: ISO/IEC 23003-1:2007/AMD1:2008/COR2:2012
     urn: urn:iec:std:iso-iec:23003-1:2007:::::amd:1:2008::cor:2:2012
   style: v3
-- id: iec.corrigendum.12477
+- id: iec.corrigendum.12976
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4544,7 +4821,7 @@
     human: ISO/IEC 23003-1:2007/AMD1:2008/COR3:2015
     urn: urn:iec:std:iso-iec:23003-1:2007:::::amd:1:2008::cor:3:2015
   style: v3
-- id: iec.corrigendum.12479
+- id: iec.corrigendum.12978
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4571,7 +4848,7 @@
     human: ISO/IEC 23003-1:2007/AMD2:2008/COR1:2009
     urn: urn:iec:std:iso-iec:23003-1:2007:::::amd:2:2008::cor:1:2009
   style: v3
-- id: iec.corrigendum.12480
+- id: iec.corrigendum.12979
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4598,7 +4875,7 @@
     human: ISO/IEC 23003-1:2007/AMD2:2008/COR2:2011
     urn: urn:iec:std:iso-iec:23003-1:2007:::::amd:2:2008::cor:2:2011
   style: v3
-- id: iec.corrigendum.12481
+- id: iec.corrigendum.12980
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4625,7 +4902,7 @@
     human: ISO/IEC 23003-1:2007/AMD2:2008/COR3:2012
     urn: urn:iec:std:iso-iec:23003-1:2007:::::amd:2:2008::cor:3:2012
   style: v3
-- id: iec.corrigendum.12482
+- id: iec.corrigendum.12981
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4652,7 +4929,7 @@
     human: ISO/IEC 23003-1:2007/AMD2:2008/COR4:2013
     urn: urn:iec:std:iso-iec:23003-1:2007:::::amd:2:2008::cor:4:2013
   style: v3
-- id: iec.corrigendum.12485
+- id: iec.corrigendum.12984
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4672,7 +4949,7 @@
     human: ISO/IEC 23003-1:2007/COR1:2008
     urn: urn:iec:std:iso-iec:23003-1:2007:::::cor:1:2008
   style: v3
-- id: iec.corrigendum.12486
+- id: iec.corrigendum.12985
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4692,7 +4969,7 @@
     human: ISO/IEC 23003-1:2007/COR2:2009
     urn: urn:iec:std:iso-iec:23003-1:2007:::::cor:2:2009
   style: v3
-- id: iec.corrigendum.12487
+- id: iec.corrigendum.12986
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4712,7 +4989,7 @@
     human: ISO/IEC 23003-1:2007/COR3:2010
     urn: urn:iec:std:iso-iec:23003-1:2007:::::cor:3:2010
   style: v3
-- id: iec.corrigendum.12488
+- id: iec.corrigendum.12987
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4732,7 +5009,7 @@
     human: ISO/IEC 23003-1:2007/COR4:2012
     urn: urn:iec:std:iso-iec:23003-1:2007:::::cor:4:2012
   style: v3
-- id: iec.corrigendum.12548
+- id: iec.corrigendum.13047
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4759,7 +5036,7 @@
     human: ISO/IEC 23007-1:2010/AMD1:2012/COR1:2012
     urn: urn:iec:std:iso-iec:23007-1:2010:::::amd:1:2012::cor:1:2012
   style: v3
-- id: iec.corrigendum.12549
+- id: iec.corrigendum.13048
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4786,7 +5063,7 @@
     human: ISO/IEC 23007-1:2010/AMD1:2012/COR2:2014
     urn: urn:iec:std:iso-iec:23007-1:2010:::::amd:1:2012::cor:2:2014
   style: v3
-- id: iec.corrigendum.12556
+- id: iec.corrigendum.13055
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4806,7 +5083,7 @@
     human: ISO/IEC 23008-11:2015/COR1:2017
     urn: urn:iec:std:iso-iec:23008-11:2015:::::cor:1:2017
   style: v3
-- id: iec.corrigendum.12559
+- id: iec.corrigendum.13058
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4826,7 +5103,7 @@
     human: ISO/IEC 23008-12:2017/COR1:2020
     urn: urn:iec:std:iso-iec:23008-12:2017:::::cor:1:2020
   style: v3
-- id: iec.corrigendum.12714
+- id: iec.corrigendum.13213
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4846,7 +5123,7 @@
     human: ISO/IEC 24800-3:2010/COR1:2012
     urn: urn:iec:std:iso-iec:24800-3:2010:::::cor:1:2012
   style: v3
-- id: iec.corrigendum.13149
+- id: iec.corrigendum.13648
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
@@ -4866,7 +5143,7 @@
     human: ISO/IEC TR 11172-5:1998/COR1:2007
     urn: urn:iec:std:iso-iec:11172-5:1998:tr::::cor:1:2007
   style: v3
-- id: iec.corrigendum.13250
+- id: iec.corrigendum.13749
   identifier:
     _type: pubid:iec:corrigendum
     publisher: ISO
