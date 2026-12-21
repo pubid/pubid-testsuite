@@ -8,13 +8,13 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 0134c8d6d3a5c4b2b22341181c4fcef5b5af7ba2
+  commit: e283741889996390b4852bb3e90fee7bc59f5659
   clean: true
   dirty_paths: []
-  parsanol_version: 1.8.14.1
-  lutaml_version: 0.12.15
+  parsanol_version: 1.8.19.0
+  lutaml_version: 0.12.25
   grammar:
-    commit: 208cf484cfb6eeaf162b35c1ebeebbf93a25c5e5
+    commit: f3fbbbc8055a61badbe3a826c9d979bcb86cb3e3
     artifact_sha256:
       adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
       aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
@@ -36,7 +36,7 @@ oracle:
       ccsds: b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a
       cen_cenelec: dbd03897f56d29f42632300dde0523b0468ef8013d65eff6c86380b629e074d9
       cen_cenelec_units: 6f2c1582bf098655fbbc2dd200b35728df4fd8e77d528342c2eadf58d289bebf
-      cen_pfs: 4604d76dd2dbc2323f168cff937851563e113898b40047790d3458727976099d
+      cen_pfs: b3bde572a8375fdec6122ab28db36cafdd431e17000a7ba9473372b29111443b
       cie: ab2beeb486ae317aafbf3e224d14208bc73efeccefc3463f112969ef926e3e84
       cie_units: 990b5ceaba9fb4d0685d9236baea92430054bc097df3b1a4276369323670cc21
       csa: 619118be2348776b4e148f6632743a28753a41c28fa321cbe5accd8debf712b8
@@ -96,16 +96,32 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 6380e74d6b80e4747090088bf09ebf66fb641945
-  clean: true
-  dirty_paths: []
+  commit: 51d3c4a3790fee7581be6e23ce36ef493425b843
+  clean: false
+  dirty_paths:
+  - README.md
+  - tests/cen_pfs/_debt.yaml
+  - tests/cen_pfs/_status.yaml
+  - tests/cen_pfs/adopted_european_norm.yaml
+  - tests/cen_pfs/amendment.yaml
+  - tests/cen_pfs/cen_report.yaml
+  - tests/cen_pfs/cen_workshop_agreement.yaml
+  - tests/cen_pfs/consolidated_identifier.yaml
+  - tests/cen_pfs/corrigendum.yaml
+  - tests/cen_pfs/european_norm.yaml
+  - tests/cen_pfs/european_prestandard.yaml
+  - tests/cen_pfs/european_specification.yaml
+  - tests/cen_pfs/fragment.yaml
+  - tests/cen_pfs/harmonization_document.yaml
+  - tests/cen_pfs/technical_specification.yaml
+  - tests/provenance.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 53
   payloads: 440
-  cases: 129578
+  cases: 129588
   aliases: 11806
   negatives: 559
 payloads:
@@ -461,8 +477,8 @@ payloads:
   sha256: 030b024c5a18c4a69e58da473189c74eb576dc4858272c24bcf168995b0dd1c7
   bytes: 2292
 - path: cen_pfs/_debt.yaml
-  sha256: a55ca5fdbef28ea5ccd155174f0f46731d54971f1eeb133c5b04caf08c536b68
-  bytes: 10943
+  sha256: 3ea2870267bb4373e2d4b0f8a6524886a74c84f3c4787d7f0345de31b0258c08
+  bytes: 5645
 - path: cen_pfs/_negative.yaml
   sha256: 5fe48e293a4cef037450173901a3311e47410399bdd9c085fb4d65a01934f7a8
   bytes: 952
@@ -470,47 +486,47 @@ payloads:
   sha256: 59e2961a79dcbb6db2502965518ee888ab475fbd6fc41afdb00d61680d53447a
   bytes: 571
 - path: cen_pfs/adopted_european_norm.yaml
-  sha256: '009e09bc25f2130025b4dbae99964ae7568e6f2483418f4c5da5244a29a2f2fc'
-  bytes: 5949
+  sha256: 2cd7a09404bd4bf703b15a74f65a2b405a00cbeea29989c72955295180854959
+  bytes: 5943
 - path: cen_pfs/amendment.yaml
-  sha256: 3e34cf55fbef5296055227fef53c4be3d2bf043f88f48e76438ab493cec7c0e0
+  sha256: 12558585618ef890f429f160f1a6424a7909e572092f671fe88c1158fa1b5993
   bytes: 4903
 - path: cen_pfs/cen_report.yaml
-  sha256: 1ea36734e677c2c836e670ff5e2366da9dcd258aaefbbcc64874c999c33111ea
+  sha256: 0e401f2efe3d75f9103c3fc1b2a28728d79619df575eab362ffd697b57f11e94
   bytes: 4645
 - path: cen_pfs/cen_workshop_agreement.yaml
-  sha256: 5b746679af2242147706f6a3ba52a338244d299d3841daf891d759727df5371d
+  sha256: d1eded374a7af55d42688423f9ed5f7c3d88d59d5bd1ebb9390a097d8ec1716a
   bytes: 258
 - path: cen_pfs/consolidated_identifier.yaml
-  sha256: 4e0b3d4d4b25f25ebb2883e227c5f5894ccd855c98fa8e4a8d00c9dccdf2d6b1
+  sha256: f58c243cb89d0536e12abcfc0aea84a44c3e3d8df12f3ed3538436b531f3a95d
   bytes: 10524
 - path: cen_pfs/corrigendum.yaml
-  sha256: 044cb2375dce0af0960ef670dcda1d0a62445e7b3838b12ef043caf6a78a7b58
+  sha256: 27ed5914291e6dbf525124800711291787dd5193e55314f9abbe72e6e2161d17
   bytes: 4673
 - path: cen_pfs/european_norm.yaml
-  sha256: 06f0aaa5264fab49908ab5d76e5d8749302de833dce9e565fdc6814f69146d51
-  bytes: 14698
+  sha256: 74d715a22cd1868c64e4bf916e2e26d98007a5b552933cc930656e49c27723b4
+  bytes: 15697
 - path: cen_pfs/european_prestandard.yaml
-  sha256: 4519dbcf25d4cc9746116e4277cefd30e02e129b392abfa995a951a1f56ecd52
+  sha256: 8ee222dccdbcf28202cb21e7bc2cb302cad6d6121c319222de04034b3a1f41c1
   bytes: 1713
 - path: cen_pfs/european_specification.yaml
-  sha256: 2a935d457f5443c2f2c7b90a51da02260918a5ed835359ab9122555abdd7eb6e
+  sha256: ce0c7bc462e98073da8fa510a82964eed6975bf2aa8455ddef73bd81d91141b2
   bytes: 506
 - path: cen_pfs/fragment.yaml
-  sha256: 5771ba8bbdb434d9f3239293c36c4a20a3df2a353fe19945c1cae912f1e0e1d8
+  sha256: 74c0a8a53ae9c91cefe72e70b23b483dd2bf736d24b72cf5734d7038d75f7f65
   bytes: 348
 - path: cen_pfs/guide.yaml
   sha256: 5daad3361eb8cbb82744aadef6c119e5c0d85ffdef22701586c8fa99b8b47354
   bytes: 2429
 - path: cen_pfs/harmonization_document.yaml
-  sha256: 9488a587a3f48474abab0091eb89bc3ccc0096ab66f221359d37a5c7309d710e
-  bytes: 704
+  sha256: 8c3f9cf0bd321ca212a17998dbe806a78600e5f8196b3863132caab872ac419e
+  bytes: 1888
 - path: cen_pfs/technical_report.yaml
   sha256: 36693be5b69c7d53615725ace82fc56c4ef48aa5601ee09fb19e3b95cffc0a81
   bytes: 1847
 - path: cen_pfs/technical_specification.yaml
-  sha256: f5557db1f5bae0e1fa6dc469171c82173006a634cf4a7f52955b25dcbc93d028
-  bytes: 1041
+  sha256: 22fda5d58d3c6dc7b25469955fe71048a9ec78d16f43646edcba7336d358a5ee
+  bytes: 2264
 - path: cie/_normalization.yaml
   sha256: eec38d68a860e2c50b56d9f6725a53a37c5d74ba08aeb72e6c7d7e070bfff5b5
   bytes: 106
@@ -1317,7 +1333,7 @@ curated:
   sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   bytes: 59
 - path: cen_pfs/_status.yaml
-  sha256: b985e141489f3eeff8192e417c6a980a0bca5db17bb8b06c3b0d1e1da01ca1c3
+  sha256: c5cb480cbcb382a1095fa63fa1c189ec34a5a27553551c0b8799215fc5fe3551
   bytes: 497
 - path: cie/_status.yaml
   sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
