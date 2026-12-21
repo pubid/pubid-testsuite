@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: e283741889996390b4852bb3e90fee7bc59f5659
+  commit: 3f7933adced82d8a158dcbe4ef5df1cafb5a7869
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.19.0
@@ -96,25 +96,9 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 51d3c4a3790fee7581be6e23ce36ef493425b843
-  clean: false
-  dirty_paths:
-  - README.md
-  - tests/cen_pfs/_debt.yaml
-  - tests/cen_pfs/_status.yaml
-  - tests/cen_pfs/adopted_european_norm.yaml
-  - tests/cen_pfs/amendment.yaml
-  - tests/cen_pfs/cen_report.yaml
-  - tests/cen_pfs/cen_workshop_agreement.yaml
-  - tests/cen_pfs/consolidated_identifier.yaml
-  - tests/cen_pfs/corrigendum.yaml
-  - tests/cen_pfs/european_norm.yaml
-  - tests/cen_pfs/european_prestandard.yaml
-  - tests/cen_pfs/european_specification.yaml
-  - tests/cen_pfs/fragment.yaml
-  - tests/cen_pfs/harmonization_document.yaml
-  - tests/cen_pfs/technical_specification.yaml
-  - tests/provenance.yaml
+  commit: c8c6b7c361c3a72419bd35861daefae587d8fe01
+  clean: true
+  dirty_paths: []
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
