@@ -1,16 +1,16 @@
 {
   "format": "pubid-testsuite/coverage-matrix/1",
-  "generated_at": "2026-12-24T09:00:22Z",
+  "generated_at": "2026-12-25T09:13:32Z",
   "generator": "tools/harvest (the attestation flywheel, pubid/pubid-testsuite#131)",
   "corpus": {
     "flavors": 53,
     "cases": 132081
   },
   "queue": {
-    "rows": 3100,
+    "rows": 3600,
     "by_classification": {
       "grammar_gap": 600,
-      "parses_clean": 2499,
+      "parses_clean": 2999,
       "": 1
     }
   },
@@ -19,13 +19,13 @@
       "source": "relaton-data-iec",
       "status": "ok",
       "scan_mode": "full",
-      "pool_unique": 66164,
-      "covered": 12316,
+      "pool_unique": 66166,
+      "covered": 12816,
       "classified": {
-        "parses_clean": 53848
+        "parses_clean": 53350
       },
       "proposed": 500,
-      "overflow": 53348,
+      "overflow": 52850,
       "extract_errors": 11
     },
     {
@@ -54,26 +54,25 @@
     },
     {
       "source": "relaton-data-itu",
-      "status": "ok",
-      "scan_mode": "full",
+      "status": "unchanged",
+      "scan_mode": "unchanged",
       "pool_unique": 22130,
       "covered": 1762,
+      "classified": {},
+      "proposed": 0
+    },
+    {
+      "source": "relaton-data-iala",
+      "status": "ok",
+      "scan_mode": "full",
+      "pool_unique": 891,
+      "covered": 863,
       "classified": {
-        "parses_clean": 20126,
-        "new_flavor": 242
+        "parses_clean": 28
       },
       "proposed": 0,
       "overflow": 0,
       "extract_errors": 0
-    },
-    {
-      "source": "relaton-data-iala",
-      "status": "unchanged",
-      "scan_mode": "unchanged",
-      "pool_unique": 891,
-      "covered": 863,
-      "classified": {},
-      "proposed": 0
     },
     {
       "source": "relaton-data-wmo",
@@ -511,14 +510,14 @@
       "canonical": 15879,
       "debt": 128,
       "negatives": 131,
-      "harvest_pool": 83892,
+      "harvest_pool": 83394,
       "proposed": 500,
-      "queue": 3099,
+      "queue": 3599,
       "thin": true,
       "sources": [
         {
           "source": "relaton-data-iec",
-          "pool": 47763,
+          "pool": 47265,
           "proposed": 500
         },
         {
