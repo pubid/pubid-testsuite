@@ -1,5 +1,5 @@
 ---
-- id: bsi.british_standard.0011
+- id: bsi.british_standard.0012
   identifier:
     _type: pubid:bsi:british-standard
     number: '10005'
@@ -11,7 +11,7 @@
   non_normalized_aliases:
   - spelling: HB 10005:1995
     style: v3
-- id: bsi.british_standard.0012
+- id: bsi.british_standard.0016
   identifier:
     _type: pubid:bsi:british-standard
     number: 1000A
@@ -20,7 +20,7 @@
     human: BS 1000A:1961
     urn: urn:bsi:bs:1000A:1961
   style: v3
-- id: bsi.british_standard.0013
+- id: bsi.british_standard.0017
   identifier:
     _type: pubid:bsi:british-standard
     number: 1000C
@@ -29,7 +29,17 @@
     human: BS 1000C:1963
     urn: urn:bsi:bs:1000C:1963
   style: v3
-- id: bsi.british_standard.0015
+- id: bsi.british_standard.0018
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1000'
+    year: '1980'
+    iteration: 62/62-9
+  representations:
+    human: BS 1000[62/62-9]:1980
+    urn: urn:bsi:bs:1000[62/62-9]:1980
+  style: v3
+- id: bsi.british_standard.0020
   identifier:
     _type: pubid:bsi:british-standard
     number: '10051'
@@ -41,7 +51,29 @@
   non_normalized_aliases:
   - spelling: HB 10051:1994
     style: v3
-- id: bsi.british_standard.0022
+- id: bsi.british_standard.0021
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1006'
+    year: '1978'
+    print_code: A02
+    print_code_sep: ":"
+  representations:
+    human: BS 1006:A02:1978
+    urn: urn:bsi:bs:1006:1978
+  style: v3
+- id: bsi.british_standard.0028
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1006'
+    year: '1985'
+    print_code: B02
+    print_code_sep: ":"
+  representations:
+    human: BS 1006:B02:1985
+    urn: urn:bsi:bs:1006:1985
+  style: v3
+- id: bsi.british_standard.0029
   identifier:
     _type: pubid:bsi:british-standard
     number: '10105'
@@ -53,7 +85,7 @@
   non_normalized_aliases:
   - spelling: HB 10105:1996
     style: v3
-- id: bsi.british_standard.0024
+- id: bsi.british_standard.0031
   identifier:
     _type: pubid:bsi:british-standard
     number: '10140'
@@ -65,7 +97,7 @@
   non_normalized_aliases:
   - spelling: HB 10140:1997
     style: v3
-- id: bsi.british_standard.0025
+- id: bsi.british_standard.0032
   identifier:
     _type: pubid:bsi:british-standard
     number: '10146'
@@ -77,7 +109,7 @@
   non_normalized_aliases:
   - spelling: HB 10146:1998
     style: v3
-- id: bsi.british_standard.0026
+- id: bsi.british_standard.0033
   identifier:
     _type: pubid:bsi:british-standard
     number: '1016'
@@ -87,7 +119,7 @@
     human: BS 1016-107.2:1991
     urn: urn:bsi:bs:1016:-107.2:1991
   style: v3
-- id: bsi.british_standard.0027
+- id: bsi.british_standard.0034
   identifier:
     _type: pubid:bsi:british-standard
     number: '1016'
@@ -97,7 +129,7 @@
     human: BS 1016-108.2:1992
     urn: urn:bsi:bs:1016:-108.2:1992
   style: v3
-- id: bsi.british_standard.0028
+- id: bsi.british_standard.0035
   identifier:
     _type: pubid:bsi:british-standard
     number: '1016'
@@ -107,7 +139,7 @@
     human: BS 1016-10:1977
     urn: urn:bsi:bs:1016:-10:1977
   style: v3
-- id: bsi.british_standard.0029
+- id: bsi.british_standard.0036
   identifier:
     _type: pubid:bsi:british-standard
     number: '10168'
@@ -119,7 +151,7 @@
   non_normalized_aliases:
   - spelling: HB 10168:1999
     style: v3
-- id: bsi.british_standard.0030
+- id: bsi.british_standard.0037
   identifier:
     _type: pubid:bsi:british-standard
     number: '10170'
@@ -131,7 +163,7 @@
   non_normalized_aliases:
   - spelling: HB 10170:1999
     style: v3
-- id: bsi.british_standard.0031
+- id: bsi.british_standard.0038
   identifier:
     _type: pubid:bsi:british-standard
     number: '10204'
@@ -143,7 +175,7 @@
   non_normalized_aliases:
   - spelling: HB 10204:2002
     style: v3
-- id: bsi.british_standard.0032
+- id: bsi.british_standard.0039
   identifier:
     _type: pubid:bsi:british-standard
     number: '10213'
@@ -155,7 +187,18 @@
   non_normalized_aliases:
   - spelling: HB 10213:2001
     style: v3
-- id: bsi.british_standard.0033
+- id: bsi.british_standard.0041
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1048'
+    year: '1942'
+    revision: 1R
+    revision_sep: "-"
+  representations:
+    human: BS 1048-(1R):1942
+    urn: urn:bsi:bs:1048:1942
+  style: v3
+- id: bsi.british_standard.0042
   identifier:
     _type: pubid:bsi:british-standard
     number: '10'
@@ -164,7 +207,28 @@
     human: BS 10:1904
     urn: urn:bsi:bs:10:1904
   style: v3
-- id: bsi.british_standard.0034
+- id: bsi.british_standard.0044
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1133'
+    year: '1967'
+    supplement_code: 9C
+  representations:
+    human: BS 1133/9C:1967
+    urn: urn:bsi:bs:1133:1967
+  style: v3
+- id: bsi.british_standard.0045
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1133'
+    year: '1955'
+    print_code: '18'
+    print_code_sep: ":"
+  representations:
+    human: BS 1133:18:1955
+    urn: urn:bsi:bs:1133:1955
+  style: v3
+- id: bsi.british_standard.0048
   identifier:
     _type: pubid:bsi:british-standard
     number: '11'
@@ -173,7 +237,7 @@
     human: BS 11:1905
     urn: urn:bsi:bs:11:1905
   style: v3
-- id: bsi.british_standard.0035
+- id: bsi.british_standard.0049
   identifier:
     _type: pubid:bsi:british-standard
     number: '123000'
@@ -182,7 +246,7 @@
     human: BS 123000:2001
     urn: urn:bsi:bs:123000:2001
   style: v3
-- id: bsi.british_standard.0036
+- id: bsi.british_standard.0050
   identifier:
     _type: pubid:bsi:british-standard
     number: '123100'
@@ -192,7 +256,7 @@
     human: BS 123100-003:2001
     urn: urn:bsi:bs:123100:-003:2001
   style: v3
-- id: bsi.british_standard.0037
+- id: bsi.british_standard.0051
   identifier:
     _type: pubid:bsi:british-standard
     number: '123100'
@@ -201,7 +265,7 @@
     human: BS 123100:2001
     urn: urn:bsi:bs:123100:2001
   style: v3
-- id: bsi.british_standard.0038
+- id: bsi.british_standard.0052
   identifier:
     _type: pubid:bsi:british-standard
     number: '123200'
@@ -211,7 +275,7 @@
     human: BS 123200-003:2001
     urn: urn:bsi:bs:123200:-003:2001
   style: v3
-- id: bsi.british_standard.0039
+- id: bsi.british_standard.0053
   identifier:
     _type: pubid:bsi:british-standard
     number: '123200'
@@ -220,7 +284,7 @@
     human: BS 123200:2001
     urn: urn:bsi:bs:123200:2001
   style: v3
-- id: bsi.british_standard.0040
+- id: bsi.british_standard.0054
   identifier:
     _type: pubid:bsi:british-standard
     number: '123300'
@@ -230,7 +294,7 @@
     human: BS 123300-003:2001
     urn: urn:bsi:bs:123300:-003:2001
   style: v3
-- id: bsi.british_standard.0041
+- id: bsi.british_standard.0055
   identifier:
     _type: pubid:bsi:british-standard
     number: '123300'
@@ -239,7 +303,7 @@
     human: BS 123300:2001
     urn: urn:bsi:bs:123300:2001
   style: v3
-- id: bsi.british_standard.0042
+- id: bsi.british_standard.0056
   identifier:
     _type: pubid:bsi:british-standard
     number: '123400'
@@ -249,7 +313,7 @@
     human: BS 123400-003:2001
     urn: urn:bsi:bs:123400:-003:2001
   style: v3
-- id: bsi.british_standard.0043
+- id: bsi.british_standard.0057
   identifier:
     _type: pubid:bsi:british-standard
     number: '123400'
@@ -258,7 +322,7 @@
     human: BS 123400:2001
     urn: urn:bsi:bs:123400:2001
   style: v3
-- id: bsi.british_standard.0044
+- id: bsi.british_standard.0058
   identifier:
     _type: pubid:bsi:british-standard
     number: '123500'
@@ -268,7 +332,7 @@
     human: BS 123500-003:2001
     urn: urn:bsi:bs:123500:-003:2001
   style: v3
-- id: bsi.british_standard.0045
+- id: bsi.british_standard.0059
   identifier:
     _type: pubid:bsi:british-standard
     number: '123500'
@@ -277,7 +341,7 @@
     human: BS 123500:2001
     urn: urn:bsi:bs:123500:2001
   style: v3
-- id: bsi.british_standard.0046
+- id: bsi.british_standard.0060
   identifier:
     _type: pubid:bsi:british-standard
     number: '123600'
@@ -287,7 +351,7 @@
     human: BS 123600-003:2001
     urn: urn:bsi:bs:123600:-003:2001
   style: v3
-- id: bsi.british_standard.0047
+- id: bsi.british_standard.0061
   identifier:
     _type: pubid:bsi:british-standard
     number: '123600'
@@ -296,7 +360,7 @@
     human: BS 123600:2001
     urn: urn:bsi:bs:123600:2001
   style: v3
-- id: bsi.british_standard.0048
+- id: bsi.british_standard.0062
   identifier:
     _type: pubid:bsi:british-standard
     number: '123700'
@@ -306,7 +370,7 @@
     human: BS 123700-003:2001
     urn: urn:bsi:bs:123700:-003:2001
   style: v3
-- id: bsi.british_standard.0049
+- id: bsi.british_standard.0063
   identifier:
     _type: pubid:bsi:british-standard
     number: '123700'
@@ -315,7 +379,7 @@
     human: BS 123700:2001
     urn: urn:bsi:bs:123700:2001
   style: v3
-- id: bsi.british_standard.0050
+- id: bsi.british_standard.0064
   identifier:
     _type: pubid:bsi:british-standard
     number: '123800'
@@ -325,7 +389,7 @@
     human: BS 123800-003:2001
     urn: urn:bsi:bs:123800:-003:2001
   style: v3
-- id: bsi.british_standard.0051
+- id: bsi.british_standard.0065
   identifier:
     _type: pubid:bsi:british-standard
     number: '123800'
@@ -334,7 +398,7 @@
     human: BS 123800:2001
     urn: urn:bsi:bs:123800:2001
   style: v3
-- id: bsi.british_standard.0052
+- id: bsi.british_standard.0066
   identifier:
     _type: pubid:bsi:british-standard
     number: '12'
@@ -343,7 +407,7 @@
     human: BS 12:1904
     urn: urn:bsi:bs:12:1904
   style: v3
-- id: bsi.british_standard.0053
+- id: bsi.british_standard.0067
   identifier:
     _type: pubid:bsi:british-standard
     number: '12'
@@ -352,7 +416,7 @@
     human: BS 12:1907
     urn: urn:bsi:bs:12:1907
   style: v3
-- id: bsi.british_standard.0054
+- id: bsi.british_standard.0068
   identifier:
     _type: pubid:bsi:british-standard
     number: '1344'
@@ -362,7 +426,7 @@
     human: BS 1344-A1:1960
     urn: urn:bsi:bs:1344:-A1:1960
   style: v3
-- id: bsi.british_standard.0055
+- id: bsi.british_standard.0069
   identifier:
     _type: pubid:bsi:british-standard
     number: '1344'
@@ -372,7 +436,7 @@
     human: BS 1344-A2:1960
     urn: urn:bsi:bs:1344:-A2:1960
   style: v3
-- id: bsi.british_standard.0056
+- id: bsi.british_standard.0070
   identifier:
     _type: pubid:bsi:british-standard
     number: '1365'
@@ -381,7 +445,17 @@
     human: BS 1365:1990
     urn: urn:bsi:bs:1365:1990
   style: v3
-- id: bsi.british_standard.0057
+- id: bsi.british_standard.0071
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1374'
+    year: '1972'
+    supplement_code: K
+  representations:
+    human: BS 1374/K:1972
+    urn: urn:bsi:bs:1374:1972
+  style: v3
+- id: bsi.british_standard.0072
   identifier:
     _type: pubid:bsi:british-standard
     number: '1377'
@@ -390,7 +464,7 @@
     human: BS 1377-3 AMD1
     urn: urn:bsi:bs:1377:-3 AMD1
   style: v3
-- id: bsi.british_standard.0058
+- id: bsi.british_standard.0073
   identifier:
     _type: pubid:bsi:british-standard
     number: '13'
@@ -399,7 +473,7 @@
     human: BS 13:1905
     urn: urn:bsi:bs:13:1905
   style: v3
-- id: bsi.british_standard.0059
+- id: bsi.british_standard.0074
   identifier:
     _type: pubid:bsi:british-standard
     number: '13'
@@ -408,7 +482,7 @@
     human: BS 13:1906
     urn: urn:bsi:bs:13:1906
   style: v3
-- id: bsi.british_standard.0061
+- id: bsi.british_standard.0076
   identifier:
     _type: pubid:bsi:british-standard
     number: '1428'
@@ -418,7 +492,7 @@
     human: BS 1428-A1:1958
     urn: urn:bsi:bs:1428:-A1:1958
   style: v3
-- id: bsi.british_standard.0062
+- id: bsi.british_standard.0077
   identifier:
     _type: pubid:bsi:british-standard
     number: '1428'
@@ -428,7 +502,7 @@
     human: BS 1428-A2:1959
     urn: urn:bsi:bs:1428:-A2:1959
   style: v3
-- id: bsi.british_standard.0063
+- id: bsi.british_standard.0078
   identifier:
     _type: pubid:bsi:british-standard
     number: '1428'
@@ -438,7 +512,7 @@
     human: BS 1428-B2:1960
     urn: urn:bsi:bs:1428:-B2:1960
   style: v3
-- id: bsi.british_standard.0064
+- id: bsi.british_standard.0079
   identifier:
     _type: pubid:bsi:british-standard
     number: '1428'
@@ -448,7 +522,7 @@
     human: BS 1428-C1:1954
     urn: urn:bsi:bs:1428:-C1:1954
   style: v3
-- id: bsi.british_standard.0065
+- id: bsi.british_standard.0080
   identifier:
     _type: pubid:bsi:british-standard
     number: '1428'
@@ -458,7 +532,29 @@
     human: BS 1428-D1:1965
     urn: urn:bsi:bs:1428:-D1:1965
   style: v3
-- id: bsi.british_standard.0066
+- id: bsi.british_standard.0081
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    year: '1953'
+    print_code: B2
+    print_code_sep: ":"
+  representations:
+    human: BS 1428:B2:1953
+    urn: urn:bsi:bs:1428:1953
+  style: v3
+- id: bsi.british_standard.0082
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    year: '1952'
+    print_code: D1
+    print_code_sep: ":"
+  representations:
+    human: BS 1428:D1:1952
+    urn: urn:bsi:bs:1428:1952
+  style: v3
+- id: bsi.british_standard.0083
   identifier:
     _type: pubid:bsi:british-standard
     number: '14'
@@ -467,7 +563,7 @@
     human: BS 14:1905
     urn: urn:bsi:bs:14:1905
   style: v3
-- id: bsi.british_standard.0067
+- id: bsi.british_standard.0084
   identifier:
     _type: pubid:bsi:british-standard
     number: '14'
@@ -476,7 +572,7 @@
     human: BS 14:1907
     urn: urn:bsi:bs:14:1907
   style: v3
-- id: bsi.british_standard.0068
+- id: bsi.british_standard.0085
   identifier:
     _type: pubid:bsi:british-standard
     number: '1501'
@@ -486,7 +582,7 @@
     human: BS 1501-2 Addendum No. 1:1973
     urn: urn:bsi:bs:1501:-2 Addendum No. 1:1973
   style: v3
-- id: bsi.british_standard.0069
+- id: bsi.british_standard.0086
   identifier:
     _type: pubid:bsi:british-standard
     number: '1501'
@@ -496,7 +592,7 @@
     human: BS 1501-2 Addendum No. 2:1975
     urn: urn:bsi:bs:1501:-2 Addendum No. 2:1975
   style: v3
-- id: bsi.british_standard.0070
+- id: bsi.british_standard.0087
   identifier:
     _type: pubid:bsi:british-standard
     number: '1502'
@@ -505,7 +601,7 @@
     human: BS 1502:1968
     urn: urn:bsi:bs:1502:1968
   style: v3
-- id: bsi.british_standard.0071
+- id: bsi.british_standard.0088
   identifier:
     _type: pubid:bsi:british-standard
     number: '1510'
@@ -514,7 +610,7 @@
     human: BS 1510:1958
     urn: urn:bsi:bs:1510:1958
   style: v3
-- id: bsi.british_standard.0073
+- id: bsi.british_standard.0090
   identifier:
     _type: pubid:bsi:british-standard
     number: '15'
@@ -523,7 +619,7 @@
     human: BS 15:1906
     urn: urn:bsi:bs:15:1906
   style: v3
-- id: bsi.british_standard.0074
+- id: bsi.british_standard.0091
   identifier:
     _type: pubid:bsi:british-standard
     number: '16'
@@ -532,7 +628,7 @@
     human: BS 16:1905
     urn: urn:bsi:bs:16:1905
   style: v3
-- id: bsi.british_standard.0075
+- id: bsi.british_standard.0092
   identifier:
     _type: pubid:bsi:british-standard
     number: '1722'
@@ -542,7 +638,7 @@
     human: BS 1722-1 Supplement No. 1:1974
     urn: urn:bsi:bs:1722:-1 Supplement No. 1:1974
   style: v3
-- id: bsi.british_standard.0076
+- id: bsi.british_standard.0093
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -552,7 +648,7 @@
     human: BS 1741-10.1:1989
     urn: urn:bsi:bs:1741:-10.1:1989
   style: v3
-- id: bsi.british_standard.0077
+- id: bsi.british_standard.0094
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -562,7 +658,7 @@
     human: BS 1741-10.2:1989
     urn: urn:bsi:bs:1741:-10.2:1989
   style: v3
-- id: bsi.british_standard.0078
+- id: bsi.british_standard.0095
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -572,7 +668,7 @@
     human: BS 1741-11:1989
     urn: urn:bsi:bs:1741:-11:1989
   style: v3
-- id: bsi.british_standard.0079
+- id: bsi.british_standard.0096
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -582,7 +678,7 @@
     human: BS 1741-1:1987
     urn: urn:bsi:bs:1741:-1:1987
   style: v3
-- id: bsi.british_standard.0080
+- id: bsi.british_standard.0097
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -592,7 +688,7 @@
     human: BS 1741-5.1:1988
     urn: urn:bsi:bs:1741:-5.1:1988
   style: v3
-- id: bsi.british_standard.0081
+- id: bsi.british_standard.0098
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -602,7 +698,7 @@
     human: BS 1741-5.2:1990
     urn: urn:bsi:bs:1741:-5.2:1990
   style: v3
-- id: bsi.british_standard.0082
+- id: bsi.british_standard.0099
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -612,7 +708,7 @@
     human: BS 1741-6.1:1990
     urn: urn:bsi:bs:1741:-6.1:1990
   style: v3
-- id: bsi.british_standard.0083
+- id: bsi.british_standard.0100
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -622,7 +718,7 @@
     human: BS 1741-6.2:1990
     urn: urn:bsi:bs:1741:-6.2:1990
   style: v3
-- id: bsi.british_standard.0084
+- id: bsi.british_standard.0101
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -632,7 +728,7 @@
     human: BS 1741-7.1:1989
     urn: urn:bsi:bs:1741:-7.1:1989
   style: v3
-- id: bsi.british_standard.0085
+- id: bsi.british_standard.0102
   identifier:
     _type: pubid:bsi:british-standard
     number: '1741'
@@ -642,7 +738,7 @@
     human: BS 1741-7.2:1989
     urn: urn:bsi:bs:1741:-7.2:1989
   style: v3
-- id: bsi.british_standard.0086
+- id: bsi.british_standard.0104
   identifier:
     _type: pubid:bsi:british-standard
     number: '17'
@@ -654,7 +750,7 @@
   non_normalized_aliases:
   - spelling: Handbook 17:1963
     style: v3
-- id: bsi.british_standard.0094
+- id: bsi.british_standard.0112
   identifier:
     _type: pubid:bsi:british-standard
     number: '1892'
@@ -664,7 +760,7 @@
     human: BS 1892-1:1986
     urn: urn:bsi:bs:1892:-1:1986
   style: v3
-- id: bsi.british_standard.0095
+- id: bsi.british_standard.0113
   identifier:
     _type: pubid:bsi:british-standard
     number: '1892'
@@ -674,7 +770,7 @@
     human: BS 1892-2.11:1989
     urn: urn:bsi:bs:1892:-2.11:1989
   style: v3
-- id: bsi.british_standard.0096
+- id: bsi.british_standard.0114
   identifier:
     _type: pubid:bsi:british-standard
     number: '18'
@@ -683,7 +779,7 @@
     human: BS 18:1907
     urn: urn:bsi:bs:18:1907
   style: v3
-- id: bsi.british_standard.0098
+- id: bsi.british_standard.0116
   identifier:
     _type: pubid:bsi:british-standard
     number: '1902'
@@ -693,7 +789,7 @@
     human: BS 1902-5.11:1986
     urn: urn:bsi:bs:1902:-5.11:1986
   style: v3
-- id: bsi.british_standard.0099
+- id: bsi.british_standard.0117
   identifier:
     _type: pubid:bsi:british-standard
     number: '1902'
@@ -703,7 +799,7 @@
     human: BS 1902-5.13:1984
     urn: urn:bsi:bs:1902:-5.13:1984
   style: v3
-- id: bsi.british_standard.0100
+- id: bsi.british_standard.0118
   identifier:
     _type: pubid:bsi:british-standard
     number: '1902'
@@ -713,7 +809,7 @@
     human: BS 1902-5.14:1992
     urn: urn:bsi:bs:1902:-5.14:1992
   style: v3
-- id: bsi.british_standard.0101
+- id: bsi.british_standard.0119
   identifier:
     _type: pubid:bsi:british-standard
     number: '1'
@@ -722,7 +818,7 @@
     human: BS 1:1904
     urn: urn:bsi:bs:1:1904
   style: v3
-- id: bsi.british_standard.0102
+- id: bsi.british_standard.0120
   identifier:
     _type: pubid:bsi:british-standard
     number: '200'
@@ -733,7 +829,7 @@
   non_normalized_aliases:
   - spelling: EP 200
     style: v3
-- id: bsi.british_standard.0106
+- id: bsi.british_standard.0124
   identifier:
     _type: pubid:bsi:british-standard
     number: '2000'
@@ -743,7 +839,7 @@
     human: BS 2000-455:2001
     urn: urn:bsi:bs:2000:-455:2001
   style: v3
-- id: bsi.british_standard.0107
+- id: bsi.british_standard.0125
   identifier:
     _type: pubid:bsi:british-standard
     number: '2000'
@@ -753,7 +849,7 @@
     human: BS 2000-455:2011
     urn: urn:bsi:bs:2000:-455:2011
   style: v3
-- id: bsi.british_standard.0108
+- id: bsi.british_standard.0126
   identifier:
     _type: pubid:bsi:british-standard
     number: '2000'
@@ -763,7 +859,7 @@
     human: BS 2000-456:2000
     urn: urn:bsi:bs:2000:-456:2000
   style: v3
-- id: bsi.british_standard.0109
+- id: bsi.british_standard.0127
   identifier:
     _type: pubid:bsi:british-standard
     number: '2001'
@@ -774,7 +870,7 @@
   non_normalized_aliases:
   - spelling: ep 2001
     style: v3
-- id: bsi.british_standard.0110
+- id: bsi.british_standard.0128
   identifier:
     _type: pubid:bsi:british-standard
     number: '201'
@@ -785,7 +881,62 @@
   non_normalized_aliases:
   - spelling: EP 201
     style: v3
-- id: bsi.british_standard.0111
+- id: bsi.british_standard.0129
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1968'
+    supplement_code: ABDM
+  representations:
+    human: BS 2011-2.1Z/ABDM:1968
+    urn: urn:bsi:bs:2011:-2.1Z:1968
+  style: v3
+- id: bsi.british_standard.0130
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1983'
+    supplement_code: ABDM
+  representations:
+    human: BS 2011-2.1Z/ABDM:1983
+    urn: urn:bsi:bs:2011:-2.1Z:1983
+  style: v3
+- id: bsi.british_standard.0131
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1977'
+    supplement_code: AD
+  representations:
+    human: BS 2011-2.1Z/AD:1977
+    urn: urn:bsi:bs:2011:-2.1Z:1977
+  style: v3
+- id: bsi.british_standard.0132
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1977'
+    supplement_code: AMD
+  representations:
+    human: BS 2011-2.1Z/AMD:1977
+    urn: urn:bsi:bs:2011:-2.1Z:1977
+  style: v3
+- id: bsi.british_standard.0133
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.2Z
+    year: '1984'
+    supplement_code: AFc
+  representations:
+    human: BS 2011-2.2Z/AFc:1984
+    urn: urn:bsi:bs:2011:-2.2Z:1984
+  style: v3
+- id: bsi.british_standard.0134
   identifier:
     _type: pubid:bsi:british-standard
     number: '2011'
@@ -794,7 +945,40 @@
     human: BS 2011-3A & B
     urn: urn:bsi:bs:2011:-3A & B
   style: v3
-- id: bsi.british_standard.0113
+- id: bsi.british_standard.0136
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 3Z
+    year: '1977'
+    supplement_code: AM & Z/BM
+  representations:
+    human: BS 2011-3Z/AM & Z/BM:1977
+    urn: urn:bsi:bs:2011:-3Z:1977
+  style: v3
+- id: bsi.british_standard.0137
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    year: '1967'
+    print_code: 2A
+    print_code_sep: ":"
+  representations:
+    human: BS 2011:2A:1967
+    urn: urn:bsi:bs:2011:1967
+  style: v3
+- id: bsi.british_standard.0138
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    year: '1970'
+    print_code: 2Kb
+    print_code_sep: ":"
+  representations:
+    human: BS 2011:2Kb:1970
+    urn: urn:bsi:bs:2011:1970
+  style: v3
+- id: bsi.british_standard.0139
   identifier:
     _type: pubid:bsi:british-standard
     number: '201'
@@ -806,7 +990,7 @@
   non_normalized_aliases:
   - spelling: EP 201:1995
     style: v3
-- id: bsi.british_standard.0114
+- id: bsi.british_standard.0140
   identifier:
     _type: pubid:bsi:british-standard
     number: '201'
@@ -818,7 +1002,7 @@
   non_normalized_aliases:
   - spelling: EP 201:1998
     style: v3
-- id: bsi.british_standard.0115
+- id: bsi.british_standard.0141
   identifier:
     _type: pubid:bsi:british-standard
     number: '202'
@@ -830,7 +1014,7 @@
   non_normalized_aliases:
   - spelling: EP 202:1995
     style: v3
-- id: bsi.british_standard.0116
+- id: bsi.british_standard.0142
   identifier:
     _type: pubid:bsi:british-standard
     number: '202'
@@ -842,7 +1026,7 @@
   non_normalized_aliases:
   - spelling: EP 202:1996
     style: v3
-- id: bsi.british_standard.0117
+- id: bsi.british_standard.0143
   identifier:
     _type: pubid:bsi:british-standard
     number: '202'
@@ -854,7 +1038,7 @@
   non_normalized_aliases:
   - spelling: EP 202:1997
     style: v3
-- id: bsi.british_standard.0118
+- id: bsi.british_standard.0144
   identifier:
     _type: pubid:bsi:british-standard
     number: '203'
@@ -865,7 +1049,7 @@
   non_normalized_aliases:
   - spelling: EP 203
     style: v3
-- id: bsi.british_standard.0119
+- id: bsi.british_standard.0145
   identifier:
     _type: pubid:bsi:british-standard
     number: '203'
@@ -877,7 +1061,7 @@
   non_normalized_aliases:
   - spelling: EP 203:1997
     style: v3
-- id: bsi.british_standard.0120
+- id: bsi.british_standard.0146
   identifier:
     _type: pubid:bsi:british-standard
     number: '203'
@@ -889,7 +1073,7 @@
   non_normalized_aliases:
   - spelling: EP 203:2000
     style: v3
-- id: bsi.british_standard.0121
+- id: bsi.british_standard.0147
   identifier:
     _type: pubid:bsi:british-standard
     number: '206'
@@ -900,7 +1084,7 @@
   non_normalized_aliases:
   - spelling: EP 206
     style: v3
-- id: bsi.british_standard.0122
+- id: bsi.british_standard.0148
   identifier:
     _type: pubid:bsi:british-standard
     number: '2062'
@@ -910,7 +1094,7 @@
     human: BS 2062-2:1960
     urn: urn:bsi:bs:2062:-2:1960
   style: v3
-- id: bsi.british_standard.0123
+- id: bsi.british_standard.0149
   identifier:
     _type: pubid:bsi:british-standard
     number: '207'
@@ -921,7 +1105,7 @@
   non_normalized_aliases:
   - spelling: EP 207
     style: v3
-- id: bsi.british_standard.0124
+- id: bsi.british_standard.0150
   identifier:
     _type: pubid:bsi:british-standard
     number: '20'
@@ -930,7 +1114,7 @@
     human: BS 20:1905
     urn: urn:bsi:bs:20:1905
   style: v3
-- id: bsi.british_standard.0125
+- id: bsi.british_standard.0151
   identifier:
     _type: pubid:bsi:british-standard
     number: '20'
@@ -939,7 +1123,7 @@
     human: BS 20:1908
     urn: urn:bsi:bs:20:1908
   style: v3
-- id: bsi.british_standard.0126
+- id: bsi.british_standard.0152
   identifier:
     _type: pubid:bsi:british-standard
     number: '210'
@@ -950,7 +1134,7 @@
   non_normalized_aliases:
   - spelling: EP 210
     style: v3
-- id: bsi.british_standard.0127
+- id: bsi.british_standard.0153
   identifier:
     _type: pubid:bsi:british-standard
     number: '21'
@@ -959,7 +1143,7 @@
     human: BS 21:1905
     urn: urn:bsi:bs:21:1905
   style: v3
-- id: bsi.british_standard.0128
+- id: bsi.british_standard.0154
   identifier:
     _type: pubid:bsi:british-standard
     number: '22'
@@ -972,7 +1156,7 @@
   non_normalized_aliases:
   - spelling: Handbook 22-2:1992
     style: v3
-- id: bsi.british_standard.0129
+- id: bsi.british_standard.0155
   identifier:
     _type: pubid:bsi:british-standard
     number: '220'
@@ -983,7 +1167,7 @@
   non_normalized_aliases:
   - spelling: EP 220
     style: v3
-- id: bsi.british_standard.0130
+- id: bsi.british_standard.0156
   identifier:
     _type: pubid:bsi:british-standard
     number: '230'
@@ -994,7 +1178,7 @@
   non_normalized_aliases:
   - spelling: EP 230
     style: v3
-- id: bsi.british_standard.0131
+- id: bsi.british_standard.0157
   identifier:
     _type: pubid:bsi:british-standard
     number: '2316'
@@ -1004,7 +1188,7 @@
     human: BS 2316-1 and 2:1963
     urn: urn:bsi:bs:2316:-1 and 2:1963
   style: v3
-- id: bsi.british_standard.0133
+- id: bsi.british_standard.0159
   identifier:
     _type: pubid:bsi:british-standard
     number: '23'
@@ -1013,7 +1197,7 @@
     human: BS 23:1905
     urn: urn:bsi:bs:23:1905
   style: v3
-- id: bsi.british_standard.0134
+- id: bsi.british_standard.0160
   identifier:
     _type: pubid:bsi:british-standard
     number: '24'
@@ -1022,7 +1206,7 @@
     human: BS 24:1906
     urn: urn:bsi:bs:24:1906
   style: v3
-- id: bsi.british_standard.0135
+- id: bsi.british_standard.0161
   identifier:
     _type: pubid:bsi:british-standard
     number: '24'
@@ -1031,7 +1215,7 @@
     human: BS 24:1907
     urn: urn:bsi:bs:24:1907
   style: v3
-- id: bsi.british_standard.0140
+- id: bsi.british_standard.0166
   identifier:
     _type: pubid:bsi:british-standard
     number: '2654'
@@ -1041,7 +1225,18 @@
     human: BS 2654-3:1968
     urn: urn:bsi:bs:2654:-3:1968
   style: v3
-- id: bsi.british_standard.0141
+- id: bsi.british_standard.0167
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2661'
+    year: '1961'
+    print_code: SDG
+    print_code_sep: ":"
+  representations:
+    human: BS 2661:SDG:1961
+    urn: urn:bsi:bs:2661:1961
+  style: v3
+- id: bsi.british_standard.0168
   identifier:
     _type: pubid:bsi:british-standard
     number: '26'
@@ -1053,7 +1248,7 @@
   non_normalized_aliases:
   - spelling: Handbook 26:1996
     style: v3
-- id: bsi.british_standard.0142
+- id: bsi.british_standard.0169
   identifier:
     _type: pubid:bsi:british-standard
     number: '2742'
@@ -1062,7 +1257,7 @@
     human: BS 2742:2009
     urn: urn:bsi:bs:2742:2009
   style: v3
-- id: bsi.british_standard.0144
+- id: bsi.british_standard.0171
   identifier:
     _type: pubid:bsi:british-standard
     number: 2742C
@@ -1071,7 +1266,7 @@
     human: BS 2742C:1957
     urn: urn:bsi:bs:2742C:1957
   style: v3
-- id: bsi.british_standard.0145
+- id: bsi.british_standard.0172
   identifier:
     _type: pubid:bsi:british-standard
     number: 2742M
@@ -1080,7 +1275,7 @@
     human: BS 2742M:1960
     urn: urn:bsi:bs:2742M:1960
   style: v3
-- id: bsi.british_standard.0146
+- id: bsi.british_standard.0174
   identifier:
     _type: pubid:bsi:british-standard
     number: '2782'
@@ -1090,7 +1285,18 @@
     human: BS 2782-0:2011
     urn: urn:bsi:bs:2782:-0:2011
   style: v3
-- id: bsi.british_standard.0161
+- id: bsi.british_standard.0189
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2790'
+    year: '1993'
+    print_code: EQ 25
+    print_code_sep: " "
+  representations:
+    human: BS 2790 EQ 25:1993
+    urn: urn:bsi:bs:2790:1993
+  style: v3
+- id: bsi.british_standard.0190
   identifier:
     _type: pubid:bsi:british-standard
     number: '27'
@@ -1099,7 +1305,7 @@
     human: BS 27:1906
     urn: urn:bsi:bs:27:1906
   style: v3
-- id: bsi.british_standard.0163
+- id: bsi.british_standard.0192
   identifier:
     _type: pubid:bsi:british-standard
     number: '28'
@@ -1108,7 +1314,7 @@
     human: BS 28:1906
     urn: urn:bsi:bs:28:1906
   style: v3
-- id: bsi.british_standard.0164
+- id: bsi.british_standard.0193
   identifier:
     _type: pubid:bsi:british-standard
     number: '28'
@@ -1117,7 +1323,7 @@
     human: BS 28:1908
     urn: urn:bsi:bs:28:1908
   style: v3
-- id: bsi.british_standard.0165
+- id: bsi.british_standard.0194
   identifier:
     _type: pubid:bsi:british-standard
     number: '2901'
@@ -1127,7 +1333,7 @@
     human: BS 2901-2:1960
     urn: urn:bsi:bs:2901:-2:1960
   style: v3
-- id: bsi.british_standard.0166
+- id: bsi.british_standard.0195
   identifier:
     _type: pubid:bsi:british-standard
     number: '2986'
@@ -1137,7 +1343,7 @@
     human: BS 2986-1 and 2:1958
     urn: urn:bsi:bs:2986:-1 and 2:1958
   style: v3
-- id: bsi.british_standard.0167
+- id: bsi.british_standard.0196
   identifier:
     _type: pubid:bsi:british-standard
     number: '29'
@@ -1146,7 +1352,7 @@
     human: BS 29:1907
     urn: urn:bsi:bs:29:1907
   style: v3
-- id: bsi.british_standard.0249
+- id: bsi.british_standard.0278
   identifier:
     _type: pubid:bsi:british-standard
     number: '3012'
@@ -1155,7 +1361,7 @@
     human: BS 3012:1970
     urn: urn:bsi:bs:3012:1970
   style: v3
-- id: bsi.british_standard.0250
+- id: bsi.british_standard.0279
   identifier:
     _type: pubid:bsi:british-standard
     number: '302'
@@ -1165,7 +1371,7 @@
     human: BS 302-5:1987
     urn: urn:bsi:bs:302:-5:1987
   style: v3
-- id: bsi.british_standard.0254
+- id: bsi.british_standard.0283
   identifier:
     _type: pubid:bsi:british-standard
     number: '31'
@@ -1174,7 +1380,7 @@
     human: BS 31:1906
     urn: urn:bsi:bs:31:1906
   style: v3
-- id: bsi.british_standard.0258
+- id: bsi.british_standard.0287
   identifier:
     _type: pubid:bsi:british-standard
     number: '32'
@@ -1183,7 +1389,7 @@
     human: BS 32:1907
     urn: urn:bsi:bs:32:1907
   style: v3
-- id: bsi.british_standard.0262
+- id: bsi.british_standard.0291
   identifier:
     _type: pubid:bsi:british-standard
     number: '3396'
@@ -1193,7 +1399,7 @@
     human: BS 3396-1 and 2:1961
     urn: urn:bsi:bs:3396:-1 and 2:1961
   style: v3
-- id: bsi.british_standard.0263
+- id: bsi.british_standard.0292
   identifier:
     _type: pubid:bsi:british-standard
     number: '33'
@@ -1202,7 +1408,7 @@
     human: BS 33:1906
     urn: urn:bsi:bs:33:1906
   style: v3
-- id: bsi.british_standard.0264
+- id: bsi.british_standard.0293
   identifier:
     _type: pubid:bsi:british-standard
     number: '3417'
@@ -1212,7 +1418,7 @@
     human: BS 3417-3:1986
     urn: urn:bsi:bs:3417:-3:1986
   style: v3
-- id: bsi.british_standard.0265
+- id: bsi.british_standard.0294
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1222,7 +1428,7 @@
     human: BS 3456-A10:1961
     urn: urn:bsi:bs:3456:-A10:1961
   style: v3
-- id: bsi.british_standard.0266
+- id: bsi.british_standard.0295
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1232,7 +1438,7 @@
     human: BS 3456-A12:1962
     urn: urn:bsi:bs:3456:-A12:1962
   style: v3
-- id: bsi.british_standard.0267
+- id: bsi.british_standard.0296
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1242,7 +1448,7 @@
     human: BS 3456-A15:1962
     urn: urn:bsi:bs:3456:-A15:1962
   style: v3
-- id: bsi.british_standard.0268
+- id: bsi.british_standard.0297
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1252,7 +1458,7 @@
     human: BS 3456-A17:1962
     urn: urn:bsi:bs:3456:-A17:1962
   style: v3
-- id: bsi.british_standard.0269
+- id: bsi.british_standard.0298
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1262,7 +1468,7 @@
     human: BS 3456-A1:1961
     urn: urn:bsi:bs:3456:-A1:1961
   style: v3
-- id: bsi.british_standard.0270
+- id: bsi.british_standard.0299
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1272,7 +1478,7 @@
     human: BS 3456-A2:1961
     urn: urn:bsi:bs:3456:-A2:1961
   style: v3
-- id: bsi.british_standard.0271
+- id: bsi.british_standard.0300
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1282,7 +1488,7 @@
     human: BS 3456-A2:1962
     urn: urn:bsi:bs:3456:-A2:1962
   style: v3
-- id: bsi.british_standard.0272
+- id: bsi.british_standard.0301
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1292,7 +1498,7 @@
     human: BS 3456-B2:1961
     urn: urn:bsi:bs:3456:-B2:1961
   style: v3
-- id: bsi.british_standard.0273
+- id: bsi.british_standard.0302
   identifier:
     _type: pubid:bsi:british-standard
     number: '3456'
@@ -1302,7 +1508,7 @@
     human: BS 3456-B2:1963
     urn: urn:bsi:bs:3456:-B2:1963
   style: v3
-- id: bsi.british_standard.0274
+- id: bsi.british_standard.0303
   identifier:
     _type: pubid:bsi:british-standard
     number: '3483'
@@ -1312,7 +1518,7 @@
     human: BS 3483-B2:1974
     urn: urn:bsi:bs:3483:-B2:1974
   style: v3
-- id: bsi.british_standard.0275
+- id: bsi.british_standard.0304
   identifier:
     _type: pubid:bsi:british-standard
     number: '3483'
@@ -1322,7 +1528,7 @@
     human: BS 3483-C1:1974
     urn: urn:bsi:bs:3483:-C1:1974
   style: v3
-- id: bsi.british_standard.0276
+- id: bsi.british_standard.0305
   identifier:
     _type: pubid:bsi:british-standard
     number: '3483'
@@ -1332,7 +1538,18 @@
     human: BS 3483-C1:1980
     urn: urn:bsi:bs:3483:-C1:1980
   style: v3
-- id: bsi.british_standard.0277
+- id: bsi.british_standard.0306
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3483'
+    year: '1974'
+    print_code: "-C2"
+    print_code_sep: ":"
+  representations:
+    human: BS 3483:-C2:1974
+    urn: urn:bsi:bs:3483:1974
+  style: v3
+- id: bsi.british_standard.0307
   identifier:
     _type: pubid:bsi:british-standard
     number: '34'
@@ -1341,7 +1558,7 @@
     human: BS 34:1906
     urn: urn:bsi:bs:34:1906
   style: v3
-- id: bsi.british_standard.0278
+- id: bsi.british_standard.0308
   identifier:
     _type: pubid:bsi:british-standard
     number: '34'
@@ -1350,7 +1567,7 @@
     human: BS 34:1908
     urn: urn:bsi:bs:34:1908
   style: v3
-- id: bsi.british_standard.0279
+- id: bsi.british_standard.0309
   identifier:
     _type: pubid:bsi:british-standard
     number: '350'
@@ -1360,7 +1577,7 @@
     human: BS 350-2 Supplement No. 1:1967
     urn: urn:bsi:bs:350:-2 Supplement No. 1:1967
   style: v3
-- id: bsi.british_standard.0281
+- id: bsi.british_standard.0312
   identifier:
     _type: pubid:bsi:british-standard
     number: '3630'
@@ -1370,7 +1587,7 @@
     human: BS 3630-11:1970
     urn: urn:bsi:bs:3630:-11:1970
   style: v3
-- id: bsi.british_standard.0282
+- id: bsi.british_standard.0313
   identifier:
     _type: pubid:bsi:british-standard
     number: '3667'
@@ -1380,7 +1597,7 @@
     human: BS 3667-1 and 2:1963
     urn: urn:bsi:bs:3667:-1 and 2:1963
   style: v3
-- id: bsi.british_standard.0283
+- id: bsi.british_standard.0314
   identifier:
     _type: pubid:bsi:british-standard
     number: '37'
@@ -1389,7 +1606,7 @@
     human: BS 37:1907
     urn: urn:bsi:bs:37:1907
   style: v3
-- id: bsi.british_standard.0284
+- id: bsi.british_standard.0316
   identifier:
     _type: pubid:bsi:british-standard
     number: 381C
@@ -1398,7 +1615,16 @@
     human: BS 381C:1996
     urn: urn:bsi:bs:381C:1996
   style: v3
-- id: bsi.british_standard.0285
+- id: bsi.british_standard.0317
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: 381Wd
+    year: '1945'
+  representations:
+    human: BS 381Wd:1945
+    urn: urn:bsi:bs:381Wd:1945
+  style: v3
+- id: bsi.british_standard.0318
   identifier:
     _type: pubid:bsi:british-standard
     number: '3821'
@@ -1408,7 +1634,7 @@
     human: BS 3821-1:1974
     urn: urn:bsi:bs:3821:-1:1974
   style: v3
-- id: bsi.british_standard.0286
+- id: bsi.british_standard.0319
   identifier:
     _type: pubid:bsi:british-standard
     number: '3821'
@@ -1418,7 +1644,7 @@
     human: BS 3821-2:1974
     urn: urn:bsi:bs:3821:-2:1974
   style: v3
-- id: bsi.british_standard.0287
+- id: bsi.british_standard.0320
   identifier:
     _type: pubid:bsi:british-standard
     number: '3821'
@@ -1428,7 +1654,7 @@
     human: BS 3821-3:1974
     urn: urn:bsi:bs:3821:-3:1974
   style: v3
-- id: bsi.british_standard.0288
+- id: bsi.british_standard.0321
   identifier:
     _type: pubid:bsi:british-standard
     number: '3823'
@@ -1437,7 +1663,7 @@
     human: BS 3823:1990
     urn: urn:bsi:bs:3823:1990
   style: v3
-- id: bsi.british_standard.0289
+- id: bsi.british_standard.0322
   identifier:
     _type: pubid:bsi:british-standard
     number: '3876'
@@ -1447,7 +1673,7 @@
     human: BS 3876-1:1990
     urn: urn:bsi:bs:3876:-1:1990
   style: v3
-- id: bsi.british_standard.0290
+- id: bsi.british_standard.0323
   identifier:
     _type: pubid:bsi:british-standard
     number: '3876'
@@ -1457,7 +1683,7 @@
     human: BS 3876-2:1990
     urn: urn:bsi:bs:3876:-2:1990
   style: v3
-- id: bsi.british_standard.0291
+- id: bsi.british_standard.0324
   identifier:
     _type: pubid:bsi:british-standard
     number: '3876'
@@ -1467,7 +1693,7 @@
     human: BS 3876-5:1990
     urn: urn:bsi:bs:3876:-5:1990
   style: v3
-- id: bsi.british_standard.0292
+- id: bsi.british_standard.0325
   identifier:
     _type: pubid:bsi:british-standard
     number: '3878'
@@ -1476,7 +1702,7 @@
     human: BS 3878:1982
     urn: urn:bsi:bs:3878:1982
   style: v3
-- id: bsi.british_standard.0293
+- id: bsi.british_standard.0326
   identifier:
     _type: pubid:bsi:british-standard
     number: '3884'
@@ -1486,7 +1712,7 @@
     human: BS 3884-1:1974
     urn: urn:bsi:bs:3884:-1:1974
   style: v3
-- id: bsi.british_standard.0294
+- id: bsi.british_standard.0327
   identifier:
     _type: pubid:bsi:british-standard
     number: '388'
@@ -1495,7 +1721,7 @@
     human: BS 388:1972
     urn: urn:bsi:bs:388:1972
   style: v3
-- id: bsi.british_standard.0295
+- id: bsi.british_standard.0328
   identifier:
     _type: pubid:bsi:british-standard
     number: '38'
@@ -1504,7 +1730,7 @@
     human: BS 38:1907
     urn: urn:bsi:bs:38:1907
   style: v3
-- id: bsi.british_standard.0296
+- id: bsi.british_standard.0330
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1514,7 +1740,7 @@
     human: BS 3900-A1:1965
     urn: urn:bsi:bs:3900:-A1:1965
   style: v3
-- id: bsi.british_standard.0297
+- id: bsi.british_standard.0331
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1524,7 +1750,7 @@
     human: BS 3900-A2:1965
     urn: urn:bsi:bs:3900:-A2:1965
   style: v3
-- id: bsi.british_standard.0298
+- id: bsi.british_standard.0332
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1534,7 +1760,7 @@
     human: BS 3900-B15:1987
     urn: urn:bsi:bs:3900:-B15:1987
   style: v3
-- id: bsi.british_standard.0299
+- id: bsi.british_standard.0333
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1544,7 +1770,7 @@
     human: BS 3900-B2:1970
     urn: urn:bsi:bs:3900:-B2:1970
   style: v3
-- id: bsi.british_standard.0300
+- id: bsi.british_standard.0334
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1554,7 +1780,7 @@
     human: BS 3900-C1:1965
     urn: urn:bsi:bs:3900:-C1:1965
   style: v3
-- id: bsi.british_standard.0301
+- id: bsi.british_standard.0335
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1564,7 +1790,7 @@
     human: BS 3900-D10:1986
     urn: urn:bsi:bs:3900:-D10:1986
   style: v3
-- id: bsi.british_standard.0302
+- id: bsi.british_standard.0336
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1574,7 +1800,7 @@
     human: BS 3900-D11:1998
     urn: urn:bsi:bs:3900:-D11:1998
   style: v3
-- id: bsi.british_standard.0303
+- id: bsi.british_standard.0337
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1584,7 +1810,7 @@
     human: BS 3900-D1:1966
     urn: urn:bsi:bs:3900:-D1:1966
   style: v3
-- id: bsi.british_standard.0304
+- id: bsi.british_standard.0338
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1594,7 +1820,7 @@
     human: BS 3900-D1:1970
     urn: urn:bsi:bs:3900:-D1:1970
   style: v3
-- id: bsi.british_standard.0305
+- id: bsi.british_standard.0339
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1604,7 +1830,7 @@
     human: BS 3900-D1:1978
     urn: urn:bsi:bs:3900:-D1:1978
   style: v3
-- id: bsi.british_standard.0306
+- id: bsi.british_standard.0340
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1614,7 +1840,7 @@
     human: BS 3900-F3 Addendum No. 1:1978
     urn: urn:bsi:bs:3900:-F3 Addendum No. 1:1978
   style: v3
-- id: bsi.british_standard.0307
+- id: bsi.british_standard.0341
   identifier:
     _type: pubid:bsi:british-standard
     number: '3900'
@@ -1624,7 +1850,7 @@
     human: BS 3900-F6:1976
     urn: urn:bsi:bs:3900:-F6:1976
   style: v3
-- id: bsi.british_standard.0308
+- id: bsi.british_standard.0343
   identifier:
     _type: pubid:bsi:british-standard
     number: '3903'
@@ -1633,7 +1859,7 @@
     human: BS 3903:1977
     urn: urn:bsi:bs:3903:1977
   style: v3
-- id: bsi.british_standard.0309
+- id: bsi.british_standard.0344
   identifier:
     _type: pubid:bsi:british-standard
     number: '3905'
@@ -1642,7 +1868,7 @@
     human: BS 3905:1995
     urn: urn:bsi:bs:3905:1995
   style: v3
-- id: bsi.british_standard.0316
+- id: bsi.british_standard.0352
   identifier:
     _type: pubid:bsi:british-standard
     number: '3993'
@@ -1651,7 +1877,7 @@
     human: BS 3993:1966
     urn: urn:bsi:bs:3993:1966
   style: v3
-- id: bsi.british_standard.0317
+- id: bsi.british_standard.0353
   identifier:
     _type: pubid:bsi:british-standard
     number: '3996'
@@ -1660,7 +1886,7 @@
     human: BS 3996:1978
     urn: urn:bsi:bs:3996:1978
   style: v3
-- id: bsi.british_standard.0318
+- id: bsi.british_standard.0354
   identifier:
     _type: pubid:bsi:british-standard
     number: '39'
@@ -1669,7 +1895,7 @@
     human: BS 39:1907
     urn: urn:bsi:bs:39:1907
   style: v3
-- id: bsi.british_standard.0319
+- id: bsi.british_standard.0355
   identifier:
     _type: pubid:bsi:british-standard
     number: '3'
@@ -1681,7 +1907,18 @@
   non_normalized_aliases:
   - spelling: Handbook 3:1985
     style: v3
-- id: bsi.british_standard.0374
+- id: bsi.british_standard.0401
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: 3L
+    part: '65'
+    year: '1971'
+    dotted_part: true
+  representations:
+    human: BS 3L.65:1971
+    urn: urn:bsi:bs:3L:-65:1971
+  style: v3
+- id: bsi.british_standard.0413
   identifier:
     _type: pubid:bsi:british-standard
     number: '4006'
@@ -1691,7 +1928,7 @@
     human: BS 4006-1 Supplement No. 1:1968
     urn: urn:bsi:bs:4006:-1 Supplement No. 1:1968
   style: v3
-- id: bsi.british_standard.0375
+- id: bsi.british_standard.0414
   identifier:
     _type: pubid:bsi:british-standard
     number: '4006'
@@ -1700,7 +1937,7 @@
     human: BS 4006:1992
     urn: urn:bsi:bs:4006:1992
   style: v3
-- id: bsi.british_standard.0376
+- id: bsi.british_standard.0415
   identifier:
     _type: pubid:bsi:british-standard
     number: '4008'
@@ -1709,7 +1946,7 @@
     human: BS 4008:2006
     urn: urn:bsi:bs:4008:2006
   style: v3
-- id: bsi.british_standard.0377
+- id: bsi.british_standard.0416
   identifier:
     _type: pubid:bsi:british-standard
     number: '4023'
@@ -1718,7 +1955,7 @@
     human: BS 4023:1975
     urn: urn:bsi:bs:4023:1975
   style: v3
-- id: bsi.british_standard.0378
+- id: bsi.british_standard.0417
   identifier:
     _type: pubid:bsi:british-standard
     number: '4034'
@@ -1727,7 +1964,7 @@
     human: BS 4034:1990
     urn: urn:bsi:bs:4034:1990
   style: v3
-- id: bsi.british_standard.0380
+- id: bsi.british_standard.0419
   identifier:
     _type: pubid:bsi:british-standard
     number: '4060'
@@ -1736,7 +1973,7 @@
     human: BS 4060:2006
     urn: urn:bsi:bs:4060:2006
   style: v3
-- id: bsi.british_standard.0381
+- id: bsi.british_standard.0420
   identifier:
     _type: pubid:bsi:british-standard
     number: '4073'
@@ -1745,7 +1982,7 @@
     human: BS 4073:1966
     urn: urn:bsi:bs:4073:1966
   style: v3
-- id: bsi.british_standard.0382
+- id: bsi.british_standard.0421
   identifier:
     _type: pubid:bsi:british-standard
     number: '4082'
@@ -1755,7 +1992,7 @@
     human: BS 4082-1:1969
     urn: urn:bsi:bs:4082:-1:1969
   style: v3
-- id: bsi.british_standard.0383
+- id: bsi.british_standard.0422
   identifier:
     _type: pubid:bsi:british-standard
     number: '4082'
@@ -1765,7 +2002,7 @@
     human: BS 4082-2:1969
     urn: urn:bsi:bs:4082:-2:1969
   style: v3
-- id: bsi.british_standard.0384
+- id: bsi.british_standard.0423
   identifier:
     _type: pubid:bsi:british-standard
     number: '4087'
@@ -1774,7 +2011,7 @@
     human: BS 4087:1989
     urn: urn:bsi:bs:4087:1989
   style: v3
-- id: bsi.british_standard.0385
+- id: bsi.british_standard.0424
   identifier:
     _type: pubid:bsi:british-standard
     number: '4094'
@@ -1784,7 +2021,7 @@
     human: BS 4094-1:1966
     urn: urn:bsi:bs:4094:-1:1966
   style: v3
-- id: bsi.british_standard.0386
+- id: bsi.british_standard.0425
   identifier:
     _type: pubid:bsi:british-standard
     number: '4094'
@@ -1794,7 +2031,7 @@
     human: BS 4094-2:1971
     urn: urn:bsi:bs:4094:-2:1971
   style: v3
-- id: bsi.british_standard.0387
+- id: bsi.british_standard.0426
   identifier:
     _type: pubid:bsi:british-standard
     number: '4098'
@@ -1803,7 +2040,7 @@
     human: BS 4098:1975
     urn: urn:bsi:bs:4098:1975
   style: v3
-- id: bsi.british_standard.0388
+- id: bsi.british_standard.0427
   identifier:
     _type: pubid:bsi:british-standard
     number: '4102'
@@ -1812,7 +2049,7 @@
     human: BS 4102:1998
     urn: urn:bsi:bs:4102:1998
   style: v3
-- id: bsi.british_standard.0389
+- id: bsi.british_standard.0428
   identifier:
     _type: pubid:bsi:british-standard
     number: '4105'
@@ -1821,7 +2058,18 @@
     human: BS 4105:1990
     urn: urn:bsi:bs:4105:1990
   style: v3
-- id: bsi.british_standard.0390
+- id: bsi.british_standard.0429
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4114'
+    year: '1967'
+    print_code: CI
+    print_code_sep: " "
+  representations:
+    human: BS 4114 CI:1967
+    urn: urn:bsi:bs:4114:1967
+  style: v3
+- id: bsi.british_standard.0430
   identifier:
     _type: pubid:bsi:british-standard
     number: '4115'
@@ -1830,7 +2078,7 @@
     human: BS 4115:1993
     urn: urn:bsi:bs:4115:1993
   style: v3
-- id: bsi.british_standard.0391
+- id: bsi.british_standard.0431
   identifier:
     _type: pubid:bsi:british-standard
     number: '4116'
@@ -1840,7 +2088,7 @@
     human: BS 4116-4:1992
     urn: urn:bsi:bs:4116:-4:1992
   style: v3
-- id: bsi.british_standard.0392
+- id: bsi.british_standard.0432
   identifier:
     _type: pubid:bsi:british-standard
     number: '4130'
@@ -1849,7 +2097,7 @@
     human: BS 4130:1984
     urn: urn:bsi:bs:4130:1984
   style: v3
-- id: bsi.british_standard.0393
+- id: bsi.british_standard.0433
   identifier:
     _type: pubid:bsi:british-standard
     number: '4134'
@@ -1858,7 +2106,7 @@
     human: BS 4134:1990
     urn: urn:bsi:bs:4134:1990
   style: v3
-- id: bsi.british_standard.0395
+- id: bsi.british_standard.0435
   identifier:
     _type: pubid:bsi:british-standard
     number: '41'
@@ -1867,7 +2115,7 @@
     human: BS 41:1908
     urn: urn:bsi:bs:41:1908
   style: v3
-- id: bsi.british_standard.0396
+- id: bsi.british_standard.0436
   identifier:
     _type: pubid:bsi:british-standard
     number: '4215'
@@ -1877,7 +2125,7 @@
     human: BS 4215-2:1987
     urn: urn:bsi:bs:4215:-2:1987
   style: v3
-- id: bsi.british_standard.0398
+- id: bsi.british_standard.0438
   identifier:
     _type: pubid:bsi:british-standard
     number: '42'
@@ -1886,7 +2134,7 @@
     human: BS 42:1909
     urn: urn:bsi:bs:42:1909
   style: v3
-- id: bsi.british_standard.0399
+- id: bsi.british_standard.0439
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1896,7 +2144,7 @@
     human: BS 4300-16:1984
     urn: urn:bsi:bs:4300:-16:1984
   style: v3
-- id: bsi.british_standard.0400
+- id: bsi.british_standard.0440
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1906,7 +2154,7 @@
     human: BS 4300-2:1969
     urn: urn:bsi:bs:4300:-2:1969
   style: v3
-- id: bsi.british_standard.0401
+- id: bsi.british_standard.0441
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1916,7 +2164,7 @@
     human: BS 4300-4:1969
     urn: urn:bsi:bs:4300:-4:1969
   style: v3
-- id: bsi.british_standard.0402
+- id: bsi.british_standard.0442
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1926,7 +2174,7 @@
     human: BS 4300-5:1969
     urn: urn:bsi:bs:4300:-5:1969
   style: v3
-- id: bsi.british_standard.0403
+- id: bsi.british_standard.0443
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1937,7 +2185,7 @@
     human: BS 4300/10:1969
     urn: urn:bsi:bs:4300:/10:1969
   style: v3
-- id: bsi.british_standard.0404
+- id: bsi.british_standard.0444
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1948,7 +2196,7 @@
     human: BS 4300/11:1969
     urn: urn:bsi:bs:4300:/11:1969
   style: v3
-- id: bsi.british_standard.0405
+- id: bsi.british_standard.0445
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1959,7 +2207,7 @@
     human: BS 4300/12:1969
     urn: urn:bsi:bs:4300:/12:1969
   style: v3
-- id: bsi.british_standard.0406
+- id: bsi.british_standard.0446
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1970,7 +2218,7 @@
     human: BS 4300/13:1969
     urn: urn:bsi:bs:4300:/13:1969
   style: v3
-- id: bsi.british_standard.0407
+- id: bsi.british_standard.0447
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1981,7 +2229,7 @@
     human: BS 4300/14:1973
     urn: urn:bsi:bs:4300:/14:1973
   style: v3
-- id: bsi.british_standard.0408
+- id: bsi.british_standard.0448
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -1992,7 +2240,7 @@
     human: BS 4300/15:1973
     urn: urn:bsi:bs:4300:/15:1973
   style: v3
-- id: bsi.british_standard.0409
+- id: bsi.british_standard.0449
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -2003,7 +2251,7 @@
     human: BS 4300/1:1967
     urn: urn:bsi:bs:4300:/1:1967
   style: v3
-- id: bsi.british_standard.0410
+- id: bsi.british_standard.0450
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -2014,7 +2262,7 @@
     human: BS 4300/4:1973
     urn: urn:bsi:bs:4300:/4:1973
   style: v3
-- id: bsi.british_standard.0411
+- id: bsi.british_standard.0451
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -2025,7 +2273,7 @@
     human: BS 4300/5:1973
     urn: urn:bsi:bs:4300:/5:1973
   style: v3
-- id: bsi.british_standard.0412
+- id: bsi.british_standard.0452
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -2036,7 +2284,7 @@
     human: BS 4300/6:1969
     urn: urn:bsi:bs:4300:/6:1969
   style: v3
-- id: bsi.british_standard.0413
+- id: bsi.british_standard.0453
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -2047,7 +2295,7 @@
     human: BS 4300/7:1969
     urn: urn:bsi:bs:4300:/7:1969
   style: v3
-- id: bsi.british_standard.0414
+- id: bsi.british_standard.0454
   identifier:
     _type: pubid:bsi:british-standard
     number: '4300'
@@ -2058,7 +2306,7 @@
     human: BS 4300/8:1969
     urn: urn:bsi:bs:4300:/8:1969
   style: v3
-- id: bsi.british_standard.0415
+- id: bsi.british_standard.0455
   identifier:
     _type: pubid:bsi:british-standard
     number: '4308'
@@ -2067,7 +2315,7 @@
     human: BS 4308:1979
     urn: urn:bsi:bs:4308:1979
   style: v3
-- id: bsi.british_standard.0417
+- id: bsi.british_standard.0457
   identifier:
     _type: pubid:bsi:british-standard
     number: '43'
@@ -2076,7 +2324,7 @@
     human: BS 43:1909
     urn: urn:bsi:bs:43:1909
   style: v3
-- id: bsi.british_standard.0418
+- id: bsi.british_standard.0458
   identifier:
     _type: pubid:bsi:british-standard
     number: '4485'
@@ -2086,7 +2334,7 @@
     human: BS 4485-3 Addendum No. 1:1978
     urn: urn:bsi:bs:4485:-3 Addendum No. 1:1978
   style: v3
-- id: bsi.british_standard.0419
+- id: bsi.british_standard.0459
   identifier:
     _type: pubid:bsi:british-standard
     number: '449'
@@ -2096,7 +2344,7 @@
     human: BS 449-1 Addendum No. 1:1961
     urn: urn:bsi:bs:449:-1 Addendum No. 1:1961
   style: v3
-- id: bsi.british_standard.0420
+- id: bsi.british_standard.0460
   identifier:
     _type: pubid:bsi:british-standard
     number: '449'
@@ -2106,7 +2354,7 @@
     human: BS 449-1 Supplement No. 1:1959
     urn: urn:bsi:bs:449:-1 Supplement No. 1:1959
   style: v3
-- id: bsi.british_standard.0421
+- id: bsi.british_standard.0461
   identifier:
     _type: pubid:bsi:british-standard
     number: '449'
@@ -2116,7 +2364,7 @@
     human: BS 449-2:1969
     urn: urn:bsi:bs:449:-2:1969
   style: v3
-- id: bsi.british_standard.0423
+- id: bsi.british_standard.0463
   identifier:
     _type: pubid:bsi:british-standard
     number: '44'
@@ -2125,7 +2373,7 @@
     human: BS 44:1909
     urn: urn:bsi:bs:44:1909
   style: v3
-- id: bsi.british_standard.0424
+- id: bsi.british_standard.0464
   identifier:
     _type: pubid:bsi:british-standard
     number: '4575'
@@ -2135,7 +2383,7 @@
     human: BS 4575-1:1979
     urn: urn:bsi:bs:4575:-1:1979
   style: v3
-- id: bsi.british_standard.0425
+- id: bsi.british_standard.0465
   identifier:
     _type: pubid:bsi:british-standard
     number: '45'
@@ -2144,7 +2392,7 @@
     human: BS 45:1909
     urn: urn:bsi:bs:45:1909
   style: v3
-- id: bsi.british_standard.0426
+- id: bsi.british_standard.0467
   identifier:
     _type: pubid:bsi:british-standard
     number: '4626'
@@ -2153,7 +2401,7 @@
     human: BS 4626:1970
     urn: urn:bsi:bs:4626:1970
   style: v3
-- id: bsi.british_standard.0427
+- id: bsi.british_standard.0469
   identifier:
     _type: pubid:bsi:british-standard
     number: '4794'
@@ -2163,7 +2411,7 @@
     human: BS 4794-2 Sections 2.3 and 2.4:1977
     urn: urn:bsi:bs:4794:-2 Sections 2.3 and 2.4:1977
   style: v3
-- id: bsi.british_standard.0428
+- id: bsi.british_standard.0470
   identifier:
     _type: pubid:bsi:british-standard
     number: '4794'
@@ -2173,7 +2421,7 @@
     human: BS 4794-2 Sections 2.5 and 2.6:1978
     urn: urn:bsi:bs:4794:-2 Sections 2.5 and 2.6:1978
   style: v3
-- id: bsi.british_standard.0429
+- id: bsi.british_standard.0471
   identifier:
     _type: pubid:bsi:british-standard
     number: '47'
@@ -2182,7 +2430,7 @@
     human: BS 47:1909
     urn: urn:bsi:bs:47:1909
   style: v3
-- id: bsi.british_standard.0430
+- id: bsi.british_standard.0472
   identifier:
     _type: pubid:bsi:british-standard
     number: '4884'
@@ -2192,7 +2440,7 @@
     human: BS 4884-1:1973
     urn: urn:bsi:bs:4884:-1:1973
   style: v3
-- id: bsi.british_standard.0431
+- id: bsi.british_standard.0473
   identifier:
     _type: pubid:bsi:british-standard
     number: '4884'
@@ -2202,7 +2450,7 @@
     human: BS 4884-2:1974
     urn: urn:bsi:bs:4884:-2:1974
   style: v3
-- id: bsi.british_standard.0432
+- id: bsi.british_standard.0474
   identifier:
     _type: pubid:bsi:british-standard
     number: '4891'
@@ -2211,7 +2459,7 @@
     human: BS 4891:1972
     urn: urn:bsi:bs:4891:1972
   style: v3
-- id: bsi.british_standard.0434
+- id: bsi.british_standard.0476
   identifier:
     _type: pubid:bsi:british-standard
     number: '4989'
@@ -2220,7 +2468,7 @@
     human: BS 4989:1984
     urn: urn:bsi:bs:4989:1984
   style: v3
-- id: bsi.british_standard.0435
+- id: bsi.british_standard.0478
   identifier:
     _type: pubid:bsi:british-standard
     number: '499'
@@ -2230,7 +2478,18 @@
     human: BS 499-2C:1999
     urn: urn:bsi:bs:499:-2C:1999
   style: v3
-- id: bsi.british_standard.0439
+- id: bsi.british_standard.0479
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '499'
+    part: 2C
+    year: '1999'
+    reaffirmation_year: '12'
+  representations:
+    human: BS 499-2C:1999 (R12)
+    urn: urn:bsi:bs:499:-2C:1999
+  style: v3
+- id: bsi.british_standard.0483
   identifier:
     _type: pubid:bsi:british-standard
     number: '49'
@@ -2239,7 +2498,7 @@
     human: BS 49:1909
     urn: urn:bsi:bs:49:1909
   style: v3
-- id: bsi.british_standard.0440
+- id: bsi.british_standard.0484
   identifier:
     _type: pubid:bsi:british-standard
     number: '4'
@@ -2248,7 +2507,7 @@
     human: BS 4:1903
     urn: urn:bsi:bs:4:1903
   style: v3
-- id: bsi.british_standard.0450
+- id: bsi.british_standard.0494
   identifier:
     _type: pubid:bsi:british-standard
     number: '5000'
@@ -2258,7 +2517,18 @@
     human: BS 5000-11:1973
     urn: urn:bsi:bs:5000:-11:1973
   style: v3
-- id: bsi.british_standard.0452
+- id: bsi.british_standard.0495
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5000'
+    part: '11'
+    year: '1973'
+    reaffirmation_year: '12'
+  representations:
+    human: BS 5000-11:1973 (R12)
+    urn: urn:bsi:bs:5000:-11:1973
+  style: v3
+- id: bsi.british_standard.0498
   identifier:
     _type: pubid:bsi:british-standard
     number: '511'
@@ -2269,7 +2539,7 @@
   non_normalized_aliases:
   - spelling: EP 511
     style: v3
-- id: bsi.british_standard.0453
+- id: bsi.british_standard.0499
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2279,7 +2549,7 @@
     human: BS 5131-1.2:1991
     urn: urn:bsi:bs:5131:-1.2:1991
   style: v3
-- id: bsi.british_standard.0454
+- id: bsi.british_standard.0500
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2289,7 +2559,7 @@
     human: BS 5131-1.3:1991
     urn: urn:bsi:bs:5131:-1.3:1991
   style: v3
-- id: bsi.british_standard.0455
+- id: bsi.british_standard.0501
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2299,7 +2569,7 @@
     human: BS 5131-1.6:1979
     urn: urn:bsi:bs:5131:-1.6:1979
   style: v3
-- id: bsi.british_standard.0456
+- id: bsi.british_standard.0502
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2309,7 +2579,7 @@
     human: BS 5131-1.7:1991
     urn: urn:bsi:bs:5131:-1.7:1991
   style: v3
-- id: bsi.british_standard.0457
+- id: bsi.british_standard.0503
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2319,7 +2589,7 @@
     human: BS 5131-1.8:1981
     urn: urn:bsi:bs:5131:-1.8:1981
   style: v3
-- id: bsi.british_standard.0458
+- id: bsi.british_standard.0504
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2329,7 +2599,7 @@
     human: BS 5131-1.9:1985
     urn: urn:bsi:bs:5131:-1.9:1985
   style: v3
-- id: bsi.british_standard.0459
+- id: bsi.british_standard.0505
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2339,7 +2609,7 @@
     human: BS 5131-2.11:1983
     urn: urn:bsi:bs:5131:-2.11:1983
   style: v3
-- id: bsi.british_standard.0460
+- id: bsi.british_standard.0506
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2349,7 +2619,7 @@
     human: BS 5131-2.1:1991
     urn: urn:bsi:bs:5131:-2.1:1991
   style: v3
-- id: bsi.british_standard.0461
+- id: bsi.british_standard.0507
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2359,7 +2629,7 @@
     human: BS 5131-2.7:1980
     urn: urn:bsi:bs:5131:-2.7:1980
   style: v3
-- id: bsi.british_standard.0462
+- id: bsi.british_standard.0508
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2369,7 +2639,7 @@
     human: BS 5131-3.1:1991
     urn: urn:bsi:bs:5131:-3.1:1991
   style: v3
-- id: bsi.british_standard.0463
+- id: bsi.british_standard.0509
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2379,7 +2649,7 @@
     human: BS 5131-3.4:1978
     urn: urn:bsi:bs:5131:-3.4:1978
   style: v3
-- id: bsi.british_standard.0464
+- id: bsi.british_standard.0510
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2389,7 +2659,7 @@
     human: BS 5131-3.5:1978
     urn: urn:bsi:bs:5131:-3.5:1978
   style: v3
-- id: bsi.british_standard.0465
+- id: bsi.british_standard.0511
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2399,7 +2669,7 @@
     human: BS 5131-3.6:1991
     urn: urn:bsi:bs:5131:-3.6:1991
   style: v3
-- id: bsi.british_standard.0466
+- id: bsi.british_standard.0512
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2409,7 +2679,7 @@
     human: BS 5131-3.7:1991
     urn: urn:bsi:bs:5131:-3.7:1991
   style: v3
-- id: bsi.british_standard.0467
+- id: bsi.british_standard.0513
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2419,7 +2689,7 @@
     human: BS 5131-4.1:1975
     urn: urn:bsi:bs:5131:-4.1:1975
   style: v3
-- id: bsi.british_standard.0468
+- id: bsi.british_standard.0514
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2429,7 +2699,7 @@
     human: BS 5131-4.2:1990
     urn: urn:bsi:bs:5131:-4.2:1990
   style: v3
-- id: bsi.british_standard.0469
+- id: bsi.british_standard.0515
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2439,7 +2709,7 @@
     human: BS 5131-4.5:1990
     urn: urn:bsi:bs:5131:-4.5:1990
   style: v3
-- id: bsi.british_standard.0470
+- id: bsi.british_standard.0516
   identifier:
     _type: pubid:bsi:british-standard
     number: '5131'
@@ -2449,7 +2719,7 @@
     human: BS 5131-4.6:1975
     urn: urn:bsi:bs:5131:-4.6:1975
   style: v3
-- id: bsi.british_standard.0471
+- id: bsi.british_standard.0517
   identifier:
     _type: pubid:bsi:british-standard
     number: '5132'
@@ -2459,7 +2729,7 @@
     human: BS 5132-2 Addendum No. 1:1978
     urn: urn:bsi:bs:5132:-2 Addendum No. 1:1978
   style: v3
-- id: bsi.british_standard.0473
+- id: bsi.british_standard.0519
   identifier:
     _type: pubid:bsi:british-standard
     number: '5258'
@@ -2469,7 +2739,7 @@
     human: BS 5258-1 Supplement 1:1983
     urn: urn:bsi:bs:5258:-1 Supplement 1:1983
   style: v3
-- id: bsi.british_standard.0474
+- id: bsi.british_standard.0520
   identifier:
     _type: pubid:bsi:british-standard
     number: '526'
@@ -2480,7 +2750,7 @@
   non_normalized_aliases:
   - spelling: EP 526
     style: v3
-- id: bsi.british_standard.0475
+- id: bsi.british_standard.0521
   identifier:
     _type: pubid:bsi:british-standard
     number: '526'
@@ -2492,7 +2762,7 @@
   non_normalized_aliases:
   - spelling: EP 526:2001
     style: v3
-- id: bsi.british_standard.0476
+- id: bsi.british_standard.0522
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2502,7 +2772,7 @@
     human: BS 5350-0:1987
     urn: urn:bsi:bs:5350:-0:1987
   style: v3
-- id: bsi.british_standard.0477
+- id: bsi.british_standard.0523
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2512,7 +2782,7 @@
     human: BS 5350-A1:1976
     urn: urn:bsi:bs:5350:-A1:1976
   style: v3
-- id: bsi.british_standard.0478
+- id: bsi.british_standard.0524
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2522,7 +2792,7 @@
     human: BS 5350-A2:1990
     urn: urn:bsi:bs:5350:-A2:1990
   style: v3
-- id: bsi.british_standard.0479
+- id: bsi.british_standard.0525
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2532,7 +2802,7 @@
     human: BS 5350-B5:1976
     urn: urn:bsi:bs:5350:-B5:1976
   style: v3
-- id: bsi.british_standard.0480
+- id: bsi.british_standard.0526
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2542,7 +2812,7 @@
     human: BS 5350-B9:1984
     urn: urn:bsi:bs:5350:-B9:1984
   style: v3
-- id: bsi.british_standard.0481
+- id: bsi.british_standard.0527
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2552,7 +2822,7 @@
     human: BS 5350-C10:1979
     urn: urn:bsi:bs:5350:-C10:1979
   style: v3
-- id: bsi.british_standard.0482
+- id: bsi.british_standard.0528
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2562,7 +2832,7 @@
     human: BS 5350-C11:1979
     urn: urn:bsi:bs:5350:-C11:1979
   style: v3
-- id: bsi.british_standard.0483
+- id: bsi.british_standard.0529
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2572,7 +2842,7 @@
     human: BS 5350-C12:1979
     urn: urn:bsi:bs:5350:-C12:1979
   style: v3
-- id: bsi.british_standard.0484
+- id: bsi.british_standard.0530
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2582,7 +2852,7 @@
     human: BS 5350-C13:1980
     urn: urn:bsi:bs:5350:-C13:1980
   style: v3
-- id: bsi.british_standard.0485
+- id: bsi.british_standard.0531
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2592,7 +2862,7 @@
     human: BS 5350-C13:1990
     urn: urn:bsi:bs:5350:-C13:1990
   style: v3
-- id: bsi.british_standard.0486
+- id: bsi.british_standard.0532
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2602,7 +2872,7 @@
     human: BS 5350-C14:1979
     urn: urn:bsi:bs:5350:-C14:1979
   style: v3
-- id: bsi.british_standard.0487
+- id: bsi.british_standard.0533
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2612,7 +2882,7 @@
     human: BS 5350-C15:1990
     urn: urn:bsi:bs:5350:-C15:1990
   style: v3
-- id: bsi.british_standard.0488
+- id: bsi.british_standard.0534
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2622,7 +2892,7 @@
     human: BS 5350-C1:1986
     urn: urn:bsi:bs:5350:-C1:1986
   style: v3
-- id: bsi.british_standard.0489
+- id: bsi.british_standard.0535
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2632,7 +2902,7 @@
     human: BS 5350-C5:2002
     urn: urn:bsi:bs:5350:-C5:2002
   style: v3
-- id: bsi.british_standard.0490
+- id: bsi.british_standard.0536
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2642,7 +2912,7 @@
     human: BS 5350-C7:1990
     urn: urn:bsi:bs:5350:-C7:1990
   style: v3
-- id: bsi.british_standard.0491
+- id: bsi.british_standard.0537
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2652,7 +2922,7 @@
     human: BS 5350-D4:1976
     urn: urn:bsi:bs:5350:-D4:1976
   style: v3
-- id: bsi.british_standard.0492
+- id: bsi.british_standard.0538
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2662,7 +2932,7 @@
     human: BS 5350-E1:1976
     urn: urn:bsi:bs:5350:-E1:1976
   style: v3
-- id: bsi.british_standard.0493
+- id: bsi.british_standard.0539
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2672,7 +2942,7 @@
     human: BS 5350-G3:1987
     urn: urn:bsi:bs:5350:-G3:1987
   style: v3
-- id: bsi.british_standard.0494
+- id: bsi.british_standard.0540
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2682,7 +2952,7 @@
     human: BS 5350-H1:1981
     urn: urn:bsi:bs:5350:-H1:1981
   style: v3
-- id: bsi.british_standard.0495
+- id: bsi.british_standard.0541
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2692,7 +2962,7 @@
     human: BS 5350-H2:1982
     urn: urn:bsi:bs:5350:-H2:1982
   style: v3
-- id: bsi.british_standard.0496
+- id: bsi.british_standard.0542
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2702,7 +2972,7 @@
     human: BS 5350-H3:1984
     urn: urn:bsi:bs:5350:-H3:1984
   style: v3
-- id: bsi.british_standard.0497
+- id: bsi.british_standard.0543
   identifier:
     _type: pubid:bsi:british-standard
     number: '5350'
@@ -2712,7 +2982,7 @@
     human: BS 5350-H4:1984
     urn: urn:bsi:bs:5350:-H4:1984
   style: v3
-- id: bsi.british_standard.0498
+- id: bsi.british_standard.0545
   identifier:
     _type: pubid:bsi:british-standard
     number: '5401'
@@ -2721,7 +2991,7 @@
     human: BS 5401:1982
     urn: urn:bsi:bs:5401:1982
   style: v3
-- id: bsi.british_standard.0499
+- id: bsi.british_standard.0546
   identifier:
     _type: pubid:bsi:british-standard
     number: '5406'
@@ -2730,7 +3000,7 @@
     human: BS 5406:1976
     urn: urn:bsi:bs:5406:1976
   style: v3
-- id: bsi.british_standard.0502
+- id: bsi.british_standard.0549
   identifier:
     _type: pubid:bsi:british-standard
     number: '5428'
@@ -2740,7 +3010,7 @@
     human: BS 5428-11 Supplement 1:1981
     urn: urn:bsi:bs:5428:-11 Supplement 1:1981
   style: v3
-- id: bsi.british_standard.0504
+- id: bsi.british_standard.0551
   identifier:
     _type: pubid:bsi:british-standard
     number: '5501'
@@ -2750,7 +3020,7 @@
     human: BS 5501-1:1977
     urn: urn:bsi:bs:5501:-1:1977
   style: v3
-- id: bsi.british_standard.0505
+- id: bsi.british_standard.0552
   identifier:
     _type: pubid:bsi:british-standard
     number: '5501'
@@ -2760,7 +3030,7 @@
     human: BS 5501-2:1977
     urn: urn:bsi:bs:5501:-2:1977
   style: v3
-- id: bsi.british_standard.0506
+- id: bsi.british_standard.0553
   identifier:
     _type: pubid:bsi:british-standard
     number: '5501'
@@ -2770,7 +3040,7 @@
     human: BS 5501-3:1977
     urn: urn:bsi:bs:5501:-3:1977
   style: v3
-- id: bsi.british_standard.0507
+- id: bsi.british_standard.0554
   identifier:
     _type: pubid:bsi:british-standard
     number: '5501'
@@ -2780,7 +3050,7 @@
     human: BS 5501-4:1977
     urn: urn:bsi:bs:5501:-4:1977
   style: v3
-- id: bsi.british_standard.0508
+- id: bsi.british_standard.0555
   identifier:
     _type: pubid:bsi:british-standard
     number: '5501'
@@ -2790,7 +3060,7 @@
     human: BS 5501-5:1977
     urn: urn:bsi:bs:5501:-5:1977
   style: v3
-- id: bsi.british_standard.0509
+- id: bsi.british_standard.0556
   identifier:
     _type: pubid:bsi:british-standard
     number: '5501'
@@ -2800,7 +3070,7 @@
     human: BS 5501-6:1977
     urn: urn:bsi:bs:5501:-6:1977
   style: v3
-- id: bsi.british_standard.0510
+- id: bsi.british_standard.0557
   identifier:
     _type: pubid:bsi:british-standard
     number: '5501'
@@ -2810,7 +3080,7 @@
     human: BS 5501-7:1977
     urn: urn:bsi:bs:5501:-7:1977
   style: v3
-- id: bsi.british_standard.0511
+- id: bsi.british_standard.0558
   identifier:
     _type: pubid:bsi:british-standard
     number: '5501'
@@ -2820,7 +3090,7 @@
     human: BS 5501-9:1982
     urn: urn:bsi:bs:5501:-9:1982
   style: v3
-- id: bsi.british_standard.0512
+- id: bsi.british_standard.0559
   identifier:
     _type: pubid:bsi:british-standard
     number: '5535'
@@ -2829,7 +3099,7 @@
     human: BS 5535:1978
     urn: urn:bsi:bs:5535:1978
   style: v3
-- id: bsi.british_standard.0513
+- id: bsi.british_standard.0560
   identifier:
     _type: pubid:bsi:british-standard
     number: '5547'
@@ -2838,7 +3108,7 @@
     human: BS 5547:1978
     urn: urn:bsi:bs:5547:1978
   style: v3
-- id: bsi.british_standard.0514
+- id: bsi.british_standard.0561
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2848,7 +3118,7 @@
     human: BS 5550-1.3.3:1980
     urn: urn:bsi:bs:5550:-1.3.3:1980
   style: v3
-- id: bsi.british_standard.0515
+- id: bsi.british_standard.0562
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2858,7 +3128,7 @@
     human: BS 5550-2.12.1:1993
     urn: urn:bsi:bs:5550:-2.12.1:1993
   style: v3
-- id: bsi.british_standard.0516
+- id: bsi.british_standard.0563
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2868,7 +3138,7 @@
     human: BS 5550-2.7.2:1982
     urn: urn:bsi:bs:5550:-2.7.2:1982
   style: v3
-- id: bsi.british_standard.0517
+- id: bsi.british_standard.0564
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2878,7 +3148,7 @@
     human: BS 5550-2.9.3:1980
     urn: urn:bsi:bs:5550:-2.9.3:1980
   style: v3
-- id: bsi.british_standard.0518
+- id: bsi.british_standard.0565
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2888,7 +3158,7 @@
     human: BS 5550-3.1.2:1978
     urn: urn:bsi:bs:5550:-3.1.2:1978
   style: v3
-- id: bsi.british_standard.0519
+- id: bsi.british_standard.0566
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2898,7 +3168,7 @@
     human: BS 5550-3.10.1:1980
     urn: urn:bsi:bs:5550:-3.10.1:1980
   style: v3
-- id: bsi.british_standard.0520
+- id: bsi.british_standard.0567
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2908,7 +3178,7 @@
     human: BS 5550-3.10.2:1980
     urn: urn:bsi:bs:5550:-3.10.2:1980
   style: v3
-- id: bsi.british_standard.0521
+- id: bsi.british_standard.0568
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2918,7 +3188,7 @@
     human: BS 5550-3.12.1:1979
     urn: urn:bsi:bs:5550:-3.12.1:1979
   style: v3
-- id: bsi.british_standard.0522
+- id: bsi.british_standard.0569
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2928,7 +3198,7 @@
     human: BS 5550-3.9.1:1980
     urn: urn:bsi:bs:5550:-3.9.1:1980
   style: v3
-- id: bsi.british_standard.0523
+- id: bsi.british_standard.0570
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2938,7 +3208,7 @@
     human: BS 5550-5.4.1:1986
     urn: urn:bsi:bs:5550:-5.4.1:1986
   style: v3
-- id: bsi.british_standard.0524
+- id: bsi.british_standard.0571
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2948,7 +3218,7 @@
     human: BS 5550-6.4:1980
     urn: urn:bsi:bs:5550:-6.4:1980
   style: v3
-- id: bsi.british_standard.0525
+- id: bsi.british_standard.0572
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2958,7 +3228,7 @@
     human: BS 5550-7.1.1:1980
     urn: urn:bsi:bs:5550:-7.1.1:1980
   style: v3
-- id: bsi.british_standard.0526
+- id: bsi.british_standard.0573
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2968,7 +3238,7 @@
     human: BS 5550-7.2.5:1980
     urn: urn:bsi:bs:5550:-7.2.5:1980
   style: v3
-- id: bsi.british_standard.0527
+- id: bsi.british_standard.0574
   identifier:
     _type: pubid:bsi:british-standard
     number: '5550'
@@ -2978,7 +3248,7 @@
     human: BS 5550-7.5.4:1981
     urn: urn:bsi:bs:5550:-7.5.4:1981
   style: v3
-- id: bsi.british_standard.0528
+- id: bsi.british_standard.0575
   identifier:
     _type: pubid:bsi:british-standard
     number: '5551'
@@ -2988,7 +3258,7 @@
     human: BS 5551-4.2.2:1987
     urn: urn:bsi:bs:5551:-4.2.2:1987
   style: v3
-- id: bsi.british_standard.0529
+- id: bsi.british_standard.0576
   identifier:
     _type: pubid:bsi:british-standard
     number: '5551'
@@ -2998,7 +3268,7 @@
     human: BS 5551-4.2.3:1987
     urn: urn:bsi:bs:5551:-4.2.3:1987
   style: v3
-- id: bsi.british_standard.0530
+- id: bsi.british_standard.0577
   identifier:
     _type: pubid:bsi:british-standard
     number: '5577'
@@ -3007,7 +3277,7 @@
     human: BS 5577:1999
     urn: urn:bsi:bs:5577:1999
   style: v3
-- id: bsi.british_standard.0532
+- id: bsi.british_standard.0579
   identifier:
     _type: pubid:bsi:british-standard
     number: '5601'
@@ -3017,7 +3287,17 @@
     human: BS 5601-2:1978
     urn: urn:bsi:bs:5601:-2:1978
   style: v3
-- id: bsi.british_standard.0536
+- id: bsi.british_standard.0583
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5736'
+    year: '1986'
+    supplement_code: 2PRS
+  representations:
+    human: BS 5736/2PRS:1986
+    urn: urn:bsi:bs:5736:1986
+  style: v3
+- id: bsi.british_standard.0584
   identifier:
     _type: pubid:bsi:british-standard
     number: '5772'
@@ -3027,7 +3307,7 @@
     human: BS 5772-2 Supplement No. 1:1981
     urn: urn:bsi:bs:5772:-2 Supplement No. 1:1981
   style: v3
-- id: bsi.british_standard.0537
+- id: bsi.british_standard.0585
   identifier:
     _type: pubid:bsi:british-standard
     number: '5772'
@@ -3037,7 +3317,7 @@
     human: BS 5772-5 Supplement No. 1:1981
     urn: urn:bsi:bs:5772:-5 Supplement No. 1:1981
   style: v3
-- id: bsi.british_standard.0538
+- id: bsi.british_standard.0586
   identifier:
     _type: pubid:bsi:british-standard
     number: '5772'
@@ -3047,7 +3327,7 @@
     human: BS 5772-5 Supplement No. 2:1982
     urn: urn:bsi:bs:5772:-5 Supplement No. 2:1982
   style: v3
-- id: bsi.british_standard.0539
+- id: bsi.british_standard.0587
   identifier:
     _type: pubid:bsi:british-standard
     number: '5772'
@@ -3057,7 +3337,7 @@
     human: BS 5772-6 Supplement No. 1:1981
     urn: urn:bsi:bs:5772:-6 Supplement No. 1:1981
   style: v3
-- id: bsi.british_standard.0540
+- id: bsi.british_standard.0588
   identifier:
     _type: pubid:bsi:british-standard
     number: '5772'
@@ -3067,7 +3347,7 @@
     human: BS 5772-8 Supplement No. 1:1981
     urn: urn:bsi:bs:5772:-8 Supplement No. 1:1981
   style: v3
-- id: bsi.british_standard.0541
+- id: bsi.british_standard.0589
   identifier:
     _type: pubid:bsi:british-standard
     number: '5772'
@@ -3077,7 +3357,7 @@
     human: BS 5772-8 Supplement No. 2:1982
     urn: urn:bsi:bs:5772:-8 Supplement No. 2:1982
   style: v3
-- id: bsi.british_standard.0543
+- id: bsi.british_standard.0591
   identifier:
     _type: pubid:bsi:british-standard
     number: '5924'
@@ -3086,7 +3366,7 @@
     human: BS 5924:1980
     urn: urn:bsi:bs:5924:1980
   style: v3
-- id: bsi.british_standard.0544
+- id: bsi.british_standard.0592
   identifier:
     _type: pubid:bsi:british-standard
     number: '5944'
@@ -3096,7 +3376,7 @@
     human: BS 5944-3:1980
     urn: urn:bsi:bs:5944:-3:1980
   style: v3
-- id: bsi.british_standard.0546
+- id: bsi.british_standard.0595
   identifier:
     _type: pubid:bsi:british-standard
     number: '60'
@@ -3106,7 +3386,18 @@
     human: BS 60-2:1913
     urn: urn:bsi:bs:60:-2:1913
   style: v3
-- id: bsi.british_standard.0548
+- id: bsi.british_standard.0596
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '6002'
+    part: '2'
+    year: '2007'
+    dotted_part: true
+  representations:
+    human: BS 6002.2:2007
+    urn: urn:bsi:bs:6002:-2:2007
+  style: v3
+- id: bsi.british_standard.0599
   identifier:
     _type: pubid:bsi:british-standard
     number: '6168'
@@ -3115,7 +3406,7 @@
     human: BS 6168:1987
     urn: urn:bsi:bs:6168:1987
   style: v3
-- id: bsi.british_standard.0551
+- id: bsi.british_standard.0602
   identifier:
     _type: pubid:bsi:british-standard
     number: '6380'
@@ -3124,7 +3415,7 @@
     human: BS 6380:1983
     urn: urn:bsi:bs:6380:1983
   style: v3
-- id: bsi.british_standard.0552
+- id: bsi.british_standard.0603
   identifier:
     _type: pubid:bsi:british-standard
     number: '6402'
@@ -3133,7 +3424,18 @@
     human: BS 6402:1983
     urn: urn:bsi:bs:6402:1983
   style: v3
-- id: bsi.british_standard.0554
+- id: bsi.british_standard.0605
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '696'
+    part: '1'
+    year: '1936'
+    dotted_part: true
+  representations:
+    human: BS 696.1:1936
+    urn: urn:bsi:bs:696:-1:1936
+  style: v3
+- id: bsi.british_standard.0606
   identifier:
     _type: pubid:bsi:british-standard
     number: '7079'
@@ -3143,7 +3445,7 @@
     human: BS 7079-D1:1993
     urn: urn:bsi:bs:7079:-D1:1993
   style: v3
-- id: bsi.british_standard.0556
+- id: bsi.british_standard.0608
   identifier:
     _type: pubid:bsi:british-standard
     number: '7291'
@@ -3152,7 +3454,7 @@
     human: BS 7291-2 AMD1
     urn: urn:bsi:bs:7291:-2 AMD1
   style: v3
-- id: bsi.british_standard.0557
+- id: bsi.british_standard.0609
   identifier:
     _type: pubid:bsi:british-standard
     number: '7291'
@@ -3161,7 +3463,7 @@
     human: BS 7291-3 AMD1
     urn: urn:bsi:bs:7291:-3 AMD1
   style: v3
-- id: bsi.british_standard.0558
+- id: bsi.british_standard.0610
   identifier:
     _type: pubid:bsi:british-standard
     number: '7307'
@@ -3173,7 +3475,7 @@
   non_normalized_aliases:
   - spelling: PP 7307:1986
     style: v3
-- id: bsi.british_standard.0562
+- id: bsi.british_standard.0614
   identifier:
     _type: pubid:bsi:british-standard
     number: '7722'
@@ -3185,7 +3487,7 @@
   non_normalized_aliases:
   - spelling: PP 7722:2006
     style: v3
-- id: bsi.british_standard.0565
+- id: bsi.british_standard.0617
   identifier:
     _type: pubid:bsi:british-standard
     number: '7870'
@@ -3194,7 +3496,7 @@
     human: BS 7870-2
     urn: urn:bsi:bs:7870:-2
   style: v3
-- id: bsi.british_standard.0567
+- id: bsi.british_standard.0619
   identifier:
     _type: pubid:bsi:british-standard
     number: '7895'
@@ -3203,7 +3505,17 @@
     human: BS 7895:1997
     urn: urn:bsi:bs:7895:1997
   style: v3
-- id: bsi.british_standard.0569
+- id: bsi.british_standard.0620
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '7895'
+    year: '1997'
+    reaffirmation_year: '12'
+  representations:
+    human: BS 7895:1997 (R12)
+    urn: urn:bsi:bs:7895:1997
+  style: v3
+- id: bsi.british_standard.0622
   identifier:
     _type: pubid:bsi:british-standard
     number: '812'
@@ -3213,7 +3525,7 @@
     human: BS 812-113:1990
     urn: urn:bsi:bs:812:-113:1990
   style: v3
-- id: bsi.british_standard.0573
+- id: bsi.british_standard.0626
   identifier:
     _type: pubid:bsi:british-standard
     number: '851188'
@@ -3222,7 +3534,7 @@
     human: BS 851188-1 AMD1
     urn: urn:bsi:bs:851188:-1 AMD1
   style: v3
-- id: bsi.british_standard.0574
+- id: bsi.british_standard.0627
   identifier:
     _type: pubid:bsi:british-standard
     number: '857'
@@ -3231,7 +3543,40 @@
     human: BS 857:1967
     urn: urn:bsi:bs:857:1967
   style: v3
-- id: bsi.british_standard.0575
+- id: bsi.british_standard.0628
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '857'
+    year: '1967'
+    reaffirmation_year: '12'
+  representations:
+    human: BS 857:1967 (R12)
+    urn: urn:bsi:bs:857:1967
+  style: v3
+- id: bsi.british_standard.0629
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '866'
+    part: '1'
+    year: '1940'
+    revision: 1R
+    revision_sep: "-"
+  representations:
+    human: BS 866-(1R)-1:1940
+    urn: urn:bsi:bs:866:-1:1940
+  style: v3
+- id: bsi.british_standard.0630
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '866'
+    year: '1940'
+    revision: 3R
+    revision_sep: "-"
+  representations:
+    human: BS 866-(3R):1940
+    urn: urn:bsi:bs:866:1940
+  style: v3
+- id: bsi.british_standard.0631
   identifier:
     _type: pubid:bsi:british-standard
     number: '88'
@@ -3241,7 +3586,7 @@
     human: BS 88-2:1975
     urn: urn:bsi:bs:88:-2:1975
   style: v3
-- id: bsi.british_standard.0576
+- id: bsi.british_standard.0632
   identifier:
     _type: pubid:bsi:british-standard
     number: '88'
@@ -3251,7 +3596,7 @@
     human: BS 88-4:1976
     urn: urn:bsi:bs:88:-4:1976
   style: v3
-- id: bsi.british_standard.0577
+- id: bsi.british_standard.0633
   identifier:
     _type: pubid:bsi:british-standard
     number: '88'
@@ -3261,7 +3606,7 @@
     human: BS 88-5:1980
     urn: urn:bsi:bs:88:-5:1980
   style: v3
-- id: bsi.british_standard.0578
+- id: bsi.british_standard.0635
   identifier:
     _type: pubid:bsi:british-standard
     number: '888'
@@ -3273,7 +3618,7 @@
   non_normalized_aliases:
   - spelling: PP 888:1982
     style: v3
-- id: bsi.british_standard.0579
+- id: bsi.british_standard.0636
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3283,7 +3628,7 @@
     human: BS 903-A12:1958
     urn: urn:bsi:bs:903:-A12:1958
   style: v3
-- id: bsi.british_standard.0580
+- id: bsi.british_standard.0637
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3293,7 +3638,7 @@
     human: BS 903-A15:1958
     urn: urn:bsi:bs:903:-A15:1958
   style: v3
-- id: bsi.british_standard.0581
+- id: bsi.british_standard.0638
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3303,7 +3648,7 @@
     human: BS 903-A16:1956
     urn: urn:bsi:bs:903:-A16:1956
   style: v3
-- id: bsi.british_standard.0582
+- id: bsi.british_standard.0639
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3313,7 +3658,7 @@
     human: BS 903-A17:1960
     urn: urn:bsi:bs:903:-A17:1960
   style: v3
-- id: bsi.british_standard.0583
+- id: bsi.british_standard.0640
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3323,7 +3668,7 @@
     human: BS 903-A18:1956
     urn: urn:bsi:bs:903:-A18:1956
   style: v3
-- id: bsi.british_standard.0584
+- id: bsi.british_standard.0641
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3333,7 +3678,7 @@
     human: BS 903-A1:1956
     urn: urn:bsi:bs:903:-A1:1956
   style: v3
-- id: bsi.british_standard.0585
+- id: bsi.british_standard.0642
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3343,7 +3688,7 @@
     human: BS 903-A21:1961
     urn: urn:bsi:bs:903:-A21:1961
   style: v3
-- id: bsi.british_standard.0586
+- id: bsi.british_standard.0643
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3353,7 +3698,7 @@
     human: BS 903-A24:1964
     urn: urn:bsi:bs:903:-A24:1964
   style: v3
-- id: bsi.british_standard.0587
+- id: bsi.british_standard.0644
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3363,7 +3708,7 @@
     human: BS 903-A25:1964
     urn: urn:bsi:bs:903:-A25:1964
   style: v3
-- id: bsi.british_standard.0588
+- id: bsi.british_standard.0645
   identifier:
     _type: pubid:bsi:british-standard
     number: '903'
@@ -3373,7 +3718,7 @@
     human: BS 903-C1:1956
     urn: urn:bsi:bs:903:-C1:1956
   style: v3
-- id: bsi.british_standard.0602
+- id: bsi.british_standard.0661
   identifier:
     _type: pubid:bsi:british-standard
     number: '939'
@@ -3382,7 +3727,7 @@
     human: BS 939:2007
     urn: urn:bsi:bs:939:2007
   style: v3
-- id: bsi.british_standard.0603
+- id: bsi.british_standard.0662
   identifier:
     _type: pubid:bsi:british-standard
     number: '9450'
@@ -3391,7 +3736,18 @@
     human: BS 9450:1975
     urn: urn:bsi:bs:9450:1975
   style: v3
-- id: bsi.british_standard.0610
+- id: bsi.british_standard.0663
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '9571'
+    year: '1973'
+    print_code: N/F000
+    print_code_sep: " "
+  representations:
+    human: BS 9571 N/F000:1973
+    urn: urn:bsi:bs:9571:1973
+  style: v3
+- id: bsi.british_standard.0670
   identifier:
     _type: pubid:bsi:british-standard
     number: '970'
@@ -3401,7 +3757,7 @@
     human: BS 970-3 Supplement No. 1:1973
     urn: urn:bsi:bs:970:-3 Supplement No. 1:1973
   style: v3
-- id: bsi.british_standard.0611
+- id: bsi.british_standard.0671
   identifier:
     _type: pubid:bsi:british-standard
     number: '9760'
@@ -3410,7 +3766,7 @@
     human: BS 9760:1977
     urn: urn:bsi:bs:9760:1977
   style: v3
-- id: bsi.british_standard.0613
+- id: bsi.british_standard.0674
   identifier:
     _type: pubid:bsi:british-standard
     number: '9'
@@ -3419,7 +3775,7 @@
     human: BS 9:1904
     urn: urn:bsi:bs:9:1904
   style: v3
-- id: bsi.british_standard.0614
+- id: bsi.british_standard.0675
   identifier:
     _type: pubid:bsi:british-standard
     number: '9'
