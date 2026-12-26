@@ -96,22 +96,37 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: caa2400f7bbf2c7c7186223d5c8a6e8cd44f4e25
+  commit: b8c36330585d44cd2044cfc9175a20c1803b470e
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/sae/identifiers/pass/sae.txt
-  - tests/provenance.yaml
-  - tests/sae/_normalization.yaml
-  - tests/sae/identifier.yaml
+  - reference-docs/bsi/SUMMARY.txt
+  - reference-docs/bsi/identifiers/pass/aerospace_standard.txt
+  - tests/bsi/_normalization.yaml
+  - tests/bsi/adopted_european_norm.yaml
+  - tests/bsi/adopted_international_standard.yaml
+  - tests/bsi/aerospace_standard.yaml
+  - tests/bsi/bundled_identifier.yaml
+  - tests/bsi/consolidated_identifier.yaml
+  - tests/bsi/disc.yaml
+  - tests/bsi/draft_document.yaml
+  - tests/bsi/expert_commentary.yaml
+  - tests/bsi/flex.yaml
+  - tests/bsi/national_annex.yaml
+  - tests/bsi/publicly_available_specification.yaml
+  - tests/bsi/published_document.yaml
+  - tests/bsi/section.yaml
+  - tests/bsi/set.yaml
+  - tests/bsi/supplement_document.yaml
+  - tests/bsi/technical_specification.yaml
 ruby:
   version: 3.4.8
   platform: arm64-darwin23
 counts:
   flavors: 53
   payloads: 441
-  cases: 129723
-  aliases: 11834
+  cases: 129740
+  aliases: 11851
   negatives: 511
 payloads:
 - path: adobe/_normalization.yaml
@@ -274,49 +289,49 @@ payloads:
   sha256: 2b6a70fbe9e00862d6e654b8f2950b905e12796af55fb88134a95b3bb425c9ea
   bytes: 5281
 - path: bsi/_normalization.yaml
-  sha256: 2f5a7932c49baa2baf60cc4c07d00da7bbbd0b29f0ef611a09c099e15fdc6013
-  bytes: 6870
+  sha256: 95233e26737fce554f8db0b900e92295f1e7503f42c727c9c9a20b06213795cf
+  bytes: 7571
 - path: bsi/addendum_document.yaml
   sha256: 5d3e0642cf812612f90dfcaf7f13da1ce081ca6122f94561b60949ec8b424471
   bytes: 6878
 - path: bsi/adopted_european_norm.yaml
-  sha256: 66b090c38c0890b50a174e87c70d8211ac9a3feecdf3957401a9e748a4113664
+  sha256: 20ced65e2f3f6b1824d94c43c1526054dd15badee2ba15b24c80a6e4748445e0
   bytes: 95697
 - path: bsi/adopted_international_standard.yaml
-  sha256: 42514e3384f49d95ffcdbc8bd5f5b69f4dd6b017af5e4d2cdc88d4c8f2f95157
+  sha256: 83a7bf1add5c40e6cc366555169270acf57189988aa4b0373bb0872d36025410
   bytes: 32851
 - path: bsi/aerospace_standard.yaml
-  sha256: 764d82ee009c0db5c8762b9c80552b4dc9d5ac003fa675de5407b1080c93c146
-  bytes: 83650
+  sha256: bb4803e66a1e20ca4356c36ecb0dfce9415543112392c9efbb2e388bfdca3ee4
+  bytes: 88569
 - path: bsi/british_standard.yaml
   sha256: 721876f015744e1c8d9f7984aae5f65093beef12edbf79354a3cb7f6b50d2953
   bytes: 86834
 - path: bsi/bundled_identifier.yaml
-  sha256: '00509deec693a1aa02740ca0e177e0f9b47516f8b7e55c1777c61c640d93f9e8'
+  sha256: 629ac8af67e9364b7573e4bd17e6f7e87c3e94d4b268893dad713ee28a5595c1
   bytes: 16692
 - path: bsi/committee_document.yaml
   sha256: bc729fd5d7c837bc739f21300981d4dc83319f3cd1b5572cf7c4a55429be6a7f
   bytes: 1318
 - path: bsi/consolidated_identifier.yaml
-  sha256: 4fcc30248f356bb48f3c60aa402e06dc2e78cede26dce472244fd6b7001bae32
+  sha256: 0bf356ab8a5707c05da7f524122cb758be95be172e2b11d48fef3f44095d497a
   bytes: 112481
 - path: bsi/detailed_specification.yaml
   sha256: 4f7292ef67b5d554f1d5bbb7be2a449d5533efad472c4461ee2881916d7be5f1
   bytes: 4112
 - path: bsi/disc.yaml
-  sha256: a48f8da93fcd8c2b3fbd9590292aece07d4aebf0dfba4877051384077b4cc84d
+  sha256: 48dc49fd2edf9c7ad2a05b8ce86916a98b85be83d2f90857457eb1f1b2b9400b
   bytes: 2098
 - path: bsi/draft_document.yaml
-  sha256: bbe74cf78c6d1ae4845a0493411433d8b3e2bf03b503a084fec85b23a76ad4b0
+  sha256: cdbb7d77c98372288535afa32b89a79e64a1f50f7f99c19df67e6215a03729bc
   bytes: 8087
 - path: bsi/expert_commentary.yaml
-  sha256: 9ccd6dce29dfaa09a4fac1ea76e984b21df1b58b802e3aa8b1d60b91a859f68c
+  sha256: 3be5dcb069b55351c04b840a09117c944efdbc30bf4086e0333b4fa0de2152c0
   bytes: 10577
 - path: bsi/explanatory_supplement.yaml
   sha256: 6733a336f5aeb13159b98d8237d72ff24e1f2f432c7ffec25870ac3cde137ad0
   bytes: 263
 - path: bsi/flex.yaml
-  sha256: 1ca75c1f4af66774312e51aaa272fcee32564d7532eebf9945d7f8058fbda6e9
+  sha256: bee8941cef02c82c7566669c5c29e06a0b170769970a58f0df86d6836b26b4d5
   bytes: 7256
 - path: bsi/index.yaml
   sha256: 7295718f5573d7bc4488fe3d87df39d0ca81781fc1d1766c2f5a1048bdaa2b09
@@ -325,31 +340,31 @@ payloads:
   sha256: 6228a1c0541a5bea69376a38807a6fa0cc00c06341bf058176eff355d63ca701
   bytes: 3703
 - path: bsi/national_annex.yaml
-  sha256: 31741c3cc874bac9e9dca9f78c1194e4b269baa3fbdb17cc0f6ac59c3afb912b
+  sha256: 89cab5af2b7053f94ef01aaa1affb69d1dcc20504729513323e355e71f44848e
   bytes: 11082
 - path: bsi/publicly_available_specification.yaml
-  sha256: a7c7428f4df0cb09d68823176ce0799b541b9aa5fcea8cae1dd009df3e1b0350
+  sha256: 60805369eb4a00a8b698cb0251d6b7840076d07793aa93fa747df1686d3784a6
   bytes: 40310
 - path: bsi/published_document.yaml
-  sha256: 8cd68391972c54dbaa8c04a42c07b38973c756b3023e12d8bfaf19c2778fce09
+  sha256: 4818951781d8de6e4217223c7e950b466dfbad8899f744b516fb0818399d4ce1
   bytes: 49436
 - path: bsi/section.yaml
-  sha256: 4c3918d3915cb7b7277451ff8208f3df20d8801bba134386a07ccfb3bf08d33f
+  sha256: eddce8fb4e2096c77585ec76f45b74a8dca121278138d3e5c1156721f604d27c
   bytes: 2869
 - path: bsi/set.yaml
-  sha256: d4f1503a71fcb57b69b6555a4b6564eaefeb0fa4eda36040fafbb92a167f5b8a
+  sha256: c7d8db6755829c4259bcc52c2e4728b9f251c229727644cfc715b54bdabbc82f
   bytes: 739
 - path: bsi/standalone_amendment.yaml
   sha256: 16321d4061c2595599e0d38c490257e7afe1dbc5e015c37d8389eba60e9de6ee
   bytes: 758
 - path: bsi/supplement_document.yaml
-  sha256: 69747860ea65db0c7eec2dd1f811911955ab3f097462cc32b69b24570dc99f4e
+  sha256: '046148195bf5aca621bcb0ed7815e0b04f5d6dfef455873b39cb12010009dc19'
   bytes: 10934
 - path: bsi/supplementary_index.yaml
   sha256: 0fd71dd57b58fe83f350806fe843432873bab564d601f3469110edf9fc6d6615
   bytes: 232
 - path: bsi/technical_specification.yaml
-  sha256: 73f22aa3b43c309d0b7d44ad602ae28be16b7dd6b328e16ccf1cd3bd18551589
+  sha256: b46132e3376406e6108ea93901e363809e6c9fdf1967e1af046450171cf26c36
   bytes: 1972
 - path: bsi/test_method.yaml
   sha256: b06a7ec4133183e1bd3db916605757ec5f99231731d7edd50273a8146cb5f709
