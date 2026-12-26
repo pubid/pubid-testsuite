@@ -96,29 +96,15 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: b8c36330585d44cd2044cfc9175a20c1803b470e
+  commit: 775d7e2d4a6490088a4325e8a3adb09d3a7ce82b
   clean: false
   dirty_paths:
-  - README.md
-  - reference-docs/bsi/SUMMARY.txt
-  - reference-docs/bsi/identifiers/pass/aerospace_standard.txt
-  - tests/bsi/_normalization.yaml
-  - tests/bsi/adopted_european_norm.yaml
-  - tests/bsi/adopted_international_standard.yaml
-  - tests/bsi/aerospace_standard.yaml
-  - tests/bsi/bundled_identifier.yaml
-  - tests/bsi/consolidated_identifier.yaml
-  - tests/bsi/disc.yaml
-  - tests/bsi/draft_document.yaml
-  - tests/bsi/expert_commentary.yaml
-  - tests/bsi/flex.yaml
-  - tests/bsi/national_annex.yaml
-  - tests/bsi/publicly_available_specification.yaml
-  - tests/bsi/published_document.yaml
-  - tests/bsi/section.yaml
-  - tests/bsi/set.yaml
-  - tests/bsi/supplement_document.yaml
-  - tests/bsi/technical_specification.yaml
+  - reference-docs/bsi_pfs/SUMMARY.txt
+  - reference-docs/bsi_pfs/identifiers/pass/aerospace_standard.txt
+  - tests/bsi_pfs/_debt.yaml
+  - tests/bsi_pfs/_normalization.yaml
+  - tests/provenance.yaml
+  - reference-docs/bsi_pfs/identifiers/full/cecc_e9.txt
 ruby:
   version: 3.4.8
   platform: arm64-darwin23
@@ -373,14 +359,14 @@ payloads:
   sha256: a274d904f5b3a96b8a717f6933ecec892aa7e376d55547e75f7a0577a3a283fb
   bytes: 2121
 - path: bsi_pfs/_debt.yaml
-  sha256: 889f8f7becd9cd380cb92a74083e1db1d51a01b7f9f445d404f1c15f9b1caec1
-  bytes: 476646
+  sha256: 9035b9845f23fedba2e69ecc57ecfde5727042852129d32137b7957408cf3e30
+  bytes: 487819
 - path: bsi_pfs/_negative.yaml
   sha256: d9a9381c7ce1c9a524f064435f4cfd8ee5028e71c1c451278a8cfa6fe1599b7d
   bytes: 5473
 - path: bsi_pfs/_normalization.yaml
-  sha256: 2f5a7932c49baa2baf60cc4c07d00da7bbbd0b29f0ef611a09c099e15fdc6013
-  bytes: 6870
+  sha256: 95233e26737fce554f8db0b900e92295f1e7503f42c727c9c9a20b06213795cf
+  bytes: 7571
 - path: bsi_pfs/adopted_european_norm.yaml
   sha256: 66f858b16392680c8c7ab49e1f80e498466edb0132eab6ea1fd0bbf7bd53e4e0
   bytes: 96805
