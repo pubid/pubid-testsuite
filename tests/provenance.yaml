@@ -8,23 +8,26 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 03e5028c96eb64ced0cc87caee084610430279d9
+  commit: cddcb8242aae58795fbebecc90c314b0950017f9
   clean: true
   dirty_paths: []
-  parsanol_version: 1.8.21.6
+  parsanol_version: 1.8.22.0
   lutaml_version: 0.12.48
   grammar:
-    commit: 95ec09c46f0838a012c34e4dcd30e7eb87b20e83
+    commit: 88d1363da09d5d4643a2c6253487c3dc7ce2ea5c
     artifact_sha256:
+      aami: 9d856d1961411f9bf6dedac4b114817b73cd264e4a25bd7a3dd78afd1b4a4b48
       adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
+      aia: 55669a7aef4599f1476d4acaf607efc6c0ccc708ce4dbd49314e2fd9549c3fc6
       aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
       amca: 51ec2c39eae0e18e03bafbb4e34084053cfb64edab0a48fc959734b3e0200364
       ansi: 90feedfaada002fc0c70ebab2790c74da4767e13f6216d764e455f6fe5848d5a
-      api: 870fb6cfd0d3b567dda4f453864cb57f5fb9ab4a8db85992e80c8ac2720a3acb
+      api: 26c0870cd3c8b843ad7595fe6d6e368a0424003fa911af6e11b050ef4ec92a62
       arxiv: 4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31
+      asd_stan: bdeb6aa2cc260e92298d74397f5211386b12957918660b4f42c1476f227e127e
       ashrae: ffda04cd27bba412948c03017335fd88a8484fbce73ab91a051e7756372c2aa8
-      asme: 70c06497745c2b928c564f0048eb950aa5ab4e18a568245f7a23a699842ce8a1
-      astm: 02e08d22d7f677c6eee046a91000eeab48f7a928d2bcd85f4d455d579e129e65
+      asme: d0167c60509ea96e3eee090765c11f33fdc050ac76b00176bab59f2559b71f8c
+      astm: 2fcc184de3c1bc41aeff1e4f95ec5ad378e47eb08d07a09874c4b890c323806f
       bipm: 1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c
       bipm_units: 6531f13d7746727f97633c35950b89f6bd66b13cc556985be56df81cf2a8b2b9
       bsi: 1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3
@@ -56,7 +59,7 @@ oracle:
       iala_units: be70d2e6ffc9faadcd6da0d2dc95ec247dce03d5df21b89a62605bca845ffc25
       iana: 4eed6e4bc7585958653ac12df6395099a30126e259b54a1c70f88e1ca5f4aed0
       idf: f5a6b9e241c8a5fa278dbe0b0f8be09ebb384aaee0459bba308c544103e1856f
-      iec: 68259ffe3c5a7f781ac174c39980dfccf7fd287067a08a3e863fa955b0623e60
+      iec: 676c517b92bad0c3d9e6c434ec8743e5b9fd5333b1688dba69a29047cfb03713
       iec_units: b66f5723e4c2808d6186de0c61a76bf98b911d6aed70b4f1baaabbf28ce2662e
       ieee: 82a7148686c2203c47781709f2243166f1e47fa20800b3219d1b997e8a9280ba
       ieee_units: 32712e0ecb7164db17c9dfe31f949bef25d04f04bf2a2bd670a04f3b65f22e71
@@ -87,31 +90,30 @@ oracle:
       omg: 8d439ce0f77d98a408a6a8e824d5752f9715575a4fbe74a2269f18507f3e773d
       parg: 1976c243c872382a299594d6915b301ebdad77ac700202b0e7c712fb61c672ea
       plateau: 1ab98d21716e79a656fa055e920439285b78ed76076ce52ebbf2d3de2c7f9cd6
-      sae: 7eb333a5fc88cbbc1aae09adbefba9ab4dd156a0b8441754b777a3847585e856
+      sae: 342e8d0db9f9c0a3902e128f8485a70bbfd5423a8171ec43ad0600df92f8b0ca
       tgpp: 8853d07131d9efddbcf93fec04461c36fb6dcb6ca7bc012f2b873771ac9b5e52
       tgpp_units: 2f7ea92c82ec4c03c40fbba5529a1260f684043710acdaf3f3401d892581a962
+      ul: 82c47580806254e1f34c984beecea32fafeeb62af14b965ee7d4c0782b1c35a7
       un: d201ee6387c0d45f84f18cb995a669d6d0f2d32a0b63f1627173623b0344c88a
       w3c: 38fe8a4edcfa43b2f4d64f04187abaf40666439d7e1ad437ca3d1e3cdd8b6264
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 775d7e2d4a6490088a4325e8a3adb09d3a7ce82b
+  commit: 90babd850e49b0221ba6d94a254ad42c751dc4f4
   clean: false
   dirty_paths:
-  - reference-docs/bsi_pfs/SUMMARY.txt
-  - reference-docs/bsi_pfs/identifiers/pass/aerospace_standard.txt
-  - tests/bsi_pfs/_debt.yaml
-  - tests/bsi_pfs/_normalization.yaml
+  - README.md
   - tests/provenance.yaml
-  - reference-docs/bsi_pfs/identifiers/full/cecc_e9.txt
+  - reference-docs/asd_stan/
+  - tests/asd_stan/
 ruby:
   version: 3.4.8
   platform: arm64-darwin23
 counts:
-  flavors: 53
-  payloads: 441
-  cases: 129740
+  flavors: 54
+  payloads: 448
+  cases: 129882
   aliases: 11851
   negatives: 511
 payloads:
@@ -184,6 +186,24 @@ payloads:
 - path: arxiv/eprint.yaml
   sha256: 65041d54df527948f3d9b1853ecefaffb96893de2a13113c830ebb37cb5609b1
   bytes: 3963
+- path: asd_stan/european_standard.yaml
+  sha256: cc4323b566004d37df772ff6d96ab7ee1f2f65b35697bfe46dd8ef135a5f9ae7
+  bytes: 1449
+- path: asd_stan/ips_specification.yaml
+  sha256: 1cdfe293fee0787db617325fe7278891401737deabf6a3c8498c95e1fccaac39
+  bytes: 3367
+- path: asd_stan/proposed_european_standard.yaml
+  sha256: 38e2cd192153cf18bde7e39c7be30751b7d1d88a47fbdeedb541c88480857ae2
+  bytes: 30034
+- path: asd_stan/safety_management_standard.yaml
+  sha256: d41bcc87543d20b9f1ce5f9283d6712ee69076ed89deeb1d126d6ab6a574084d
+  bytes: 994
+- path: asd_stan/simplified_technical_english.yaml
+  sha256: 063e19f4c9a5e4120d25ee46dbc8d37d54198d08debf0fbe4d47def4e39092b2
+  bytes: 793
+- path: asd_stan/technical_report.yaml
+  sha256: b2bf5206d034bff3766d8809a3e9cf01f6630dd58e9483cd3cc4afabf482685e
+  bytes: 958
 - path: ashrae/_debt.yaml
   sha256: 3d06514d0dce726c69e591878e3b0af3c28c631daa464ecd77724a0169a12ece
   bytes: 283
@@ -1293,6 +1313,9 @@ curated:
   sha256: 79e2d1600ebd9999276ed01f583af310fcc47b403c76fd0a89e9b3185dff92dd
   bytes: 62
 - path: arxiv/_status.yaml
+  sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  bytes: 59
+- path: asd_stan/_status.yaml
   sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   bytes: 59
 - path: ashrae/_status.yaml
