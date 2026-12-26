@@ -100,20 +100,20 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 90babd850e49b0221ba6d94a254ad42c751dc4f4
+  commit: 44da83d03fcfb8d9b724df1c226331981ff9dcf1
   clean: false
   dirty_paths:
   - README.md
   - tests/provenance.yaml
-  - reference-docs/asd_stan/
-  - tests/asd_stan/
+  - reference-docs/aia/
+  - tests/aia/
 ruby:
   version: 3.4.8
   platform: arm64-darwin23
 counts:
-  flavors: 54
-  payloads: 448
-  cases: 129882
+  flavors: 55
+  payloads: 453
+  cases: 130156
   aliases: 11851
   negatives: 511
 payloads:
@@ -123,6 +123,18 @@ payloads:
 - path: adobe/tech_note.yaml
   sha256: 80659809090d146de6b3032ec17197fad9674265b4ebc1e2cff0806ae94e6574
   bytes: 677
+- path: aia/military_standard.yaml
+  sha256: 5d90dca017304b19a69bcb2ac3c65f3fe39a380032561c16f99101079bf62d84
+  bytes: 785
+- path: aia/part_standard.yaml
+  sha256: 16b0e987784c76e3cde5f29dced4799837d63fe5a736a2f65278800ca5dd676e
+  bytes: 56112
+- path: aia/report.yaml
+  sha256: e2b632e16075d7282a32256a2701bf4b67a28dc4818c5ae7b784719af46e5905
+  bytes: 197
+- path: aia/specification.yaml
+  sha256: 55c4ce9a4e03788fb245bef851f4bc90bf675b70e6edd289467c0ad17478b3cf
+  bytes: 438
 - path: amca/_debt.yaml
   sha256: f24ce4711159eb846d55aa6887217e3caeb3501747e2218abb5d2c4832d5567c
   bytes: 995
@@ -1301,6 +1313,9 @@ payloads:
   bytes: 7860
 curated:
 - path: adobe/_status.yaml
+  sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  bytes: 59
+- path: aia/_status.yaml
   sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   bytes: 59
 - path: amca/_status.yaml
