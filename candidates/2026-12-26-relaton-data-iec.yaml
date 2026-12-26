@@ -1,0 +1,5006 @@
+---
+schema: pubid-testsuite/flywheel-candidates/1
+source: relaton-data-iec
+round: '2026-12-26'
+scan_note: 'scan: full @ 92c552b0d4f7'
+rows:
+- input: IEC 60079-1:1971
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-1971.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1971 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-1971-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1971/AMD1:1979
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-1971-amd1-1979.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1971/AMD1:1979 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-1971-amd1-1979-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1990
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-1990.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1990 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-1990-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1990/AMD1:1993
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-1990-amd1-1993.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1990/AMD1:1993 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-1990-amd1-1993-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1990/AMD2:1998
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-1990-amd2-1998.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:1990/AMD2:1998 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-1990-amd2-1998-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2001
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-2001.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2001 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2001-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2001/COR1:2001
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-2001-cor1-2001.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2001/COR1:2001 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2001-cor1-2001-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2001/ISH1:2007 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2001-ish1-2007-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2003
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-2003.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2003 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2003-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2003/ISH1:2007 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2003-ish1-2007-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2007 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2007-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2007/COR1:2008
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-2007-cor1-2008.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2007/COR1:2008 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2007-cor1-2008-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2014
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-2014.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2014 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2014-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2014/COR1:2018
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-2014-cor1-2018.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2014/COR1:2018 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2014-cor1-2018-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2014/ISH1:2020 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2014-ish1-2020-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2026
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1-2026.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1:2026 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1-2026-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1A ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1a-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1A:1975
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1a-1975.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-1A:1975 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1a-1975-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-2-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-20-1:2010
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-20-1-2010.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-20-1:2010 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-20-1-2010-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-20-1:2010/COR1:2012
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-20-1-2010-cor1-2012.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-20-1:2010/COR1:2012 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-20-1-2010-cor1-2012-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-24 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-24-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25/FRAG1 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-frag1-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25/ISH1 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-ish1-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2003
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-25-2003.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2003 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-2003-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2003/ISH1:2023 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-2003-ish1-2023-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2010
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-25-2010.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2010 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-2010-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2010/ISH1:2023 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-2010-ish1-2023-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-25-2020.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-2020-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020+AMD1:2025 CSV
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-25-2020+amd1-2025-csv.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020/AMD1:2025
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-25-2020-amd1-2025.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020/AMD1:2025 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-2020-amd1-2025-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020/COR1:2020
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-25-2020-cor1-2020.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020/COR1:2020 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-2020-cor1-2020-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020/COR2:2022
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-25-2020-cor2-2022.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-25:2020/COR2:2022 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-25-2020-cor2-2022-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-26-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2004
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-26-2004.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2004 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-26-2004-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2006
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-26-2006.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2006 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-26-2006-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2006/COR1:2009
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-26-2006-cor1-2009.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2006/COR1:2009 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-26-2006-cor1-2009-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2014
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-26-2014.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2014 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-26-2014-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2021
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-26-2021.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-26:2021 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-26-2021-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-27:2005
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-27-2005.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-27:2005 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-27-2005-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-27:2008
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-27-2008.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-27:2008 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-27-2008-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2006
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-28-2006.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2006 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-28-2006-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2006/COR1:2010
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-28-2006-cor1-2010.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2006/COR1:2010 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-28-2006-cor1-2010-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2006/ISH1:2014 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-28-2006-ish1-2014-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2006/ISH2:2019 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-28-2006-ish2-2019-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-28-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2015 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-28-2015-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2015/ISH1:2019 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-28-2015-ish1-2019-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2025
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-28-2025.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-28:2025 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-28-2025-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-0:2025
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-0-2025.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-0:2025 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-0-2025-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-1-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2007 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-1-2007-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2007/ISH1:2009 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-1-2007-ish1-2009-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2016
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-1-2016.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2016 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-1-2016-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2016/AMD1:2020
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-1-2016-amd1-2020.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2016/AMD1:2020 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-1-2016-amd1-2020-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2016/ISH1:2019 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-1-2016-ish1-2019-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-1:2016/ISH2:2019 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-1-2016-ish2-2019-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-2:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-2-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-2:2007 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-2-2007-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-2:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-2-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-2:2015 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-2-2015-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-3 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-3-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-3:2014
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-3-2014.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-3:2014 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-3-2014-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-4:2009
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-4-2009.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-4:2009 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-4-2009-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-4:2009/COR1:2010
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-29-4-2009-cor1-2010.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-4:2009/COR1:2010 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-4-2009-cor1-2010-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-5 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-5-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-29-5/FRAG1 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-29-5-frag1-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:1962
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-2-1962.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:1962 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-2-1962-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:1975
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-2-1975.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:1975 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-2-1975-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:1983
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-2-1983.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:1983 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-2-1983-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:2001
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-2-2001.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:2001 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-2-2001-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-2-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:2007 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-2-2007-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:2014
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-2-2014.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:2014 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-2-2014-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:2014/COR1:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-2-2014-cor1-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-2:2014/COR1:2015 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-2-2014-cor1-2015-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-30-1:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-30-1-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-30-1:2007 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-30-1-2007-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-30-2:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-30-2-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-30-2:2007 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-30-2-2007-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2008
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-31-2008.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2008 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-31-2008-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2008/COR1:2009
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-31-2008-cor1-2009.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2008/COR1:2009 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-31-2008-cor1-2009-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2008/ISH1:2022 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-31-2008-ish1-2022-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2013
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-31-2013.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2013 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-31-2013-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2013/ISH1:2022 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-31-2013-ish1-2022-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2022
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-31-2022.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2022 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-31-2022-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2022/COR1:2023
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-31-2022-cor1-2023.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-31:2022/COR1:2023 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-31-2022-cor1-2023-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-32-2 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-32-2-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-32-2/FRAG1 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-32-2-frag1-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-32-2:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-32-2-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-32-2:2015 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-32-2-2015-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-33 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-33-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-33:2012
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-33-2012.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-33:2012 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-33-2012-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-35-1:2011
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-35-1-2011.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-35-1:2011 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-35-1-2011-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-35-2:2011
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-35-2-2011.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-35-2:2011 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-35-2-2011-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-3:1963
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-3-1963.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-3:1963 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-3-1963-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-3:1972
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-3-1972.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-3:1972 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-3-1972-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-3:1990
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-3-1990.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-3:1990 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-3-1990-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-42 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-42-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-43 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-43-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-45/FRAG1 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-45-frag1-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-45:2025
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-45-2025.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-45:2025 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-45-2025-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-46 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-46-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-46:2026
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-46-2026.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-46:2026 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-46-2026-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4:1966
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-4-1966.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4:1966 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-4-1966-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4:1975
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-4-1975.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4:1975 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-4-1975-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4:1975/AMD1:1995
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-4-1975-amd1-1995.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4:1975/AMD1:1995 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-4-1975-amd1-1995-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4A ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-4a-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4A:1970
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-4a-1970.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-4A:1970 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-4a-1970-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5/AMD1/FRAGF ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5-amd1-fragf-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5/AMD2 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5-amd2-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:1967
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-5-1967.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:1967 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5-1967-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:1997
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-5-1997.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:1997 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5-1997-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:1997/AMD1:2003
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-5-1997-amd1-2003.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:1997/AMD1:2003 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5-1997-amd1-2003-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-5-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:2007 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5-2007-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-5-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:2015 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5-2015-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:2015 RLV
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-5-2015-rlv.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:2015/AMD1:2022
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-5-2015-amd1-2022.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5:2015/AMD1:2022 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5-2015-amd1-2022-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5A:1969
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-5a-1969.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-5A:1969 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-5a-1969-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:1968
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-6-1968.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:1968 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-6-1968-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:1995
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-6-1995.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:1995 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-6-1995-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:1995/COR1:2003
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-6-1995-cor1-2003.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:1995/COR1:2003 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-6-1995-cor1-2003-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-6-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:2007 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-6-2007-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-6-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:2015 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-6-2015-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:2015/AMD1:2020
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-6-2015-amd1-2020.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-6:2015/AMD1:2020 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-6-2015-amd1-2020-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7/FRAG1 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-frag1-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1969
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-1969.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1969 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-1969-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1969/AMD1:1991
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-1969-amd1-1991.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1969/AMD1:1991 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-1969-amd1-1991-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1990
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-1990.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1990 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-1990-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1990/AMD1:1991
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-1990-amd1-1991.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1990/AMD1:1991 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-1990-amd1-1991-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1990/AMD2:1993
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-1990-amd2-1993.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:1990/AMD2:1993 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-1990-amd2-1993-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2001
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-2001.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2001 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-2001-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2001/COR1:2004
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-2001-cor1-2004.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2001/COR1:2004 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-2001-cor1-2004-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2006
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-2006.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2006 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-2006-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2015 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-2015-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2015/AMD1:2017
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-7-2015-amd1-2017.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2015/AMD1:2017 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-2015-amd1-2017-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-7:2015/ISH1:2016 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-7-2015-ish1-2016-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-8:1969
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-8-1969.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-8:1969 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-8-1969-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-8:1969/AMD1:1972
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-8-1969-amd1-1972.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-8:1969/AMD1:1972 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-8-1969-amd1-1972-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-9:1970
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-9-1970.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079-9:1970 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-9-1970-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079:1957
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-1957.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079:1957 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60079-1957-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60079:2026 SER
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60079-2026-ser.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60080 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60080-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60080:1956
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60080-1956.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60080:1956 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60080-1956-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60080:1956/COR1:1956
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60080-1956-cor1-1956.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60080:1964
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60080-1964.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60080:1964 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60080-1964-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081/AMD1/FRAG1 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-amd1-frag1-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081/AMD1/FRAG2 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-amd1-frag2-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081/AMD4/FRAG1 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-amd4-frag1-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1956
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1956.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1956 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1956-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1961
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1961.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1961 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1961-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1974
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1974.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1974 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1974-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1974/AMD1:1976
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1974-amd1-1976.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1974/AMD1:1976 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1974-amd1-1976-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1974/AMD2:1980
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1974-amd2-1980.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1974/AMD2:1980 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1974-amd2-1980-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1984.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1984-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD1:1987
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1984-amd1-1987.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD1:1987 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1984-amd1-1987-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD2:1988
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1984-amd2-1988.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD2:1988 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1984-amd2-1988-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD3:1992
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1984-amd3-1992.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD3:1992 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1984-amd3-1992-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD4:1993
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1984-amd4-1993.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD4:1993 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1984-amd4-1993-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD5:1994
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1984-amd5-1994.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1984/AMD5:1994 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1984-amd5-1994-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1997.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1997-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD1:2000
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1997-amd1-2000.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD1:2000 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1997-amd1-2000-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD2:2003
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1997-amd2-2003.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD2:2003 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1997-amd2-2003-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD3:2005
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1997-amd3-2005.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD3:2005 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1997-amd3-2005-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD4:2010
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1997-amd4-2010.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD4:2010 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1997-amd4-2010-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD5:2013
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1997-amd5-2013.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD5:2013 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1997-amd5-2013-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD6:2017
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60081-1997-amd6-2017.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60081:1997/AMD6:2017 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60081-1997-amd6-2017-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1956
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1956.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1956 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1956-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1956/AMD1:1959
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1956-amd1-1959.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1956/AMD1:1959 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1956-amd1-1959-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1962
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1962.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1962 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1962-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1962/AMD1:1965
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1962-amd1-1965.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1962/AMD1:1965 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1962-amd1-1965-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1973
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1973.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1973 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1973-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1973/AMD1:1976
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1973-amd1-1976.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1973/AMD1:1976 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1973-amd1-1976-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1980
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1980.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1980 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1980-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1984
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1984.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1984 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1984-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1984/AMD1:1986
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60082-1984-amd1-1986.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60082:1984/AMD1:1986 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60082-1984-amd1-1986-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60083:1957
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60083-1957.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60083:1957 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60083-1957-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60084:1957
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60084-1957.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60084:1957 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60084-1957-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60084A:1966
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60084a-1966.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60084A:1966 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60084a-1966-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60084B:1967
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60084b-1967.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60084B:1967 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60084b-1967-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60085-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085:1957
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60085-1957.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085:1957 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60085-1957-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085:1984
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60085-1984.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085:1984 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60085-1984-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085:2004
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60085-2004.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085:2004 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60085-2004-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60085-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60085:2007 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60085-2007-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD1 ED9
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd1-ed9.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD2 ED9
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd2-ed9.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD2/FRAG12 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd2-frag12-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD2/FRAG16 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd2-frag16-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD2/FRAG18 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd2-frag18-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD2/FRAG2 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd2-frag2-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD2/FRAG20 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd2-frag20-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD2/FRAG3 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd2-frag3-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD2/FRAG3 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd2-frag3-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD3/FRAG2 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd3-frag2-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD3/FRAG3 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd3-frag3-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD3/FRAG5 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd3-frag5-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/AMD3/FRAG6 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-amd3-frag6-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/FRAG1 ED9
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-frag1-ed9.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/FRAG2 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-frag2-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1/FRAG3 ED9
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-frag3-ed9.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1962
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1962.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1962 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1962-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1962/AMD1:1965
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1962-amd1-1965.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1962/AMD1:1965 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1962-amd1-1965-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1971
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1971.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1971 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1971-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1971/AMD1:1973
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1971-amd1-1973.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1971/AMD1:1973 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1971-amd1-1973-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1971/AMD2:1973
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1971-amd2-1973.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1971/AMD2:1973 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1971-amd2-1973-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1971/AMD3:1974
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1971-amd3-1974.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1971/AMD3:1974 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1971-amd3-1974-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1976
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1976.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1976 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1976-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1976/AMD1:1978
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1976-amd1-1978.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1976/AMD1:1978 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1976-amd1-1978-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1976/AMD2:1980
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1976-amd2-1980.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1976/AMD2:1980 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1976-amd2-1980-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1982
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1982.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1982 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1982-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1982/AMD1:1984
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1982-amd1-1984.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1982/AMD1:1984 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1982-amd1-1984-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1987
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1987.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1987 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1987-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1987/AMD1:1989
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1987-amd1-1989.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1987/AMD1:1989 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1987-amd1-1989-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1987/AMD2:1992
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1987-amd2-1992.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1987/AMD2:1992 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1987-amd2-1992-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1993
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1993.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1993 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1993-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1993/AMD1:1994
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1993-amd1-1994.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1993/AMD1:1994 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1993-amd1-1994-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1993/AMD2:1996
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1993-amd2-1996.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1993/AMD2:1996 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1993-amd2-1996-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1993/COR1:1993
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1993-cor1-1993.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1996
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1996.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1996 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1996-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1996/AMD1:1998
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1996-amd1-1998.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1996/AMD1:1998 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1996-amd1-1998-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1996/AMD2:1999
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-1996-amd2-1999.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:1996/AMD2:1999 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-1996-amd2-1999-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2000
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-2000.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2000 ED9
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-2000-ed9.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2006
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-2006.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2006 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-2006-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2011
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-2011.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2011 ED11
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-2011-ed11.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2015 ED12
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-2015-ed12.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2021
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-2021.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2021 ED13
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-2021-ed13.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2021/COR1:2022
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-2021-cor1-2022.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2021/COR1:2022 ED13
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-2021-cor1-2022-ed13.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2026
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-2026.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2026 CMV
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-1-2026-cmv.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-1:2026 ED14
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-1-2026-ed14.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2-1:2026
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1-2026.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2-1:2026 CMV
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1-2026-cmv.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2-1:2026 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1-2026-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2-2:2026
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2-2026.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2-2:2026 CMV
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2-2026-cmv.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2-2:2026 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2-2026-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/AMD1/FRAG1 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-amd1-frag1-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/AMD1/FRAG3 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-amd1-frag3-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/AMD2/FRAG1 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-amd2-frag1-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/AMD3/FRAG4 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-amd3-frag4-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/FRAG2 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-frag2-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/FRAG2 ED11
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-frag2-ed11.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/FRAG3 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-frag3-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/FRAG4 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-frag4-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2/FRAG5 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-frag5-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1963
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1963.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1963 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1963-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1963/AMD1:1965
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1963-amd1-1965.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1963/AMD1:1965 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1963-amd1-1965-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1972
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1972.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1972 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1972-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1972/AMD1:1973
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1972-amd1-1973.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1972/AMD1:1973 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1972-amd1-1973-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1972/AMD2:1973
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1972-amd2-1973.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1972/AMD2:1973 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1972-amd2-1973-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1972/AMD3:1975
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1972-amd3-1975.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1972/AMD3:1975 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1972-amd3-1975-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1977.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1977-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977+AMD1:1978+AMD2:1979+AMD3:1980 CSV
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1977+amd1-1978+amd2-1979+amd3-1980-csv.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977/AMD1:1978
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1977-amd1-1978.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977/AMD1:1978 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1977-amd1-1978-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977/AMD2:1979
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1977-amd2-1979.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977/AMD2:1979 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1977-amd2-1979-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977/AMD3:1980
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1977-amd3-1980.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977/AMD3:1980 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1977-amd3-1980-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977/AMD4:1981
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1977-amd4-1981.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1977/AMD4:1981 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1977-amd4-1981-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1982
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1982.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1987
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1987.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1987 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1987-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1987/AMD1:1989
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1987-amd1-1989.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1987/AMD1:1989 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1987-amd1-1989-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1987/AMD1:1989/COR1:1992
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1987-amd1-1989-cor1-1992.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1987/AMD2:1992
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1987-amd2-1992.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1987/AMD2:1992 ED6
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1987-amd2-1992-ed6.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1993
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1993.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1993 ED7
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1993-ed7.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1994
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1994.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1994 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1994-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1994/AMD1:1995
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1994-amd1-1995.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1994/AMD1:1995 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1994-amd1-1995-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1994/AMD1:1995/COR1:1995
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1994-amd1-1995-cor1-1995.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1994/AMD2:1996
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1994-amd2-1996.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1994/AMD2:1996 ED8
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1994-amd2-1996-ed8.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1994/COR1:1995
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1994-cor1-1995.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1997
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1997.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1997 ED9
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1997-ed9.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1997/AMD1:1999
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-1997-amd1-1999.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:1997/AMD1:1999 ED9
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-1997-amd1-1999-ed9.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2000
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2000.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2000 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2000-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2000/AMD1:2001
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2000-amd1-2001.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2000/AMD1:2001 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2000-amd1-2001-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2000/AMD2:2004
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2000-amd2-2004.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2000/AMD2:2004 ED10
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2000-amd2-2004-ed10.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2006
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2006.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2006 ED11
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2006-ed11.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2006/COR1:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2006-cor1-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2006/COR1:2007 ED11
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2006-cor1-2007-ed11.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2011
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2011.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2011 ED12
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2011-ed12.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2015
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2015.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2015 ED13
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2015-ed13.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2021
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2021.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2021 ED14
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2021-ed14.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2021/COR1:2022
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2021-cor1-2022.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2021/COR1:2022 ED14
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2021-cor1-2022-ed14.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2021/COR2:2026
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2-2021-cor2-2026.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2:2021/COR2:2026 ED14
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2-2021-cor2-2026-ed14.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2A:1984
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2a-1984.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2A:1984 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-2a-1984-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-2A:1984/COR1:1985
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-2a-1984-cor1-1985.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:1965
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-1965.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:1965 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-1965-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:1965/AMD1:1967
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-1965-amd1-1967.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:1965/AMD1:1967 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-1965-amd1-1967-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:1965/AMD2:1973
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-1965-amd2-1973.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:1965/AMD2:1973 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-1965-amd2-1973-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2004
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-2004.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2004 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-2004-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2011
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-2011.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2011 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-2011-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2011/COR1:2011
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-2011-cor1-2011.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2011/COR1:2011 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-2011-cor1-2011-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2016
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-2016.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2016 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-2016-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2021
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-2021.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2021 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-2021-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2021/COR1:2023
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-3-2021-cor1-2023.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-3:2021/COR1:2023 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-3-2021-cor1-2023-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4/AMD1/FRAG1 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-amd1-frag1-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:1996
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-4-1996.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:1996 ED1
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-1996-ed1.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2000
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-4-2000.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2000 ED2
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-2000-ed2.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2007
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-4-2007.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2007 ED3
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-2007-ed3.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2014
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-4-2014.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2014 ED4
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-2014-ed4.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2019
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-4-2019.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2019 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-2019-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2019/COR1:2019
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-4-2019-cor1-2019.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2019/COR1:2019 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-2019-cor1-2019-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2019/COR2:2020
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-4-2019-cor2-2020.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2019/COR2:2020 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-2019-cor2-2020-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2019/ISH1:2020 ED5
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/projects/iec-60086-4-2019-ish1-2020-ed5.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
+- input: IEC 60086-4:2025
+  kind: accept
+  flavor: iec
+  classification: parses_clean
+  occurrences: 1
+  source: relaton-data-iec
+  source_url: https://github.com/relaton/relaton-data-iec/blob/92c552b0d4f7b9f0ad093fd9e5942bf66b14100a/data/iec-60086-4-2025.yaml
+  harvested_at: '2026-12-26'
+  dataset_commit: 92c552b0d4f7b9f0ad093fd9e5942bf66b14100a
+  dataset_ref: v2
