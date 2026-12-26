@@ -114,6 +114,32 @@
 - id: sae.identifier.0011
   identifier:
     _type: pubid:sae:identifier
+    number: '1132'
+    date:
+      year: 1976
+      month: 1
+    type:
+      abbr: J
+  representations:
+    human: SAE J1132_197601
+    urn: urn:sae:j:1132:197601
+  style: v3
+- id: sae.identifier.0012
+  identifier:
+    _type: pubid:sae:identifier
+    number: '1744'
+    date:
+      year: 1994
+      month: 6
+    type:
+      abbr: J
+  representations:
+    human: SAE J1744_199406
+    urn: urn:sae:j:1744:199406
+  style: v3
+- id: sae.identifier.0013
+  identifier:
+    _type: pubid:sae:identifier
     number: '1939'
     type:
       abbr: J
@@ -121,7 +147,7 @@
     human: SAE J1939
     urn: urn:sae:j:1939
   style: v3
-- id: sae.identifier.0012
+- id: sae.identifier.0014
   identifier:
     _type: pubid:sae:identifier
     number: 1939-71
@@ -132,7 +158,7 @@
     human: SAE J1939-71:2020
     urn: urn:sae:j:1939-71:2020
   style: v3
-- id: sae.identifier.0013
+- id: sae.identifier.0015
   identifier:
     _type: pubid:sae:identifier
     number: '2945'
@@ -143,7 +169,7 @@
     human: SAE J2945/AS
     urn: urn:sae:j:2945/AS
   style: v3
-- id: sae.identifier.0014
+- id: sae.identifier.0016
   identifier:
     _type: pubid:sae:identifier
     number: '3016'
@@ -153,7 +179,7 @@
     human: SAE J3016
     urn: urn:sae:j:3016
   style: v3
-- id: sae.identifier.0015
+- id: sae.identifier.0017
   identifier:
     _type: pubid:sae:identifier
     number: '3016'
@@ -165,4 +191,18 @@
   representations:
     human: SAE J3016_202104
     urn: urn:sae:j:3016:202104
+  style: v3
+- id: sae.identifier.0018
+  identifier:
+    _type: pubid:sae:identifier
+    number: '3117'
+    part: '2'
+    date:
+      year: 2022
+      month: 9
+    type:
+      abbr: J
+  representations:
+    human: SAE J3117/2_202209
+    urn: urn:sae:j:3117/2:202209
   style: v3
