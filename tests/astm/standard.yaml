@@ -2,6 +2,35 @@
 - id: astm.standard.0008
   identifier:
     _type: pubid:astm:standard
+    number: '182'
+    year: '2011'
+    letter: A
+    dual_m: true
+  representations:
+    human: ASTM A182/A182M-11
+    urn: urn:astm:std:A182M:11
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM A182/A182M- 11
+    style: v3
+- id: astm.standard.0009
+  identifier:
+    _type: pubid:astm:standard
+    number: '204'
+    year: '2017'
+    letter: A
+    dual_m: true
+    reapproval: '2022'
+  representations:
+    human: ASTM A204/A204M-17(2022)
+    urn: urn:astm:std:A204M:17:reapp.2022
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM A204/A204M-17 (2022)
+    style: v3
+- id: astm.standard.0010
+  identifier:
+    _type: pubid:astm:standard
     number: '240'
     letter: A
     dual_m: true
@@ -9,7 +38,7 @@
     human: ASTM A240/A240M
     urn: urn:astm:std:A240M
   style: v3
-- id: astm.standard.0009
+- id: astm.standard.0011
   identifier:
     _type: pubid:astm:standard
     number: '36'
@@ -20,7 +49,7 @@
     human: ASTM A36/A36M-19
     urn: urn:astm:std:A36M:19
   style: v3
-- id: astm.standard.0010
+- id: astm.standard.0012
   identifier:
     _type: pubid:astm:standard
     number: '693'
@@ -30,7 +59,22 @@
     human: ASTM A693/A693M
     urn: urn:astm:std:A693M
   style: v3
-- id: astm.standard.0011
+- id: astm.standard.0013
+  identifier:
+    _type: pubid:astm:standard
+    number: '706'
+    year: '2008'
+    letter: A
+    dual_m: true
+    sub_year: A
+  representations:
+    human: ASTM A706/A706M-08A
+    urn: urn:astm:std:A706M:08:A
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM A706/A706M - 08A
+    style: v3
+- id: astm.standard.0014
   identifier:
     _type: pubid:astm:standard
     number: '829'
@@ -40,7 +84,23 @@
     human: ASTM A829/A829M
     urn: urn:astm:std:A829M
   style: v3
-- id: astm.standard.0012
+- id: astm.standard.0015
+  identifier:
+    _type: pubid:astm:standard
+    number: '842'
+    edition: '1'
+    year: '2011'
+    letter: A
+    sub_year: A
+    reapproval: '2022'
+  representations:
+    human: ASTM A842-11A(2022)e1
+    urn: urn:astm:std:A842:11:A:reapp.2022:e1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM A842 - 11A (2022) e1
+    style: v3
+- id: astm.standard.0016
   identifier:
     _type: pubid:astm:standard
     number: '871'
@@ -51,7 +111,7 @@
     human: ASTM A871/A871M-20
     urn: urn:astm:std:A871M:20
   style: v3
-- id: astm.standard.0013
+- id: astm.standard.0017
   identifier:
     _type: pubid:astm:standard
     number: '945'
@@ -63,7 +123,36 @@
     human: ASTM A945/A945M-16(2021)
     urn: urn:astm:std:A945M:16:reapp.2021
   style: v3
-- id: astm.standard.0016
+- id: astm.standard.0020
+  identifier:
+    _type: pubid:astm:standard
+    number: '698'
+    edition: '1'
+    year: '2010'
+    letter: B
+    dual_m: true
+    reapproval: '2016'
+  representations:
+    human: ASTM B698/B698M-10(2016)e1
+    urn: urn:astm:std:B698M:10:reapp.2016:e1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM B698/B698M - 10(2016)E1
+    style: v3
+- id: astm.standard.0021
+  identifier:
+    _type: pubid:astm:standard
+    number: '941'
+    year: '2024'
+    letter: B
+  representations:
+    human: ASTM B941-24
+    urn: urn:astm:std:B941:24
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM B941 – 24
+    style: v3
+- id: astm.standard.0022
   identifier:
     _type: pubid:astm:standard
     number: '1028'
@@ -74,7 +163,21 @@
     human: ASTM C1028-07e1
     urn: urn:astm:std:C1028:07:e1
   style: v3
-- id: astm.standard.0017
+- id: astm.standard.0023
+  identifier:
+    _type: pubid:astm:standard
+    number: '1433'
+    year: '2022'
+    letter: C
+    dual_m: true
+  representations:
+    human: ASTM C1433/C1433M-22
+    urn: urn:astm:std:C1433M:22
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM C1433M - 22
+    style: v3
+- id: astm.standard.0024
   identifier:
     _type: pubid:astm:standard
     number: '1870'
@@ -84,7 +187,7 @@
     human: ASTM C1870-18
     urn: urn:astm:std:C1870:18
   style: v3
-- id: astm.standard.0018
+- id: astm.standard.0025
   identifier:
     _type: pubid:astm:standard
     number: '1870'
@@ -95,7 +198,22 @@
     human: ASTM C1870-18(2024)
     urn: urn:astm:std:C1870:18:reapp.2024
   style: v3
-- id: astm.standard.0019
+- id: astm.standard.0026
+  identifier:
+    _type: pubid:astm:standard
+    number: '31'
+    year: '2008'
+    letter: C
+    dual_m: true
+    sub_year: A
+  representations:
+    human: ASTM C31/C31M-08A
+    urn: urn:astm:std:C31M:08:A
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM C31/C31M - 08A
+    style: v3
+- id: astm.standard.0027
   identifier:
     _type: pubid:astm:standard
     number: '483'
@@ -106,7 +224,7 @@
     human: ASTM C483-95(2000)
     urn: urn:astm:std:C483:95:reapp.2000
   style: v3
-- id: astm.standard.0020
+- id: astm.standard.0028
   identifier:
     _type: pubid:astm:standard
     number: '502'
@@ -117,7 +235,7 @@
     human: ASTM C502-16(2025)
     urn: urn:astm:std:C502:16:reapp.2025
   style: v3
-- id: astm.standard.0021
+- id: astm.standard.0029
   identifier:
     _type: pubid:astm:standard
     number: '627'
@@ -131,7 +249,7 @@
   non_normalized_aliases:
   - spelling: 'ASTM C627-18(2024) # this is c0627-18r24'
     style: v3
-- id: astm.standard.0022
+- id: astm.standard.0030
   identifier:
     _type: pubid:astm:standard
     number: '1683'
@@ -143,7 +261,7 @@
     human: ASTM D1683/D1683M-17(2018)
     urn: urn:astm:std:D1683M:17:reapp.2018
   style: v3
-- id: astm.standard.0023
+- id: astm.standard.0031
   identifier:
     _type: pubid:astm:standard
     number: '1776'
@@ -154,7 +272,7 @@
     human: ASTM D1776/D1776M-20
     urn: urn:astm:std:D1776M:20
   style: v3
-- id: astm.standard.0024
+- id: astm.standard.0032
   identifier:
     _type: pubid:astm:standard
     number: '2148'
@@ -164,7 +282,21 @@
     human: ASTM D2148-22
     urn: urn:astm:std:D2148:22
   style: v3
-- id: astm.standard.0025
+- id: astm.standard.0033
+  identifier:
+    _type: pubid:astm:standard
+    number: '2887'
+    year: '2006'
+    letter: D
+    sub_year: A
+  representations:
+    human: ASTM D2887-06A
+    urn: urn:astm:std:D2887:06:A
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM D2887 - 06A
+    style: v3
+- id: astm.standard.0034
   identifier:
     _type: pubid:astm:standard
     number: '3578'
@@ -174,7 +306,7 @@
     human: ASTM D3578-19
     urn: urn:astm:std:D3578:19
   style: v3
-- id: astm.standard.0026
+- id: astm.standard.0035
   identifier:
     _type: pubid:astm:standard
     number: '3745'
@@ -187,7 +319,63 @@
     human: ASTM D3745/D3745M-95(2015)e1
     urn: urn:astm:std:D3745M:95:reapp.2015:e1
   style: v3
-- id: astm.standard.0027
+- id: astm.standard.0036
+  identifier:
+    _type: pubid:astm:standard
+    number: '396'
+    year: '2018'
+    letter: D
+  representations:
+    human: ASTM D396-18
+    urn: urn:astm:std:D396:18
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM D396 − 18
+    style: v3
+- id: astm.standard.0037
+  identifier:
+    _type: pubid:astm:standard
+    number: '4175'
+    edition: '1'
+    year: '2008'
+    letter: D
+    sub_year: b
+  representations:
+    human: ASTM D4175-08be1
+    urn: urn:astm:std:D4175:08:b:e1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM D4175 - 08bE1
+    style: v3
+- id: astm.standard.0038
+  identifier:
+    _type: pubid:astm:standard
+    number: '4175'
+    year: '2023'
+    letter: D
+    sub_year: a
+  representations:
+    human: ASTM D4175-23a
+    urn: urn:astm:std:D4175:23:a
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM D4175 - 23a
+    style: v3
+- id: astm.standard.0039
+  identifier:
+    _type: pubid:astm:standard
+    number: '4585'
+    year: '1925'
+    letter: D
+    dual_m: true
+  representations:
+    human: ASTM D4585/D4585M-25
+    urn: urn:astm:std:D4585M:25
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM D4585/D4585M -25
+    style: v3
+- id: astm.standard.0040
   identifier:
     _type: pubid:astm:standard
     number: '5034'
@@ -197,7 +385,7 @@
     human: ASTM D5034-21
     urn: urn:astm:std:D5034:21
   style: v3
-- id: astm.standard.0028
+- id: astm.standard.0041
   identifier:
     _type: pubid:astm:standard
     number: '5250'
@@ -207,7 +395,7 @@
     human: ASTM D5250-19
     urn: urn:astm:std:D5250:19
   style: v3
-- id: astm.standard.0029
+- id: astm.standard.0042
   identifier:
     _type: pubid:astm:standard
     number: '5587'
@@ -218,7 +406,7 @@
     human: ASTM D5587-15(2019)
     urn: urn:astm:std:D5587:15:reapp.2019
   style: v3
-- id: astm.standard.0030
+- id: astm.standard.0043
   identifier:
     _type: pubid:astm:standard
     number: '5733'
@@ -228,7 +416,21 @@
     human: ASTM D5733-99
     urn: urn:astm:std:D5733:99
   style: v3
-- id: astm.standard.0031
+- id: astm.standard.0044
+  identifier:
+    _type: pubid:astm:standard
+    number: '5982'
+    year: '2024'
+    letter: D
+    dual_m: true
+  representations:
+    human: ASTM D5982/D5982M-24
+    urn: urn:astm:std:D5982M:24
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM D5982_D5982M - 24
+    style: v3
+- id: astm.standard.0045
   identifier:
     _type: pubid:astm:standard
     number: '5994'
@@ -240,7 +442,7 @@
     human: ASTM D5994/D5994M-10(2021)
     urn: urn:astm:std:D5994M:10:reapp.2021
   style: v3
-- id: astm.standard.0032
+- id: astm.standard.0046
   identifier:
     _type: pubid:astm:standard
     number: '6319'
@@ -250,7 +452,20 @@
     human: ASTM D6319-19
     urn: urn:astm:std:D6319:19
   style: v3
-- id: astm.standard.0033
+- id: astm.standard.0047
+  identifier:
+    _type: pubid:astm:standard
+    number: '6499'
+    year: '2018'
+    letter: D
+  representations:
+    human: ASTM D6499-18
+    urn: urn:astm:std:D6499:18
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM D6499 -18
+    style: v3
+- id: astm.standard.0048
   identifier:
     _type: pubid:astm:standard
     number: '6701'
@@ -260,7 +475,7 @@
     human: ASTM D6701-21
     urn: urn:astm:std:D6701:21
   style: v3
-- id: astm.standard.0034
+- id: astm.standard.0049
   identifier:
     _type: pubid:astm:standard
     number: '6977'
@@ -270,7 +485,7 @@
     human: ASTM D6977-19
     urn: urn:astm:std:D6977:19
   style: v3
-- id: astm.standard.0035
+- id: astm.standard.0050
   identifier:
     _type: pubid:astm:standard
     number: '751'
@@ -280,7 +495,7 @@
     human: ASTM D751-19
     urn: urn:astm:std:D751:19
   style: v3
-- id: astm.standard.0069
+- id: astm.standard.0084
   identifier:
     _type: pubid:astm:standard
     number: '1104'
@@ -291,7 +506,7 @@
     human: ASTM E1104-98(2016)
     urn: urn:astm:std:E1104:98:reapp.2016
   style: v3
-- id: astm.standard.0070
+- id: astm.standard.0085
   identifier:
     _type: pubid:astm:standard
     number: '1174'
@@ -301,7 +516,7 @@
     human: ASTM E1174-13
     urn: urn:astm:std:E1174:13
   style: v3
-- id: astm.standard.0071
+- id: astm.standard.0086
   identifier:
     _type: pubid:astm:standard
     number: '1838'
@@ -311,7 +526,7 @@
     human: ASTM E1838-17
     urn: urn:astm:std:E1838:17
   style: v3
-- id: astm.standard.0072
+- id: astm.standard.0087
   identifier:
     _type: pubid:astm:standard
     number: '2011'
@@ -321,7 +536,7 @@
     human: ASTM E2011-21
     urn: urn:astm:std:E2011:21
   style: v3
-- id: astm.standard.0073
+- id: astm.standard.0088
   identifier:
     _type: pubid:astm:standard
     number: '2613'
@@ -331,7 +546,7 @@
     human: ASTM E2613-14
     urn: urn:astm:std:E2613:14
   style: v3
-- id: astm.standard.0074
+- id: astm.standard.0089
   identifier:
     _type: pubid:astm:standard
     number: '2755'
@@ -341,7 +556,7 @@
     human: ASTM E2755-15
     urn: urn:astm:std:E2755:15
   style: v3
-- id: astm.standard.0075
+- id: astm.standard.0090
   identifier:
     _type: pubid:astm:standard
     number: '2870'
@@ -351,7 +566,7 @@
     human: ASTM E2870-19
     urn: urn:astm:std:E2870:19
   style: v3
-- id: astm.standard.0076
+- id: astm.standard.0091
   identifier:
     _type: pubid:astm:standard
     number: '2938'
@@ -362,7 +577,7 @@
     human: ASTM E2938-15(2023)
     urn: urn:astm:std:E2938:15:reapp.2023
   style: v3
-- id: astm.standard.0077
+- id: astm.standard.0092
   identifier:
     _type: pubid:astm:standard
     number: '3058'
@@ -372,7 +587,7 @@
     human: ASTM E3058-16
     urn: urn:astm:std:E3058:16
   style: v3
-- id: astm.standard.0078
+- id: astm.standard.0093
   identifier:
     _type: pubid:astm:standard
     number: '3239'
@@ -383,7 +598,7 @@
     human: ASTM E3239-21e1
     urn: urn:astm:std:E3239:21:e1
   style: v3
-- id: astm.standard.0079
+- id: astm.standard.0094
   identifier:
     _type: pubid:astm:standard
     number: '1494'
@@ -393,7 +608,7 @@
     human: ASTM F1494-14
     urn: urn:astm:std:F1494:14
   style: v3
-- id: astm.standard.0080
+- id: astm.standard.0095
   identifier:
     _type: pubid:astm:standard
     number: '1671'
@@ -404,7 +619,7 @@
     human: ASTM F1671/F1671M-13
     urn: urn:astm:std:F1671M:13
   style: v3
-- id: astm.standard.0081
+- id: astm.standard.0096
   identifier:
     _type: pubid:astm:standard
     number: '1862'
@@ -415,7 +630,7 @@
     human: ASTM F1862/F1862M-17
     urn: urn:astm:std:F1862M:17
   style: v3
-- id: astm.standard.0082
+- id: astm.standard.0097
   identifier:
     _type: pubid:astm:standard
     number: '1868'
@@ -425,7 +640,7 @@
     human: ASTM F1868-17
     urn: urn:astm:std:F1868:17
   style: v3
-- id: astm.standard.0083
+- id: astm.standard.0098
   identifier:
     _type: pubid:astm:standard
     number: '2100'
@@ -435,7 +650,7 @@
     human: ASTM F2100-21
     urn: urn:astm:std:F2100:21
   style: v3
-- id: astm.standard.0084
+- id: astm.standard.0099
   identifier:
     _type: pubid:astm:standard
     number: '2101'
@@ -445,7 +660,21 @@
     human: ASTM F2101-19
     urn: urn:astm:std:F2101:19
   style: v3
-- id: astm.standard.0085
+- id: astm.standard.0100
+  identifier:
+    _type: pubid:astm:standard
+    number: '2194'
+    edition: '1'
+    year: '2016'
+    letter: F
+  representations:
+    human: ASTM F2194-16e1
+    urn: urn:astm:std:F2194:16:e1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM F2194 - 16E1
+    style: v3
+- id: astm.standard.0101
   identifier:
     _type: pubid:astm:standard
     number: '2299'
@@ -457,7 +686,7 @@
     human: ASTM F2299/F2299M-03(2017)
     urn: urn:astm:std:F2299M:03:reapp.2017
   style: v3
-- id: astm.standard.0086
+- id: astm.standard.0102
   identifier:
     _type: pubid:astm:standard
     number: '2407'
@@ -467,7 +696,7 @@
     human: ASTM F2407-21
     urn: urn:astm:std:F2407:21
   style: v3
-- id: astm.standard.0087
+- id: astm.standard.0103
   identifier:
     _type: pubid:astm:standard
     number: '3387'
@@ -477,7 +706,7 @@
     human: ASTM F3387-19
     urn: urn:astm:std:F3387:19
   style: v3
-- id: astm.standard.0088
+- id: astm.standard.0104
   identifier:
     _type: pubid:astm:standard
     number: '3407'
@@ -487,7 +716,7 @@
     human: ASTM F3407-20
     urn: urn:astm:std:F3407:20
   style: v3
-- id: astm.standard.0089
+- id: astm.standard.0105
   identifier:
     _type: pubid:astm:standard
     number: '3502'

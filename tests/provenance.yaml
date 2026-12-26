@@ -8,14 +8,13 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 4b567fd6e66b1524b1d473ba2068b082d46081ba
-  clean: false
-  dirty_paths:
-  - ".round-freeze"
-  parsanol_version: 1.8.21.3
-  lutaml_version: 0.12.47
+  commit: 03e5028c96eb64ced0cc87caee084610430279d9
+  clean: true
+  dirty_paths: []
+  parsanol_version: 1.8.21.6
+  lutaml_version: 0.12.48
   grammar:
-    commit: 1c8dc6ca350a454a087df959d31105c299e381ea
+    commit: 95ec09c46f0838a012c34e4dcd30e7eb87b20e83
     artifact_sha256:
       adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
       aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
@@ -24,8 +23,8 @@ oracle:
       api: 870fb6cfd0d3b567dda4f453864cb57f5fb9ab4a8db85992e80c8ac2720a3acb
       arxiv: 4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31
       ashrae: ffda04cd27bba412948c03017335fd88a8484fbce73ab91a051e7756372c2aa8
-      asme: 1e81dea03755c1090093fd4a57a8d965aaacd5c44d0f9615151aa0735ccc3fcd
-      astm: cfd60fea03d606f98df6be40847a09ca4c5f7d193d2421cec27c563442545311
+      asme: 70c06497745c2b928c564f0048eb950aa5ab4e18a568245f7a23a699842ce8a1
+      astm: 02e08d22d7f677c6eee046a91000eeab48f7a928d2bcd85f4d455d579e129e65
       bipm: 1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c
       bipm_units: 6531f13d7746727f97633c35950b89f6bd66b13cc556985be56df81cf2a8b2b9
       bsi: 1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3
@@ -88,7 +87,7 @@ oracle:
       omg: 8d439ce0f77d98a408a6a8e824d5752f9715575a4fbe74a2269f18507f3e773d
       parg: 1976c243c872382a299594d6915b301ebdad77ac700202b0e7c712fb61c672ea
       plateau: 1ab98d21716e79a656fa055e920439285b78ed76076ce52ebbf2d3de2c7f9cd6
-      sae: fe6cb574076c070174aff5cf0707803e55711b78442183ed3ec07c2857e0023b
+      sae: 7eb333a5fc88cbbc1aae09adbefba9ab4dd156a0b8441754b777a3847585e856
       tgpp: 8853d07131d9efddbcf93fec04461c36fb6dcb6ca7bc012f2b873771ac9b5e52
       tgpp_units: 2f7ea92c82ec4c03c40fbba5529a1260f684043710acdaf3f3401d892581a962
       un: d201ee6387c0d45f84f18cb995a669d6d0f2d32a0b63f1627173623b0344c88a
@@ -97,37 +96,31 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: ca132c402b0e54aca007eabac68a3b32d6f87b8b
+  commit: c7124a71ff5e8b8ec999adec946b6f565e8092d8
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/bsi_pfs/SUMMARY.txt
-  - reference-docs/bsi_pfs/identifiers/fail/unknown.txt
-  - reference-docs/bsi_pfs/identifiers/pass/adopted_european_norm.txt
-  - reference-docs/bsi_pfs/identifiers/pass/adopted_international_standard.txt
-  - reference-docs/bsi_pfs/identifiers/pass/aerospace_standard.txt
-  - reference-docs/bsi_pfs/identifiers/pass/british_standard.txt
-  - reference-docs/bsi_pfs/identifiers/pass/bundled_identifier.txt
-  - reference-docs/bsi_pfs/identifiers/pass/consolidated_identifier.txt
-  - reference-docs/bsi_pfs/identifiers/pass/flex.txt
-  - reference-docs/bsi_pfs/identifiers/pass/published_document.txt
-  - reference-docs/bsi_pfs/identifiers/pass/supplement_document.txt
-  - tests/bsi_pfs/_debt.yaml
-  - tests/bsi_pfs/_negative.yaml
-  - tests/bsi_pfs/_normalization.yaml
-  - tests/bsi_pfs/adopted_european_norm.yaml
-  - tests/bsi_pfs/adopted_international_standard.yaml
-  - tests/bsi_pfs/consolidated_identifier.yaml
-  - tests/bsi_pfs/draft_document.yaml
-  - tests/bsi_pfs/publicly_available_specification.yaml
+  - reference-docs/astm/SUMMARY.txt
+  - reference-docs/astm/identifiers/pass/standard.txt
+  - tests/astm/_normalization.yaml
+  - tests/astm/adjunct.yaml
+  - tests/astm/data_series.yaml
+  - tests/astm/manual.yaml
+  - tests/astm/monograph.yaml
+  - tests/astm/research_report.yaml
+  - tests/astm/standard.yaml
+  - tests/astm/technical_report.yaml
+  - tests/astm/work_in_progress.yaml
+  - tests/provenance.yaml
+  - reference-docs/astm/identifiers/full/catalogue_wave1.txt
 ruby:
   version: 3.4.8
   platform: arm64-darwin23
 counts:
   flavors: 53
   payloads: 441
-  cases: 129697
-  aliases: 11809
+  cases: 129713
+  aliases: 11825
   negatives: 511
 payloads:
 - path: adobe/_normalization.yaml
@@ -233,34 +226,34 @@ payloads:
   sha256: 662fc8295b76181f6106e95bc95a0ffae2162a79b776de460c7a80500fe06715
   bytes: 167345
 - path: astm/_normalization.yaml
-  sha256: e3b47f363ab118d472de683d900ff5d56d36471a4a538273a4e4074fe9b99b9b
-  bytes: 565
+  sha256: 61ebd5273cca443f24f20049b5ea62e2ce034cc7c3984cdd328a4f9764aedc73
+  bytes: 1411
 - path: astm/adjunct.yaml
-  sha256: 84ea6a62e684030129d03ed2a3db984bb5b0119e774168a932d174b85f259560
+  sha256: 7a7a1aa0d1a16b02cac224aac1254639edee13ba973bbd5bc5444f37601d01c6
   bytes: 869
 - path: astm/data_series.yaml
-  sha256: b3de9c668d7595dfd80b66ddc7a613da9033cb6f6f292548b6a4dfa85acde912
+  sha256: 961cb8fe1602cff4f4c0a83b7639eb8399b3e2bf4d12071dee1376d8b966dd63
   bytes: 7097
 - path: astm/iso_dual_published.yaml
   sha256: 9a94688a6432a1c635f7c54a269cf2a86a3e8acc506e14cdf6f0aaec080434c6
   bytes: 1264
 - path: astm/manual.yaml
-  sha256: ce7bdeb301d804e6561c29f2ed17c53718d3f2c2691487ca96047213e896ce25
+  sha256: fb02144d702d2d6c685a2c1f90c49d587b8e9c1dc1a5d6423213d2b803ffcca5
   bytes: 14821
 - path: astm/monograph.yaml
-  sha256: af137b181582d2939022b2ef1aac695c29949a902eaf09efe1a0d09a4c6dd72c
+  sha256: 49cee1f600cef42aaf3a6367f47dbcad299540a289eb3595dd8511709b745f5b
   bytes: 2188
 - path: astm/research_report.yaml
-  sha256: d2c210dd136b978923053bddec2b4282f53f570361c92b9d85fa2eacb0622b05
+  sha256: 978689b9675fd947c9dff65e941d7744fbad06abe90c3be893147f6af81905d4
   bytes: 12276
 - path: astm/standard.yaml
-  sha256: e9bf66187ce5b107896698264767bfde86e33051a5876147af1a54d0cabcc6b8
-  bytes: 10592
+  sha256: 2148ed6cbe45ee4b7f06a4495beda4d26395ba953dca8e0bca78a78350cf49d9
+  bytes: 15582
 - path: astm/technical_report.yaml
-  sha256: '09512779e1f888d58844977d49d756afa62d6d3610c36da269f8a4d92c746b03'
+  sha256: 1f25e3182c1288c5f66da1f900af7411ad550c5fb327ad1dcd18ba9f1d5ea0cc
   bytes: 3185
 - path: astm/work_in_progress.yaml
-  sha256: 4a7ac14d05e579e129da4db8b6dad3ac3cdd72c834df9eba0a6b258e364d71d7
+  sha256: 1c8a7eb1b6344e887b1467265411ad3fa4ecf2f6d038b9917b18025e3ab28cd7
   bytes: 571
 - path: bipm/_negative.yaml
   sha256: 37cf5ab258130666be94ca74830e68309c8139d3d907320443c94c187babb063
