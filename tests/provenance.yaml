@@ -8,26 +8,26 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: cddcb8242aae58795fbebecc90c314b0950017f9
+  commit: d64aefa74a1edc54dae85d5142737f35662b7742
   clean: true
   dirty_paths: []
-  parsanol_version: 1.8.22.0
-  lutaml_version: 0.12.48
+  parsanol_version: 1.8.25.0
+  lutaml_version: 0.12.52
   grammar:
-    commit: 88d1363da09d5d4643a2c6253487c3dc7ce2ea5c
+    commit: 1c2c4ac31699c468eb661e762526a23e8ea94ea4
     artifact_sha256:
-      aami: 9d856d1961411f9bf6dedac4b114817b73cd264e4a25bd7a3dd78afd1b4a4b48
+      aami: 3c17ee6ee3a449a049281c5294302762205e8f131628454bc31af43661b5b297
       adobe: bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142
       aia: 55669a7aef4599f1476d4acaf607efc6c0ccc708ce4dbd49314e2fd9549c3fc6
       aiee: 22d5a9715050bcb7e0ab270d8c9a12063ef727b62470f22f645f269f857baa14
-      amca: 51ec2c39eae0e18e03bafbb4e34084053cfb64edab0a48fc959734b3e0200364
+      amca: 1d91fa2272093e381f5ee181982f2c3392e24f7bd67afdf1cc167044f022f519
       ansi: 90feedfaada002fc0c70ebab2790c74da4767e13f6216d764e455f6fe5848d5a
-      api: 26c0870cd3c8b843ad7595fe6d6e368a0424003fa911af6e11b050ef4ec92a62
+      api: 97735efd17ac9f80086382afed1dde32f8bbbf51181435e9dfd618746a43c173
       arxiv: 4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31
       asd_stan: bdeb6aa2cc260e92298d74397f5211386b12957918660b4f42c1476f227e127e
       ashrae: ffda04cd27bba412948c03017335fd88a8484fbce73ab91a051e7756372c2aa8
       asme: d0167c60509ea96e3eee090765c11f33fdc050ac76b00176bab59f2559b71f8c
-      astm: 2fcc184de3c1bc41aeff1e4f95ec5ad378e47eb08d07a09874c4b890c323806f
+      astm: 0b25830b6b2c1ff88057d2a7a7e659fc170e493ecd9294b7d8a0f8ac6905e2ee
       bipm: 1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c
       bipm_units: 6531f13d7746727f97633c35950b89f6bd66b13cc556985be56df81cf2a8b2b9
       bsi: 1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3
@@ -42,7 +42,7 @@ oracle:
       cen_pfs: b3bde572a8375fdec6122ab28db36cafdd431e17000a7ba9473372b29111443b
       cie: ab2beeb486ae317aafbf3e224d14208bc73efeccefc3463f112969ef926e3e84
       cie_units: 990b5ceaba9fb4d0685d9236baea92430054bc097df3b1a4276369323670cc21
-      csa: 619118be2348776b4e148f6632743a28753a41c28fa321cbe5accd8debf712b8
+      csa: 3c8f16054f2c5893ca3370119f9f22e00029a087071942a81f84fc6d741bba7b
       csa_units: 02512ed323baf859d32a260c541af57e7d28fadaa92107d90d06e0bdc1e20026
       doi: 448dba29b6222e87d41da3a06ae2cc23702822ff25a34dcece2b8215268efd6b
       doi_pfs: a9131d620659403a4ef7f1ac3c11c5d2b81dcafeac26265d07a350db2b731be9
@@ -93,30 +93,42 @@ oracle:
       sae: 342e8d0db9f9c0a3902e128f8485a70bbfd5423a8171ec43ad0600df92f8b0ca
       tgpp: 8853d07131d9efddbcf93fec04461c36fb6dcb6ca7bc012f2b873771ac9b5e52
       tgpp_units: 2f7ea92c82ec4c03c40fbba5529a1260f684043710acdaf3f3401d892581a962
-      ul: 82c47580806254e1f34c984beecea32fafeeb62af14b965ee7d4c0782b1c35a7
+      ul: 2cdf1baaa251d02ae28e7a7db0f3c4618b91992ac67c17c2ea14abda1d7c66c7
       un: d201ee6387c0d45f84f18cb995a669d6d0f2d32a0b63f1627173623b0344c88a
       w3c: 38fe8a4edcfa43b2f4d64f04187abaf40666439d7e1ad437ca3d1e3cdd8b6264
       wmo: b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 44da83d03fcfb8d9b724df1c226331981ff9dcf1
+  commit: 1dbf551575529a18d3b7622aa160c4a99b69d2f3
   clean: false
   dirty_paths:
   - README.md
   - tests/provenance.yaml
-  - reference-docs/aia/
-  - tests/aia/
+  - reference-docs/aami/
+  - tests/aami/
 ruby:
-  version: 3.4.8
+  version: 4.0.7
   platform: arm64-darwin23
 counts:
-  flavors: 55
-  payloads: 453
-  cases: 130156
-  aliases: 11851
-  negatives: 511
+  flavors: 56
+  payloads: 458
+  cases: 130225
+  aliases: 11878
+  negatives: 521
 payloads:
+- path: aami/_debt.yaml
+  sha256: 946c477c15b7f107c855a822ce4b25639831186bd525e1d51c0b083b92820af5
+  bytes: 2608
+- path: aami/_negative.yaml
+  sha256: 633b377af82c1cfef62272d822a8311d99ac10b60fb8d94a888626eac9de1ec3
+  bytes: 1036
+- path: aami/_normalization.yaml
+  sha256: 7bb36b7c832c8bba51e67de2221bf5813e1cb61d2558d5de1085b1ba519fc8ad
+  bytes: 2217
+- path: aami/standard.yaml
+  sha256: a03421adfe4ba072c09e32c583f06d8353832f9e365d0608813576aaae5c3f2c
+  bytes: 24244
 - path: adobe/_normalization.yaml
   sha256: 6c781ba0c6ca52f23abb96b01ecdcee22924b3940d311a7463860c4a14149b95
   bytes: 138
@@ -1312,6 +1324,9 @@ payloads:
   sha256: 98714413184a63862f42e1640302654f7af65be9df4a43519e60fb9d37b11ca8
   bytes: 7860
 curated:
+- path: aami/_status.yaml
+  sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  bytes: 59
 - path: adobe/_status.yaml
   sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   bytes: 59
