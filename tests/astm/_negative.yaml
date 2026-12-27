@@ -1,0 +1,21 @@
+---
+- id: astm.neg.standard.0001
+  input: ASTM UOP - 13
+  expect:
+    error:
+      code: unclassified
+- id: astm.neg.standard.0002
+  input: ASTM ISO/ASTM - 21
+  expect:
+    error:
+      code: unclassified
+- id: astm.neg.standard.0003
+  input: ASTM D4175 - 2a
+  expect:
+    error:
+      code: unclassified
+- id: astm.neg.standard.0004
+  input: ASTM B117-19(R)
+  expect:
+    error:
+      code: unclassified

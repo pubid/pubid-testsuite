@@ -1,0 +1,29 @@
+---
+- id: astm.debt.ead22d3550a2
+  input: ASTM UOP - 13
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 9.'
+- id: astm.debt.40520dd8719a
+  input: ASTM ISO/ASTM - 21
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x47], ''UOP'', ''SI'', [\x30-\x39]] at line 1 char 15.'
+- id: astm.debt.4af9913eef98
+  input: ASTM D4175 - 2a
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 15.'
+- id: astm.debt.9ca180209b69
+  input: ASTM B117-19(R)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 15.'
