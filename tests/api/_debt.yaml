@@ -1,0 +1,29 @@
+---
+- id: api.debt.77b115a9567e
+  input: API MPMS CH.
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', [\x30-\x39]] at line 1 char 13.'
+- id: api.debt.4aa7823e1721
+  input: API STD 520, PART
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 18.'
+- id: api.debt.01ab14387557
+  input: 'API MPMS CH.11.3.3.2:'
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 22.'
+- id: api.debt.b0ce401b9c25
+  input: API Recommended Practice
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 25.'

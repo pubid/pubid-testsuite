@@ -1,0 +1,16 @@
+---
+- id: asme.neg.standard.0001
+  input: ASME 1 DIV
+  expect:
+    error:
+      code: unclassified
+- id: asme.neg.standard.0002
+  input: ASME B31.1 (R2021) (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: asme.neg.standard.0003
+  input: 'ASME 11 DIV1:'
+  expect:
+    error:
+      code: unclassified
