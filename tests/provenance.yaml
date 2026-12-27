@@ -100,35 +100,21 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 164bca75e41ac9c6431fa3ead4ae52bb5b62f5d8
+  commit: ad4b4216833b0b6b96fb15610de4b105e62d84f7
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/astm/SUMMARY.txt
-  - reference-docs/astm/identifiers/pass/iso_dual_published.txt
-  - reference-docs/astm/identifiers/pass/standard.txt
-  - tests/astm/_normalization.yaml
-  - tests/astm/adjunct.yaml
-  - tests/astm/data_series.yaml
-  - tests/astm/iso_dual_published.yaml
-  - tests/astm/manual.yaml
-  - tests/astm/monograph.yaml
-  - tests/astm/research_report.yaml
-  - tests/astm/standard.yaml
-  - tests/astm/technical_report.yaml
-  - tests/astm/work_in_progress.yaml
+  - reference-docs/sae/identifiers/pass/sae.txt
   - tests/provenance.yaml
-  - reference-docs/astm/identifiers/fail/
-  - reference-docs/astm/identifiers/full/catalogue_wave2.txt
-  - tests/astm/_debt.yaml
-  - tests/astm/_negative.yaml
+  - tests/sae/_normalization.yaml
+  - tests/sae/identifier.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 57
   payloads: 465
-  cases: 130293
+  cases: 130317
   aliases: 11930
   negatives: 529
 payloads:
@@ -1273,11 +1259,11 @@ payloads:
   sha256: 749860e3def590242e3fa7a0599dbabc2ebb02ac0d68d096cd471feba4175851
   bytes: 271
 - path: sae/_normalization.yaml
-  sha256: e7369ccacd662d413f814bb49383fdd6795bd09a0ef92f004e295fc9e3167c62
-  bytes: 340
+  sha256: b286e21c07d17e2df480d71b76bc3987f9ded61cd73863cb3e5c17051ab6eb36
+  bytes: 1597
 - path: sae/identifier.yaml
-  sha256: '038bf73988f9b9c8047c3d9f4e0535f673635ed68a2b107d1bcc135f59dbdde4'
-  bytes: 4080
+  sha256: eb16288a563f789cd18709084d2f581d792f5bbfcc5a6341f36a397903deaf73
+  bytes: 10178
 - path: tgpp/technical_report.yaml
   sha256: f72e6ef29d06cdec8ec8e99483ad88ffdfd6554fbf8cdd85cd54f2537e56da39
   bytes: 3150
