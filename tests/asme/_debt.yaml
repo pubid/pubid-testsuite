@@ -12,7 +12,7 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''+ Errata'', ''Including Errata''] at line 1 char 21.'
+    expected one of [[\x41-\x5a], '')''] at line 1 char 22.'
 - id: asme.debt.c7e6d73aa5f4
   input: 'ASME 11 DIV1:'
   expect:
