@@ -1,4 +1,18 @@
 ---
+- id: iec.debt.550105cfb38c
+  input: IEC 61000-4-2:2004+1:2009
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''AMD'', ''COR'', ''A''] at line 1 char 20.'
+- id: iec.debt.c928de23e025
+  input: IEC 61000-4-2:2004+A:2009
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 21.'
 - id: iec.debt.3f37b47520cc
   input: IECEE CAB-G01:2021-07
   expect:

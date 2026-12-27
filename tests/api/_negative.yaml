@@ -1,0 +1,21 @@
+---
+- id: api.neg.mpms.0001
+  input: API MPMS CH.
+  expect:
+    error:
+      code: unclassified
+- id: api.neg.mpms.0002
+  input: 'API MPMS CH.11.3.3.2:'
+  expect:
+    error:
+      code: unclassified
+- id: api.neg.publication.0001
+  input: API Recommended Practice
+  expect:
+    error:
+      code: unclassified
+- id: api.neg.std.0001
+  input: API STD 520, PART
+  expect:
+    error:
+      code: unclassified

@@ -1,0 +1,23 @@
+---
+- id: asme.debt.dc526b14ed5e
+  input: ASME 1 DIV
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', [\x30-\x39]] at line 1 char 11.'
+- id: asme.debt.98de36d1813c
+  input: ASME B31.1 (R2021) (R2022)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''+ Errata'', ''Including Errata''] at line 1 char 21.'
+- id: asme.debt.c7e6d73aa5f4
+  input: 'ASME 11 DIV1:'
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', ''20XX'', ''202X'', ''20'', [\x30-\x39]] at line 1 char
+    14.'
