@@ -100,23 +100,28 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: ad4b4216833b0b6b96fb15610de4b105e62d84f7
+  commit: 67ebce175e14b49c3814fb785e38c69805569cfd
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/sae/identifiers/pass/sae.txt
+  - reference-docs/asme/SUMMARY.txt
+  - reference-docs/asme/identifiers/pass/standard.txt
+  - tests/asme/_normalization.yaml
+  - tests/asme/standard.yaml
   - tests/provenance.yaml
-  - tests/sae/_normalization.yaml
-  - tests/sae/identifier.yaml
+  - reference-docs/asme/identifiers/fail/
+  - reference-docs/asme/identifiers/full/catalogue_wave2.txt
+  - tests/asme/_debt.yaml
+  - tests/asme/_negative.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 57
-  payloads: 465
-  cases: 130317
-  aliases: 11930
-  negatives: 529
+  payloads: 467
+  cases: 130544
+  aliases: 12113
+  negatives: 532
 payloads:
 - path: aami/_debt.yaml
   sha256: 946c477c15b7f107c855a822ce4b25639831186bd525e1d51c0b083b92820af5
@@ -256,12 +261,18 @@ payloads:
 - path: ashrae/standard.yaml
   sha256: e03c5fcc65deeacf570454ec96820c9524a87c824f4ec2ce18504c89fccbbc2e
   bytes: 87436
+- path: asme/_debt.yaml
+  sha256: c766a8140d97f49c24b0bcebee70bf0800cdb91952af6efb19209973fa6f1fcb
+  bytes: 796
+- path: asme/_negative.yaml
+  sha256: 3a8f01baa048a713294c985c9401a9e31bd5565570c81c8fb6a1b4727a14cc03
+  bytes: 310
 - path: asme/_normalization.yaml
-  sha256: f62076423aab8d313c7b9f0b935b669c99359dfa2fc0832eaa92a05c71c20548
-  bytes: 3069
+  sha256: 4f6b125d396169683f6908b7cc037cbcad2183b022db6e193716b5e5d47727fd
+  bytes: 14713
 - path: asme/standard.yaml
-  sha256: f8bc687243d6f99a2697066a260b9de402bb59334b601ba349b6c2370777aafc
-  bytes: 169729
+  sha256: 5286a695e0c7a06a9635872e9f19ee0f56fbd03214b3f791bd60a6385265a6c2
+  bytes: 240541
 - path: astm/_debt.yaml
   sha256: 29a8f0f9d891b7e737d95cfba59227802f2ecf016846ac2d09222ac3a90b3e51
   bytes: 990
