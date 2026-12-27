@@ -6077,6 +6077,42 @@
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
     ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.771b37bf5b90
+  input: BS ISO IEC 80079-34:2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAG_CRMI_CG'', ''ISOlutions'', ''SAG_ESG_CG'', ''MENA_STAR'',
+    ''SAG_SF_CG'', ''JSCTF-TF'', ''SAG_CRMI'', ''CCCC-TG'', ''COPOLCO'', ''COUNCIL'',
+    ''JTCG-TF'', ''SAG_Acc'', ''SAG_ESG'', ''SAG_MR'
+- id: bsi_pfs.debt.8db3dc7b22c3
+  input: BS EN IEC IEEE 60534-1:2016
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
+    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '',
+    ''/'', ''('', ''(all parts)''] at line 1 char 10.'
+- id: bsi_pfs.debt.25f36712a9ce
+  input: BS ISO IEC IEEE 70098-1:2016
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAG_CRMI_CG'', ''ISOlutions'', ''SAG_ESG_CG'', ''MENA_STAR'',
+    ''SAG_SF_CG'', ''JSCTF-TF'', ''SAG_CRMI'', ''CCCC-TG'', ''COPOLCO'', ''COUNCIL'',
+    ''JTCG-TF'', ''SAG_Acc'', ''SAG_ESG'', ''SAG_MR'
+- id: bsi_pfs.debt.36c8fb451850
+  input: BS ISO IEC IEEE CISPR 1:2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAG_CRMI_CG'', ''ISOlutions'', ''SAG_ESG_CG'', ''MENA_STAR'',
+    ''SAG_SF_CG'', ''JSCTF-TF'', ''SAG_CRMI'', ''CCCC-TG'', ''COPOLCO'', ''COUNCIL'',
+    ''JTCG-TF'', ''SAG_Acc'', ''SAG_ESG'', ''SAG_MR'
 - id: bsi_pfs.debt.ba8168a1406c
   input: BS A 109:2024
   expect:
