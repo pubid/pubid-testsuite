@@ -100,28 +100,38 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 67ebce175e14b49c3814fb785e38c69805569cfd
+  commit: ef91f76467229f1944ac3fed143882bc86c782b9
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/asme/SUMMARY.txt
-  - reference-docs/asme/identifiers/pass/standard.txt
-  - tests/asme/_normalization.yaml
-  - tests/asme/standard.yaml
+  - reference-docs/api/SUMMARY.txt
+  - reference-docs/api/identifiers/pass/bulletin.txt
+  - reference-docs/api/identifiers/pass/mpms.txt
+  - reference-docs/api/identifiers/pass/publication.txt
+  - reference-docs/api/identifiers/pass/recommended_practice.txt
+  - reference-docs/api/identifiers/pass/specification.txt
+  - reference-docs/api/identifiers/pass/standard.txt
+  - reference-docs/api/identifiers/pass/technical_report.txt
+  - tests/api/_normalization.yaml
+  - tests/api/bulletin.yaml
+  - tests/api/continuous_operations_standard.yaml
+  - tests/api/mpms.yaml
+  - tests/api/publication.yaml
+  - tests/api/recommended_practice.yaml
+  - tests/api/specification.yaml
+  - tests/api/standard.yaml
+  - tests/api/technical_report.yaml
+  - tests/api/typeless_standard.yaml
   - tests/provenance.yaml
-  - reference-docs/asme/identifiers/fail/
-  - reference-docs/asme/identifiers/full/catalogue_wave2.txt
-  - tests/asme/_debt.yaml
-  - tests/asme/_negative.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 57
-  payloads: 467
-  cases: 130544
-  aliases: 12113
-  negatives: 532
+  payloads: 469
+  cases: 130603
+  aliases: 12176
+  negatives: 536
 payloads:
 - path: aami/_debt.yaml
   sha256: 946c477c15b7f107c855a822ce4b25639831186bd525e1d51c0b083b92820af5
@@ -174,35 +184,41 @@ payloads:
 - path: ansi/standard.yaml
   sha256: eb3ab698238014348a2e86a139a820b195ef711780e89b6c9ea2fbbdc3159ebd
   bytes: 51561
+- path: api/_debt.yaml
+  sha256: 15e4884afab90783ed8971c9675c7e5e95c48213c8ccf96534fa7fa0a02f8616
+  bytes: 967
+- path: api/_negative.yaml
+  sha256: d40ae2218a62aa7411037fbb8edba72fd9d9e36918ea7c433acd61c4afce5e9c
+  bytes: 406
 - path: api/_normalization.yaml
-  sha256: e39ff747a7dfc04d5352343142217bf87915371f66f0d0b476a4bd92bfd74186
-  bytes: 154
+  sha256: 3a55d9b07018e148d87dab3e5ef83bdbe67b519db44c0d013aac1d3b3619812d
+  bytes: 3911
 - path: api/bulletin.yaml
-  sha256: 913e041761bfe01db2335761933a6f01654590387bd962088f55b14b13aaf357
-  bytes: 844
+  sha256: 44e01c0742a95625a6baed6d329a2913a565f135c616cb5ce674850cee4d0d66
+  bytes: 1630
 - path: api/continuous_operations_standard.yaml
-  sha256: 9912a8040e733aec85481c554d5ef8c24c0d9f7c411658e928674cc98a0a044b
+  sha256: 3cb7da5ac1042844ba51df890c53bd806be46b628fd414df3699956fdde6b2ab
   bytes: 679
 - path: api/mpms.yaml
-  sha256: ae81225a64707d29ad419d2c610228efb812ec748499d7a1ca2d4bfa8237922a
-  bytes: 5473
+  sha256: 0da49c3bb3ecd080cae7e6d0c18b7693d1429317fca2fe0cd86877036f420ff2
+  bytes: 14415
 - path: api/publication.yaml
-  sha256: 06a3bd0d1f56b517891631240fc3782c92f7d1585f9557bf001e21648ae56570
-  bytes: 1752
+  sha256: 36d4895444dfcd408b6a9fb655507ebf03906a87b531d7e6df00fb3e62785bd7
+  bytes: 2884
 - path: api/recommended_practice.yaml
-  sha256: f65b4bf4b38e8ce38f9ef6f33194624760fb4f6bf041d13886edf691af1ebe84
-  bytes: 10751
+  sha256: 9c5a7ff875623a6d67dd3943c456994473d70e2c63f699ddebab9c70b927cde6
+  bytes: 12430
 - path: api/specification.yaml
-  sha256: d0a0bc54fe031074ee1022ab9b816b8260047b3dbe2b1db7481c729d6532145d
-  bytes: 3835
+  sha256: 74de04d7e9f768cef37e78c023ea1d87d43e8107f8abebf8f0b1c53d48878b7c
+  bytes: 5440
 - path: api/standard.yaml
-  sha256: 0c245215dd2b1bb7e00fe3c300e94cec39a1fb7efe09355b68543f09b46d914d
-  bytes: 6614
+  sha256: bab02046ea58c707b1f4e16f99136e226a3809903f6a2688052faa3cff5a53dd
+  bytes: 9208
 - path: api/technical_report.yaml
-  sha256: 3a41f3f79eeeef3f6b66c1f5549198fcba608fbcc8b80a1e98d52c0d7d432d8a
-  bytes: 3482
+  sha256: 8ff75f039690ecd12c4740e93c819be0c4cc52d088a6956a468a8e21a8aadfcb
+  bytes: 3840
 - path: api/typeless_standard.yaml
-  sha256: e720128debf32ca84e5bd3a27fe0d7f0de72a921b785692406e6704c90780ede
+  sha256: e3b0918b6d0dde45d41bb79094d968bc4c5e4c315df901f3e2cea0b466fcabb4
   bytes: 1558
 - path: arxiv/_debt.yaml
   sha256: fb17618a67ec27d50b1f70be73b12cbeb89f62273777177ebb4f184359f528d1
