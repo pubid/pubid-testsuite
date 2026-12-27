@@ -100,22 +100,22 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 1dbf551575529a18d3b7622aa160c4a99b69d2f3
+  commit: cfbacfc02da537cd71f6c0be8ce60094cfc31ec5
   clean: false
   dirty_paths:
   - README.md
   - tests/provenance.yaml
-  - reference-docs/aami/
-  - tests/aami/
+  - reference-docs/ul/
+  - tests/ul/
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
-  flavors: 56
-  payloads: 458
-  cases: 130225
-  aliases: 11878
-  negatives: 521
+  flavors: 57
+  payloads: 463
+  cases: 130237
+  aliases: 11880
+  negatives: 525
 payloads:
 - path: aami/_debt.yaml
   sha256: 946c477c15b7f107c855a822ce4b25639831186bd525e1d51c0b083b92820af5
@@ -1263,6 +1263,18 @@ payloads:
 - path: tgpp/technical_specification.yaml
   sha256: 2114751c95d0be80d0032688e68bbd089a08963f85662eff868d9d54859cb7ad
   bytes: 5462
+- path: ul/_debt.yaml
+  sha256: 638848c78ef7602782529b4b743d4a58a6e0100d6e6dee325f9908c4edcf6ce2
+  bytes: 951
+- path: ul/_negative.yaml
+  sha256: b840e4be6cdd50bb580cc25221081c0a40905159b0814f0898927bf89841bd10
+  bytes: 369
+- path: ul/_normalization.yaml
+  sha256: c4a5f57c748eb0a1dcde40a4e89393026c9cbeefd83af49596a3c7fa837fc63c
+  bytes: 86
+- path: ul/standard.yaml
+  sha256: 0e197478b1265dbb675a8527c15907bade5c9573775fe55c68bf2a90785becaa
+  bytes: 2290
 - path: un/_negative.yaml
   sha256: cdc4f70c96b63573f51c24431364cffa981b46b846926f7197aac2e2d7c99c8f
   bytes: 450
@@ -1478,6 +1490,9 @@ curated:
   sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   bytes: 59
 - path: tgpp/_status.yaml
+  sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  bytes: 59
+- path: ul/_status.yaml
   sha256: da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   bytes: 59
 - path: un/_status.yaml

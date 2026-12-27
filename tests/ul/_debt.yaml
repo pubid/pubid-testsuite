@@ -1,0 +1,29 @@
+---
+- id: ul.debt.6138f40c9673
+  input: UL
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', [\x30-\x39]] at line 1 char 3.'
+- id: ul.debt.815465e8c2f3
+  input: 'UL 62368-1:'
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 12.'
+- id: ul.debt.b25f0e07f030
+  input: UL 62368-
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''19'', ''20'', [\x30-\x39]] at line 1 char 10.'
+- id: ul.debt.9f95c3aecb18
+  input: UL 62368-1:20
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 14.'
