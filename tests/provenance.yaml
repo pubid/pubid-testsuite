@@ -8,11 +8,11 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 5d291d7c1ecd690e9801b68010a0251d5582dfa3
+  commit: 7ce093d579cdde727dd6dfac9884afa9733eaabb
   clean: true
   dirty_paths: []
-  parsanol_version: 1.8.22.0
-  lutaml_version: 0.12.48
+  parsanol_version: 1.8.26.0
+  lutaml_version: 0.12.53
   grammar:
     commit: cefb24136c4dae589cf01750ba34bfb9fc7e9978
     artifact_sha256:
@@ -100,31 +100,16 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 1dbf551575529a18d3b7622aa160c4a99b69d2f3
+  commit: 301049e2fa83f3218536a50fdd2361cfef816724
   clean: false
   dirty_paths:
-  - README.md
-  - reference-docs/amca/SUMMARY.txt
-  - reference-docs/amca/identifiers/fail/unknown.txt
-  - reference-docs/amca/identifiers/full/standard.txt
-  - reference-docs/amca/identifiers/pass/standard.txt
-  - reference-docs/api/SUMMARY.txt
-  - reference-docs/api/identifiers/pass/bulletin.txt
-  - reference-docs/api/identifiers/pass/mpms.txt
-  - reference-docs/api/identifiers/pass/publication.txt
-  - reference-docs/api/identifiers/pass/recommended_practice.txt
-  - reference-docs/api/identifiers/pass/specification.txt
-  - reference-docs/api/identifiers/pass/standard.txt
-  - reference-docs/api/identifiers/pass/technical_report.txt
-  - reference-docs/asme/SUMMARY.txt
-  - reference-docs/asme/identifiers/pass/standard.txt
-  - reference-docs/astm/SUMMARY.txt
-  - reference-docs/astm/identifiers/pass/iso_dual_published.txt
-  - reference-docs/astm/identifiers/pass/standard.txt
-  - reference-docs/bsi/SUMMARY.txt
-  - reference-docs/bsi/identifiers/fail/unknown.txt
+  - tests/api/publication.yaml
+  - tests/api/technical_report.yaml
+  - tests/asme/_debt.yaml
+  - tests/asme/standard.yaml
+  - tests/provenance.yaml
 ruby:
-  version: 3.4.8
+  version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 57
@@ -203,8 +188,8 @@ payloads:
   sha256: 0da49c3bb3ecd080cae7e6d0c18b7693d1429317fca2fe0cd86877036f420ff2
   bytes: 14415
 - path: api/publication.yaml
-  sha256: 36d4895444dfcd408b6a9fb655507ebf03906a87b531d7e6df00fb3e62785bd7
-  bytes: 2884
+  sha256: 12724368d29436a7fc7b6b8ee8b6e8fafea7907197d1f173ac620ebef9d97e8e
+  bytes: 2860
 - path: api/recommended_practice.yaml
   sha256: 9c5a7ff875623a6d67dd3943c456994473d70e2c63f699ddebab9c70b927cde6
   bytes: 12430
@@ -215,8 +200,8 @@ payloads:
   sha256: bab02046ea58c707b1f4e16f99136e226a3809903f6a2688052faa3cff5a53dd
   bytes: 9208
 - path: api/technical_report.yaml
-  sha256: 8ff75f039690ecd12c4740e93c819be0c4cc52d088a6956a468a8e21a8aadfcb
-  bytes: 3840
+  sha256: a0f06ced42def9d0799e97c02a2bfa3d09088522ee3f54c7ecedf6e0b4d69a54
+  bytes: 3828
 - path: api/typeless_standard.yaml
   sha256: e3b0918b6d0dde45d41bb79094d968bc4c5e4c315df901f3e2cea0b466fcabb4
   bytes: 1558
@@ -278,8 +263,8 @@ payloads:
   sha256: e03c5fcc65deeacf570454ec96820c9524a87c824f4ec2ce18504c89fccbbc2e
   bytes: 87436
 - path: asme/_debt.yaml
-  sha256: c766a8140d97f49c24b0bcebee70bf0800cdb91952af6efb19209973fa6f1fcb
-  bytes: 796
+  sha256: edab738ec95cfd24f0db23e55e3c99a3c3eb3d83e90214c010f643d535ecc9ab
+  bytes: 780
 - path: asme/_negative.yaml
   sha256: 3a8f01baa048a713294c985c9401a9e31bd5565570c81c8fb6a1b4727a14cc03
   bytes: 310
@@ -287,8 +272,8 @@ payloads:
   sha256: 4f6b125d396169683f6908b7cc037cbcad2183b022db6e193716b5e5d47727fd
   bytes: 14713
 - path: asme/standard.yaml
-  sha256: 5286a695e0c7a06a9635872e9f19ee0f56fbd03214b3f791bd60a6385265a6c2
-  bytes: 240541
+  sha256: 437a1cff77a9f3451f92be43f4e5992f8eedcdae4773ca3360522b87854e1b82
+  bytes: 240531
 - path: astm/_debt.yaml
   sha256: 29a8f0f9d891b7e737d95cfba59227802f2ecf016846ac2d09222ac3a90b3e51
   bytes: 990
