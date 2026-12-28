@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 7ce093d579cdde727dd6dfac9884afa9733eaabb
+  commit: 725f665aff151f9d01ee652048d13a0f29a7dd0c
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.26.0
@@ -100,13 +100,16 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 301049e2fa83f3218536a50fdd2361cfef816724
+  commit: 75414e6a523129c0575d52148a5089172e85df25
   clean: false
   dirty_paths:
-  - tests/api/publication.yaml
-  - tests/api/technical_report.yaml
-  - tests/asme/_debt.yaml
-  - tests/asme/standard.yaml
+  - reference-docs/ieee/SUMMARY.txt
+  - reference-docs/ieee/identifiers/pass/adopted_standard.txt
+  - reference-docs/ieee/identifiers/pass/corrigendum.txt
+  - reference-docs/ieee/identifiers/pass/project_draft_identifier.txt
+  - tests/ieee/_normalization.yaml
+  - tests/ieee/adopted_standard.yaml
+  - tests/ieee/project_draft_identifier.yaml
   - tests/provenance.yaml
 ruby:
   version: 4.0.7
@@ -115,7 +118,7 @@ counts:
   flavors: 57
   payloads: 470
   cases: 130626
-  aliases: 12187
+  aliases: 12184
   negatives: 541
 payloads:
 - path: aami/_debt.yaml
@@ -890,11 +893,11 @@ payloads:
   sha256: fafff0df03c9bc6ebf66ec624d5cc8356282f37840bf8b85ba252e1a5ac6ad6b
   bytes: 7363
 - path: ieee/_normalization.yaml
-  sha256: db375d9d2cd74092500188f85c62698984f0bc6e49533a8065136a80d0a60fce
-  bytes: 778091
+  sha256: a3d9f07566e6d2b7934ed795643661833c77fcaabeb7a2387994624d477be626
+  bytes: 778083
 - path: ieee/adopted_standard.yaml
-  sha256: 84f97ec55f7f70c05d9ca846af337696d615724bef06ff2088c6497b60aa9160
-  bytes: 45615
+  sha256: 673b8572a48efa7d4a8ee223c92c20429987c7548d90f6bfdcec68e9d68cbcd9
+  bytes: 45403
 - path: ieee/aiee.yaml
   sha256: 850ececc25ce18e1584705e12e778660b7227a6eba511523f0bdf83cfe75b320
   bytes: 45884
@@ -944,8 +947,8 @@ payloads:
   sha256: f23997e5eb0ffd6a1d26d1450ed43775306c007af149c912989b5a5f92d2b10d
   bytes: 678
 - path: ieee/project_draft_identifier.yaml
-  sha256: ccf16aa549dab750a9a3f551ff425c950e5183f90b05463aefcafc8736027073
-  bytes: 1133179
+  sha256: f883a72c83d0cf49b8d3b8b3ecb2d33024cf35319988d86350d9916f3ed9ae03
+  bytes: 1133108
 - path: ieee/si_standard.yaml
   sha256: cacab39589cc509ab67d7c087f095f9b170f69992dba79ac7445ea5c60a4e3a8
   bytes: 3286
