@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 24a91ee3696b4a619fc92e703a6a7a23e9185265
+  commit: 955cfc439a2411bbbba9a6786c66d9321287dcf5
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.33.0
@@ -100,22 +100,36 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: d2aef4d665619b0f73afefac32f76a51d713f032
+  commit: 95e0c7efcb037007050db752c02d909b3578abdf
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/ansi/SUMMARY.txt
-  - reference-docs/ansi/identifiers/full/international_standard.txt
-  - reference-docs/ansi/identifiers/pass/standard.txt
-  - tests/ansi/standard.yaml
-  - tests/provenance.yaml
+  - reference-docs/iso/SUMMARY.txt
+  - reference-docs/iso/identifiers/full/complete.txt
+  - reference-docs/iso/identifiers/pass/amendment.txt
+  - reference-docs/iso/identifiers/pass/corrigendum.txt
+  - reference-docs/iso/identifiers/pass/international_standard.txt
+  - reference-docs/iso/identifiers/pass/technical_report.txt
+  - reference-docs/iso/identifiers/pass/technical_specification.txt
+  - tests/iso/amendment.yaml
+  - tests/iso/bundled_identifier.yaml
+  - tests/iso/consolidated_identifier.yaml
+  - tests/iso/corrigendum.yaml
+  - tests/iso/data.yaml
+  - tests/iso/directives.yaml
+  - tests/iso/directives_supplement.yaml
+  - tests/iso/guide.yaml
+  - tests/iso/international_standard.yaml
+  - tests/iso/international_standardized_profile.yaml
+  - tests/iso/international_workshop_agreement.yaml
+  - tests/iso/pas.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 57
   payloads: 472
-  cases: 130675
+  cases: 131175
   aliases: 12197
   negatives: 557
 payloads:
@@ -1008,58 +1022,58 @@ payloads:
   sha256: 84b576557bf6b86345e551fc312ad1fb6be5de90c5bdc4cf914dbd71e196c9f0
   bytes: 11667
 - path: iso/amendment.yaml
-  sha256: bcaab3b1240659238dcddf9690fb79e25f5a59cc87d42fda31dc19f535ebf885
-  bytes: 104725
+  sha256: 7067b7e45bb3543babd30ab7d90686a101f6be61104318971038846621d2aab8
+  bytes: 117284
 - path: iso/bundled_identifier.yaml
-  sha256: '09fa75b36625491a4d64222cc5cb34fa10b250245c6d0acd86695e67b28779a1'
+  sha256: 207e98c0919088353b56ec3811211fc388f71cd01301aefb75a233f6179875dc
   bytes: 968
 - path: iso/consolidated_identifier.yaml
-  sha256: fd9738b89bb721576c6265058babd6be617c4bf2108c02569f4548f0f40dcc69
+  sha256: 1c6dc2be8a13f060015a8604d93e28ccf49b041f73acc463206ccc2b1d5f6544
   bytes: 3776
 - path: iso/corrigendum.yaml
-  sha256: d2375bad18b081e0f530b73b42cd2c21e09b2d8eb03cfdbe11d81b217a4e70f5
-  bytes: 46571
+  sha256: 64c95b9a7cb584efd04fa27feb72e02ae5811293ea2e62b99c4ee7df9bbaae66
+  bytes: 57246
 - path: iso/data.yaml
-  sha256: 35be461d53197750206c91703af499ed2a57858e1a537f1486af6d532ab0c4c1
+  sha256: b4f2b8c76915e798519f5dff68b8337ca1aa0cd8b496296de8637e025e2537fc
   bytes: 1285
 - path: iso/directives.yaml
-  sha256: 0305cf291deb4f63ed993ad258ebfb953de5f72526c23112ecb777c5b2fd8ea2
+  sha256: 784999df40e369ff8186ad8b36e0bc6a7a3b81ae11fb94ee535314381a6309f8
   bytes: 2763
 - path: iso/directives_supplement.yaml
-  sha256: a4b8e71c008f133692dac4b63ade53c741e706fbe80ca10d46553c4ccebaf216
+  sha256: 070bb060ada692f8f6648c9c7bf4e3fd1c117ce01cee377868ce80014eb086d7
   bytes: 3182
 - path: iso/guide.yaml
-  sha256: a8193a3ec78e5ee815f1d7497d7304b59bed6d0975d77c746517461279ed8d7e
+  sha256: 1f0fb8d3104a3e290dc24e0b75aeb03a2d45d5076b165846b781cffbee47508a
   bytes: 7464
 - path: iso/international_standard.yaml
-  sha256: 837473cf6861b0085de5a560c5ad0759ee4759a27553051685539941a3d65c67
-  bytes: 1528935
+  sha256: 52ec571c406085a441f560a0f2b5ebb46899f19678b8c8866af907c5f3376af6
+  bytes: 1638392
 - path: iso/international_standardized_profile.yaml
-  sha256: 94c76f016f5a6b2194cc7ad6ec18b2e2d59bdedc5e959af4625b03b047ca6ddc
+  sha256: 6e7b47bcc58d1ffd207051fee9c88cadbd5c9fdd4353a02adc537a32a19a2918
   bytes: 3942
 - path: iso/international_workshop_agreement.yaml
-  sha256: ff658d9bbfb307199ecdd9c3194e5da7e365b02f9047e39d5eb8aa95d290828f
+  sha256: 317f89479bdd1b06b15070c3f176a133f298f5645ed59b10ea5d8ce0644c9731
   bytes: 4966
 - path: iso/pas.yaml
-  sha256: 8ec294bba89c143755a45588454950620e05ad08988fe9981763dc5280245642
+  sha256: ffdc0bb440744405bf82018cd7f8cb504e2184983bb0d8b5d59e9e735acc30f8
   bytes: 10114
 - path: iso/recommendation.yaml
-  sha256: 7af94512455bead7419aa43bb468b2fc13496cf3a716e502e26a0d09df7cf3f4
+  sha256: b2224fcd70b09a153728222418ef0860697bd1b53ad0f02a865f7ae614c5ba5f
   bytes: 8935
 - path: iso/supplement.yaml
-  sha256: a113e948609062b536268e1d23e1a78d6ff30c7404f441c80fad67c1909b0039
+  sha256: b0331490af6b696fe9a40e27e6032f5d165eb3b264a5a9d969d9cc759e974b93
   bytes: 478
 - path: iso/tc_document.yaml
-  sha256: 829151516091f778b9602e42f7e739a3bc2bb84f481b6d5c77115e4eb6f3fee7
+  sha256: 9ea8ae76463be87f211d1717d1f2a202bae0e21f196fec22090930a8b242f809
   bytes: 1925
 - path: iso/technical_report.yaml
-  sha256: 817c261c6a23e5237fc8ba7f8b5064e3ac23f331b8a4a4106191b6e7acc1b553
-  bytes: 62454
+  sha256: b0b1164247ef89ef5ab7da0965d6729f156650ee3b6ff749abab8358764b90df
+  bytes: 63612
 - path: iso/technical_specification.yaml
-  sha256: 6c5f4ea248aea7f2f54ae5fe5488ab663cc19cd9f81eb0b4a581236b8e21b75e
-  bytes: 66183
+  sha256: 6fa53c584c5808c234003417b58623719051380e2a0582fae4b8d08e3f3f22d2
+  bytes: 67417
 - path: iso/technology_trends_assessments.yaml
-  sha256: feaf1888cdfe02d4917695fffbebb59bc9772b57280046a81aaf0344670fece1
+  sha256: e133ff0e3a142e972c576dc2ca641ec60b6431f8e6f2bcca04696b97d9afaa3c
   bytes: 2244
 - path: itu/_normalization.yaml
   sha256: 144c78d636cb4406ba9d0f0bfcf5f7b4052ee4a3fbebc42ee37fb4b18a0cba23
