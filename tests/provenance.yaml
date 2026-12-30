@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: d7ce1b48f8ff15b820b1e31a02b9677d6c22435a
+  commit: 2d5e89607a342ab5f0130fa31a69cb99211cbcab
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.33.0
@@ -100,29 +100,9 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 46490b9fc8ceb8ac06d627d668b6acd34b805b8f
-  clean: false
-  dirty_paths:
-  - README.md
-  - reference-docs/ieee/SUMMARY.txt
-  - reference-docs/ieee/identifiers/full/complete_dataset.txt
-  - reference-docs/ieee/identifiers/pass/corrigendum.txt
-  - reference-docs/ieee/identifiers/pass/iec_ieee_copublished.txt
-  - reference-docs/ieee/identifiers/pass/joint_development.txt
-  - reference-docs/ieee/identifiers/pass/project_draft_identifier.txt
-  - reference-docs/ieee/identifiers/pass/standard.txt
-  - tests/ieee/_normalization.yaml
-  - tests/ieee/adopted_standard.yaml
-  - tests/ieee/amendment.yaml
-  - tests/ieee/conformance_identifier.yaml
-  - tests/ieee/corrigendum.yaml
-  - tests/ieee/csa_dual_published.yaml
-  - tests/ieee/dual_published.yaml
-  - tests/ieee/iec_ieee_copublished.yaml
-  - tests/ieee/interpretation_identifier.yaml
-  - tests/ieee/joint_development.yaml
-  - tests/ieee/multi_numbered_identifier.yaml
-  - tests/ieee/nesc_edition.yaml
+  commit: 39aeab696cee1a997552cda817877a089cc3709e
+  clean: true
+  dirty_paths: []
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
