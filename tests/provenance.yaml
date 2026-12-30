@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: ab6db3b7ee3afdc3eec7f88ae691a4fa67460402
+  commit: f2bb286ef060bc4b95e3cafb9938c54b04df3946
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.33.0
@@ -100,34 +100,24 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: ab3c0b5eca556ff87e9b0e7aaab6ee26cd5e1043
+  commit: ef4492bbf0bf1c490e4f0347bfa9f671fea1d75f
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/itu/identifiers/pass/handbook.txt
-  - reference-docs/itu/identifiers/pass/question.txt
-  - tests/itu/addendum.yaml
-  - tests/itu/amendment.yaml
-  - tests/itu/annex_of_recommendation.yaml
-  - tests/itu/appendix_of_recommendation.yaml
-  - tests/itu/combined_identifier.yaml
-  - tests/itu/corrigendum.yaml
-  - tests/itu/errata.yaml
-  - tests/itu/handbook.yaml
-  - tests/itu/question.yaml
-  - tests/itu/radio_regulations.yaml
-  - tests/itu/recommendation.yaml
-  - tests/itu/report.yaml
-  - tests/itu/resolution.yaml
-  - tests/itu/supplement.yaml
+  - reference-docs/wmo/SUMMARY.txt
+  - reference-docs/wmo/identifiers/full/identifiers.txt
+  - reference-docs/wmo/identifiers/pass/publication.txt
   - tests/provenance.yaml
+  - tests/wmo/annex.yaml
+  - tests/wmo/publication.yaml
+  - tests/wmo/standard.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 57
   payloads: 472
-  cases: 131675
+  cases: 132175
   aliases: 12197
   negatives: 557
 payloads:
@@ -1365,13 +1355,13 @@ payloads:
   sha256: 805d48bc32fefbc8e31db351005dcc2b037b406497a70ad4b9f5736b06e6f22f
   bytes: 1161
 - path: wmo/annex.yaml
-  sha256: e591599cfc83d8ae5cc52f51bd3818dc45bb7e7261645012b511cb88f70c0839
+  sha256: a366fbb0c0fb2e2d3dff0c16924dcc6f945aca778a19e51d965ef8182f759cc0
   bytes: 343
 - path: wmo/publication.yaml
-  sha256: dbdc03c1007ce93e0ed95089b640e07f818928459c9d0b6456c8d2e6f1925124
-  bytes: 7824
+  sha256: ec410ce3ed945571e138f0c94cfab5974ae3b80398bfd9e639602f986ad17173
+  bytes: 108517
 - path: wmo/standard.yaml
-  sha256: 95d2a85f1b27a06926d8fcd95b49407bac4bb0be4af0c8f964a3d711e10b3362
+  sha256: 2df6bde2846f03042eb5cf3a17a429a88a0178282258b78a072abf2a4875ed7a
   bytes: 1606
 - path: xsf/xep.yaml
   sha256: 98714413184a63862f42e1640302654f7af65be9df4a43519e60fb9d37b11ca8
