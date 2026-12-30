@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 17510fc8538a7438accccbcff0aafba0ccb2e657
+  commit: 654f6e20977c050eb6a0b1f74eceb02dcb49d2a1
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.36.0
@@ -100,25 +100,9 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: dcbaf21d0f989632e23bacca4b2ccb3e3668bfbd
-  clean: false
-  dirty_paths:
-  - README.md
-  - tests/bsi_pfs/_debt.yaml
-  - tests/bsi_pfs/adopted_european_norm.yaml
-  - tests/bsi_pfs/adopted_international_standard.yaml
-  - tests/bsi_pfs/amendment.yaml
-  - tests/bsi_pfs/british_standard.yaml
-  - tests/bsi_pfs/consolidated_identifier.yaml
-  - tests/bsi_pfs/draft_document.yaml
-  - tests/bsi_pfs/publicly_available_specification.yaml
-  - tests/bsi_pfs/published_document.yaml
-  - tests/bsi_pfs/technical_specification.yaml
-  - tests/provenance.yaml
-  - tests/bsi_pfs/addendum_document.yaml
-  - tests/bsi_pfs/flex.yaml
-  - tests/bsi_pfs/index.yaml
-  - tests/bsi_pfs/test_method.yaml
+  commit: 56af87e4fc5d6926bf1ecd0e397bb34186c504bd
+  clean: true
+  dirty_paths: []
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
