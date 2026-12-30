@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: 67bc74fd4253de0785fbac205f51bcc495fbd3f0
+  commit: 24a91ee3696b4a619fc92e703a6a7a23e9185265
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.33.0
@@ -100,36 +100,22 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: 41f94112344758162697465d138c7ae348290574
+  commit: d2aef4d665619b0f73afefac32f76a51d713f032
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/asme/SUMMARY.txt
-  - reference-docs/asme/identifiers/fail/standard.txt
-  - reference-docs/asme/identifiers/pass/standard.txt
-  - reference-docs/bsi/SUMMARY.txt
-  - reference-docs/bsi/identifiers/fail/unknown.txt
-  - reference-docs/bsi/identifiers/full/national_annex.txt
-  - reference-docs/bsi_pfs/SUMMARY.txt
-  - reference-docs/bsi_pfs/identifiers/fail/unknown.txt
-  - reference-docs/bsi_pfs/identifiers/full/national_annex.txt
-  - reference-docs/cen_cenelec/SUMMARY.txt
-  - reference-docs/cen_cenelec/identifiers/full/cen.txt
-  - reference-docs/cen_cenelec/identifiers/pass/adopted_european_norm.txt
-  - reference-docs/cen_pfs/SUMMARY.txt
-  - reference-docs/cen_pfs/identifiers/full/cen.txt
-  - reference-docs/cen_pfs/identifiers/pass/adopted_european_norm.txt
-  - reference-docs/ieee/SUMMARY.txt
-  - reference-docs/ieee/identifiers/pass/adopted_standard.txt
-  - reference-docs/ieee/identifiers/pass/corrigendum.txt
-  - reference-docs/iso/SUMMARY.txt
+  - reference-docs/ansi/SUMMARY.txt
+  - reference-docs/ansi/identifiers/full/international_standard.txt
+  - reference-docs/ansi/identifiers/pass/standard.txt
+  - tests/ansi/standard.yaml
+  - tests/provenance.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 57
   payloads: 472
-  cases: 130663
+  cases: 130675
   aliases: 12197
   negatives: 557
 payloads:
@@ -182,8 +168,8 @@ payloads:
   sha256: c6beabc16208817c2ae7e6d593d0a47a8aae54f1879f1eb80c122d80ca9221a5
   bytes: 7615
 - path: ansi/standard.yaml
-  sha256: eb3ab698238014348a2e86a139a820b195ef711780e89b6c9ea2fbbdc3159ebd
-  bytes: 51561
+  sha256: c103c37c39834dfa5607f95a10d966cb4d5ec04df13620b878eb4428f9d6e1e7
+  bytes: 54894
 - path: api/_debt.yaml
   sha256: 15e4884afab90783ed8971c9675c7e5e95c48213c8ccf96534fa7fa0a02f8616
   bytes: 967
