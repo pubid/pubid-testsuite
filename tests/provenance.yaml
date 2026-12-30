@@ -8,7 +8,7 @@ generator:
   exporter_sha256: d69f15521f0131fb8422460159d079f3c0d7c7c6e5ab5afabe5167fdc5de7b21
 oracle:
   gem: pubid
-  commit: f2bb286ef060bc4b95e3cafb9938c54b04df3946
+  commit: d7ce1b48f8ff15b820b1e31a02b9677d6c22435a
   clean: true
   dirty_paths: []
   parsanol_version: 1.8.33.0
@@ -100,25 +100,37 @@ oracle:
       wmo_units: 4bf902b5b39a705030887014ef5188c8a928415b1bd779bfa0be6d1474ba466b
       xsf: b97d3fae6aebef1996c0e98c30d696ad7d6dabc5be9a8f6c9036bd8289e7aaf3
 repository:
-  commit: ef4492bbf0bf1c490e4f0347bfa9f671fea1d75f
+  commit: 46490b9fc8ceb8ac06d627d668b6acd34b805b8f
   clean: false
   dirty_paths:
   - README.md
-  - reference-docs/wmo/SUMMARY.txt
-  - reference-docs/wmo/identifiers/full/identifiers.txt
-  - reference-docs/wmo/identifiers/pass/publication.txt
-  - tests/provenance.yaml
-  - tests/wmo/annex.yaml
-  - tests/wmo/publication.yaml
-  - tests/wmo/standard.yaml
+  - reference-docs/ieee/SUMMARY.txt
+  - reference-docs/ieee/identifiers/full/complete_dataset.txt
+  - reference-docs/ieee/identifiers/pass/corrigendum.txt
+  - reference-docs/ieee/identifiers/pass/iec_ieee_copublished.txt
+  - reference-docs/ieee/identifiers/pass/joint_development.txt
+  - reference-docs/ieee/identifiers/pass/project_draft_identifier.txt
+  - reference-docs/ieee/identifiers/pass/standard.txt
+  - tests/ieee/_normalization.yaml
+  - tests/ieee/adopted_standard.yaml
+  - tests/ieee/amendment.yaml
+  - tests/ieee/conformance_identifier.yaml
+  - tests/ieee/corrigendum.yaml
+  - tests/ieee/csa_dual_published.yaml
+  - tests/ieee/dual_published.yaml
+  - tests/ieee/iec_ieee_copublished.yaml
+  - tests/ieee/interpretation_identifier.yaml
+  - tests/ieee/joint_development.yaml
+  - tests/ieee/multi_numbered_identifier.yaml
+  - tests/ieee/nesc_edition.yaml
 ruby:
   version: 4.0.7
   platform: arm64-darwin23
 counts:
   flavors: 57
   payloads: 472
-  cases: 132175
-  aliases: 12197
+  cases: 132537
+  aliases: 12336
   negatives: 557
 payloads:
 - path: aami/_debt.yaml
@@ -893,68 +905,68 @@ payloads:
   sha256: fafff0df03c9bc6ebf66ec624d5cc8356282f37840bf8b85ba252e1a5ac6ad6b
   bytes: 7363
 - path: ieee/_normalization.yaml
-  sha256: 7ec4e550d12fd109cd63b9a322c56824ceacdbc7c85f77e1abdaa2e4c112e2b2
-  bytes: 778097
+  sha256: ce25e335757892b2889761e7e14681dd5dc15009167573201deff1002cdf7b90
+  bytes: 789526
 - path: ieee/adopted_standard.yaml
-  sha256: fdb0a97dade196cce9022ab04e5de9ed621e8062b3569673559c4b60695740d3
+  sha256: baa55d7e9ebfa2a9547aad0ca52959c10e617f9fae3d1ecdde0b3e92c47e1d7d
   bytes: 43865
 - path: ieee/aiee.yaml
   sha256: 850ececc25ce18e1584705e12e778660b7227a6eba511523f0bdf83cfe75b320
   bytes: 45884
 - path: ieee/amendment.yaml
-  sha256: a4069046d19ad39206044f68a510322236b06c55373e946e2e416e1ad573c98c
+  sha256: 48e16b17f44980358f871d7f187151adcbbe4f7d698cf2cbdc80919a39d23e8a
   bytes: 25711
 - path: ieee/conformance_identifier.yaml
-  sha256: b8b2a201b8c71cbdb8137f76292fd476bb191bebe661ed44349b11f5b5be222e
+  sha256: 934e05747575ccd8bd1b0f8658e552062fe1c4e982e7de70f5cc35de51566105
   bytes: 2972
 - path: ieee/corrigendum.yaml
-  sha256: a4fd3206e01e65a308080ab5e9320fd9b7bd14531488414cd04754b38670c8d4
-  bytes: 120698
+  sha256: 7c0979970ccea1e0755d712457ebeb6057f15e30cf3e7dfb146b5490dc39b894
+  bytes: 123184
 - path: ieee/csa_dual_published.yaml
-  sha256: 639707eb717e2b179d01899b8dc771f70c1e7668d0a45e6a009f5933160e456f
+  sha256: 3105f828daf8fb924956fa626a6ec6df96469229126dbe407facbe9070514e7d
   bytes: 1768
 - path: ieee/dual_published.yaml
-  sha256: 202aa85abce13db6e9cdaca08a03d1230c35d55794440abab4c7e4a247e24591
+  sha256: 97b67eb0154d944d49c075fadbe4d14762b4fbc133eafb3a26764e30dc58d5fe
   bytes: 19121
 - path: ieee/iec_ieee_copublished.yaml
-  sha256: 05aa9a3685d3c93410fcebf01c2e18eeddee564814dda6ad101a4daae43f3d71
-  bytes: 17059
+  sha256: ac854df18bc1fa6f6a30f962bcc1fd8342d4f17eba8cd4b57506a0a081419647
+  bytes: 38452
 - path: ieee/interpretation_identifier.yaml
-  sha256: 798806ea52497499eba619889c7cb45f7392bb187419020cc2cfdb1ae255d4d8
+  sha256: 9eb506a2ac65d19e3d3611da72f404a931c72c37786295519285b92779f71976
   bytes: 1834
 - path: ieee/ire.yaml
   sha256: 5b214f2ca0fe688fa24e8199946dbd176bfb8556575bc08fbf40fd138a5ac287
   bytes: 222
 - path: ieee/joint_development.yaml
-  sha256: c3caa2bea47e1eb10a583aaf51ca805c3562a3900e199cd499a4ee237d294579
-  bytes: 133124
+  sha256: dd7a0d77a826253db86f23a61a62d9a3afe102d67c74305e9f777541f025b1c4
+  bytes: 151456
 - path: ieee/multi_numbered_identifier.yaml
-  sha256: eed3168c4c7dc4ef2ac99c6769428550603329370d2329c0085f1cd24e4ab78d
+  sha256: 463f48e274e94fe9164325a5c20e03ea8be3f03f2c3ce87f8fc44ddfbde22a6b
   bytes: 471
 - path: ieee/nesc_edition.yaml
-  sha256: dc1720b0d5d5c4043322a7a5ef81e959190c9ec95df8b0cea3f13d00149c63d0
+  sha256: eb5461f7ab304adf04158891dafc283e3c59cfc6b039835ccf2acb15d72c0b88
   bytes: 337
 - path: ieee/nesc_handbook.yaml
-  sha256: 449bd500fe4583c3673e5448f03f3fe00f7a89da765a157c316677c0484dfc06
+  sha256: 2cb5f8c641333053400e509dd0fe7bdf3618155de8fd1d869b29c05dc39c6dba
   bytes: 1065
 - path: ieee/nesc_preprint.yaml
-  sha256: '08480e6b299af58961ed1a87fa7ba153f71959f47004738c26dbef67955806f8'
+  sha256: bd321cd8bcc31d933cb3a6c3ba4e926dbc79f7ca3f48bd4b5b52ccb413a8ef08
   bytes: 1697
 - path: ieee/nesc_redline.yaml
   sha256: 34da306bdc68ced053cc691d6b7fb01c451116100edcc71707331970944fa7a3
   bytes: 346
 - path: ieee/nesc_standard.yaml
-  sha256: f23997e5eb0ffd6a1d26d1450ed43775306c007af149c912989b5a5f92d2b10d
+  sha256: 17503a2ab986463817ee4bb1df408ab5fe7b7bfecaeb2debc5ea77302e6d048c
   bytes: 678
 - path: ieee/project_draft_identifier.yaml
-  sha256: f883a72c83d0cf49b8d3b8b3ecb2d33024cf35319988d86350d9916f3ed9ae03
-  bytes: 1133108
+  sha256: 414d029a74d8a474b57f6486f9542cf14041ae3e1989a2e14bc42d14f9e7a99d
+  bytes: 1146436
 - path: ieee/si_standard.yaml
-  sha256: cacab39589cc509ab67d7c087f095f9b170f69992dba79ac7445ea5c60a4e3a8
+  sha256: df4aa6c7dd2fc97bf03e935f26d1e1f84da74f08c3f0c76fab188f7d142c8775
   bytes: 3286
 - path: ieee/standard.yaml
-  sha256: a518f95a0575539010a4f71fe9119c68a6f8f2f9c1b10d5a3a7ecaded41cc051
-  bytes: 1941041
+  sha256: ffe198c307c03a32107c7c4560f418e154dac5492c4cbd2577f9dd6113b94a38
+  bytes: 2015364
 - path: ietf/bcp.yaml
   sha256: 5550f54365fa3abe45c266d956fc5c0bc239fb1e652ca3abc845ea1d8d5bf764
   bytes: 36048
