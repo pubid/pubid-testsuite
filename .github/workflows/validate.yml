@@ -25,7 +25,7 @@ jobs:
           autocrlf: false
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4"
+          ruby-version: "4.1"
       # No gems: the validators and provenance generator are gem-free and
       # must keep passing with plain ruby, before bundle install.
       # PUBID_GEM_PATH points at the pubid gem's spec/fixtures so validate.rb
