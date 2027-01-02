@@ -87,6 +87,10 @@ jobs:
             "(main @ $(git rev-parse --short origin/main))"
       - uses: ruby/setup-ruby@v1
         with:
+          # Pinned to the classification engine's toolchain: parsanol
+          # 1.5.1.0's platform gems declare ruby < 4.1.dev and the source
+          # build fails against Ruby 4.1 headers. Move this job to 4.1
+          # with the engine pin bump (and re-verify the triage verdicts).
           ruby-version: "3.4"
       # the classification engine, at the pin telemetry-triage.rb uses
       # (PubidTests::Flywheel::Triage::DEFAULT_PARSANOL_VERSION)
