@@ -2,21 +2,22 @@
   "schema": "pubid-testsuite/flywheel-state/1",
   "source": "relaton-data-iso",
   "kind": "relaton_data",
-  "last_commit": "6cc5423960cd47d4a479db5b5416405b9fc359fd",
+  "last_commit": "aedb881e83893a5a8b8f7385e401489013acddcf",
   "last_ref": "v2",
   "complete": true,
   "scan_mode": "full",
   "pool": {
-    "commit": "6cc5423960cd47d4a479db5b5416405b9fc359fd",
+    "commit": "aedb881e83893a5a8b8f7385e401489013acddcf",
     "unique": 200823,
-    "covered": 8244,
+    "covered": 8746,
     "by_flavor": {
       "asme": 3,
       "astm": 61,
+      "bsi": 376,
       "cie": 7,
-      "iec": 35992,
-      "ieee": 768,
-      "iso": 155581,
+      "iec": 35613,
+      "ieee": 769,
+      "iso": 155081,
       "calconnect": 1,
       "idf": 20,
       "unknown": 146
@@ -29,5 +30,5 @@
       "parses_clean": 500
     }
   },
-  "updated_at": "2026-12-30T03:07:55Z"
+  "updated_at": "2027-01-02T09:46:05Z"
 }
