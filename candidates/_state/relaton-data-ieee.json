@@ -2,23 +2,20 @@
   "schema": "pubid-testsuite/flywheel-state/1",
   "source": "relaton-data-ieee",
   "kind": "relaton_data",
-  "last_commit": "15c72ec514e12813be678b9f0041fdf8e43cbc19",
+  "last_commit": "353e38c5f8daf3c208dc514518582d8b43667e22",
   "last_ref": "v2",
   "complete": true,
   "scan_mode": "full",
   "pool": {
-    "commit": "15c72ec514e12813be678b9f0041fdf8e43cbc19",
-    "unique": 43302,
-    "covered": 8942,
+    "commit": "353e38c5f8daf3c208dc514518582d8b43667e22",
+    "unique": 43303,
+    "covered": 22179,
     "by_flavor": {
-      "ansi": 263,
-      "iec": 85,
-      "ieee": 16224,
-      "iso": 54,
-      "aami": 21,
-      "aiee": 113,
-      "ieee_units": 2,
-      "unknown": 17598
+      "iec": 31,
+      "ieee": 3503,
+      "iso": 17,
+      "ieee_units": 1,
+      "unknown": 17572
     }
   },
   "proposals": {
@@ -28,5 +25,5 @@
       "parses_clean": 512
     }
   },
-  "updated_at": "2026-12-30T03:40:18Z"
+  "updated_at": "2027-01-02T09:46:43Z"
 }
